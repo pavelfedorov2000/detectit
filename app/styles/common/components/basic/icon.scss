@@ -1,0 +1,12 @@
+.icon {
+    width: var(--icon-size);
+    height: var(--icon-size);
+    transition: var(--transition) fill, var(--transition) stroke;
+
+    &--size {
+        &_l {
+            width: var(--icon-size_l);
+            height: var(--icon-size_l);
+        }
+    }
+}

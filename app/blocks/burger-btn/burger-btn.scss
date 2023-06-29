@@ -1,0 +1,22 @@
+.burger-btn {
+    display: none;
+    position: relative;
+    z-index: 30;
+    padding: var(--offset-xxs);
+    width: var(--icon-size_xl);
+    height: var(--icon-size_xl);
+    background-image: url(../images/icons/burger.png);
+    background-size: var(--icon-size);
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: var(--transition) transform;
+
+    @include media('1024', max) {
+        display: flex;
+    }
+
+    &[aria-expanded="true"] {
+        transform: rotate(360deg);
+        background-image: url(../images/icons/close.png);
+    }
+}

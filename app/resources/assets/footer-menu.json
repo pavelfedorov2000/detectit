@@ -1,0 +1,21 @@
+[{
+    "href": "#",
+    "listItem": true,
+    "class": "footer__link",
+    "text": "Об игре"
+}, {
+    "href": "#",
+    "listItem": true,
+    "class": "footer__link",
+    "text": "Предстоящие игры"
+}, {
+    "href": "#",
+    "listItem": true,
+    "class": "footer__link",
+    "text": "Корпоративы"
+}, {
+    "href": "#",
+    "listItem": true,
+    "class": "footer__link",
+    "text": "Франшиза"
+}]

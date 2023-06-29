@@ -1,0 +1,79 @@
+.menu {
+    $this: &; // .menu
+
+    @include media('1024', max) {
+        position: fixed;
+        top: 0;
+        right: -150%;
+        background: var(--gradient-pop-up, linear-gradient(133deg, #0F1526 0%, #0F1526 6.67%, #0E1526 13.33%, #0E1424 20.00%, #0D1323 26.67%, #0C1221 33.33%, #0B101E 40.00%, #0A0E1B 46.67%, #080D18 53.33%, #070B15 60.00%, #060913 66.67%, #050811 73.33%, #04070F 80.00%, #03060E 86.67%, #03060D 93.33%, #03060D 100%));
+        width: rem(298);
+        height: 100%;
+        padding: var(--header-height) var(--container-padding);
+        border-top: 1px solid var(--dark-2);
+        border-bottom: 1px solid var(--dark-2);
+        overflow-y: auto;
+        transition: var(--transition-long) right;
+
+        &.active {
+            right: 0;
+        }
+    }
+
+    @include media('767', max) {
+        width: calc(213 / 320 * 100%);
+    }
+
+    &__list {
+        @include media('1025', min) {
+            display: flex;
+            gap: var(--offset-l);
+        }
+    }
+
+    &__item {
+        &:not(:last-child) {
+            @include media('1024', max) {
+                border-bottom: 1px solid var(--dark-2);
+            }
+        }
+    }
+
+    &__link {
+        position: relative;
+        padding: var(--offset-xxs);
+        font-family: var(--second-font);
+        font-size: rem(16);
+        letter-spacing: 0.64px;
+        text-transform: uppercase;
+
+        @include media('1024', max) {
+            display: flex;
+            justify-content: center;
+            padding: var(--offset-xs);
+            font-size: rem(14);
+            letter-spacing: 0.56px;
+            text-align: center;
+        }
+
+        &::after {
+            @include media('1025', min) {
+                content: '';
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 0;
+                height: 1px;
+                background-color: var(--white);
+                transition: var(--transition) width;
+            }
+        }
+
+        @media (any-hover: hover) {
+            &:hover {
+                &::after {
+                    width: 100%;
+                }
+            }
+        }
+    }
+}

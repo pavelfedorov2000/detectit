@@ -1,0 +1,276 @@
+<!-- style="display: none;" -->
+<div
+    style="display: none;"
+    id="location-popup"
+    role="dialog"
+    class="popup location-popup">
+    <button class="btn location-popup__close popup__close" data-fancybox-close aria-label="Закрыть">
+        @@include("blocks/img/img.html", {
+           "class": "popup__close-img",
+           "src": "assets/images/icons/close",
+           "format": "png",
+           "width": "32",
+           "height": "32",
+        })
+    </button>
+    <div class="location-popup__body">
+        <div class="location-popup__top">
+            @@include("blocks/title/title.html", {
+               "class": "location-popup__title",
+               "tag": "div",
+               "text": "Выберите свой город",
+            })
+        </div>
+    </div>
+    <div class="location-popup__row">
+        <div class="location-popup__item-title location-popup__item-title--underlined">
+            Онлайн игры
+        </div>
+        <div class="location-popup__item">
+            <span class="location-popup__item-title">Беларусь</span>
+            <ul class="location-popup__list">
+                @@loop("blocks/button/button.html", [{
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Минск",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Бобруйск",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Гомель",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Жлобин",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Новополоцк | Полоцк",
+                }])
+            </ul>
+        </div>
+        <div class="location-popup__item">
+            <span class="location-popup__item-title">Армения</span>
+            <ul class="location-popup__list">
+                @@include("blocks/button/button.html", {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Ереван",
+                })
+            </ul>
+        </div>
+        <div class="location-popup__item">
+            <span class="location-popup__item-title">Германия</span>
+            <ul class="location-popup__list">
+                @@include("blocks/button/button.html", {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Франкфурт-на-Майне",
+                })
+            </ul>
+        </div>
+        <div class="location-popup__item">
+            <span class="location-popup__item-title">Грузия</span>
+            <ul class="location-popup__list">
+                @@include("blocks/button/button.html", {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Батуми",
+                })
+            </ul>
+        </div>
+        <div class="location-popup__item">
+            <span class="location-popup__item-title">Израиль</span>
+            <ul class="location-popup__list">
+                @@include("blocks/button/button.html", {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Тель-Авив",
+                })
+            </ul>
+        </div>
+        <div class="location-popup__item">
+            <span class="location-popup__item-title">Казахстан</span>
+            <ul class="location-popup__list">
+                @@loop("blocks/button/button.html", [{
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Алматы",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Павлодар",
+                }])
+            </ul>
+        </div>
+        <div class="location-popup__item">
+            <span class="location-popup__item-title">Канада</span>
+            <ul class="location-popup__list">
+                @@include("blocks/button/button.html", {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Торонто",
+                })
+            </ul>
+        </div>
+        <div class="location-popup__item">
+            <span class="location-popup__item-title">Кипр</span>
+            <ul class="location-popup__list">
+                @@include("blocks/button/button.html", {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Лимассол",
+                })
+            </ul>
+        </div>
+        <div class="location-popup__item">
+            <span class="location-popup__item-title">Китай</span>
+            <ul class="location-popup__list">
+                @@loop("blocks/button/button.html", [{
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Пекин",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Шанхай",
+                }])
+            </ul>
+        </div>
+        <div class="location-popup__item">
+            <span class="location-popup__item-title">Португалия</span>
+            <ul class="location-popup__list">
+                @@include("blocks/button/button.html", {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Лиссабон",
+                })
+            </ul>
+        </div>
+        <div class="location-popup__item">
+            <span class="location-popup__item-title">Россия</span>
+            <ul class="location-popup__list">
+                @@loop("blocks/button/button.html", [{
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Амурск",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Благовещенск",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Владимир",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Волгоград",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Воронеж",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Выборг",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Екатеринбург",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Иваново",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Казань",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Калининград",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Кировск",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Комсомольск-на-Амуре",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Костомукша",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Москва",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Мурманск",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Нижний Новгород",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Пермь",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Петрозаводск",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Петропавпловск-Камчатский",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Самара",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Санкт-Петербург",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Саратов",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Сегежа",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Смоленск",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Сургут",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Сыктывкар",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Тамбов",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Тверь",
+                }, {
+                   "listItem": true,
+                   "class": "location-popup__link",
+                   "text": "Тюмень",
+                }])
+            </ul>
+        </div>
+    </div>
+</div>

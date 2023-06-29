@@ -1,0 +1,35 @@
+.checkbox {
+    $this: &; // .checkbox
+
+    @include flex-center-y;
+
+    &__input {
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        position: absolute;
+        clip: rect(0 0 0 0);
+
+        &:checked ~ #{$this} {
+            &__style {
+                &:before {
+                    content: '';
+                    position: absolute;
+                    @include position-center-y;
+                    //background-image: url(../images/check.svg);
+                    //@include bg(contain);
+                }
+            }
+        }
+    }
+
+    &__style {
+        position: relative;
+        flex-shrink: 0;
+        transition: var(--transition) border-color, var(--transition) background-color;
+    }
+
+    &__text {
+        transition: var(--transition) color;
+    }
+}

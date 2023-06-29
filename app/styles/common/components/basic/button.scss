@@ -1,0 +1,111 @@
+.btn {
+	$this: &;
+
+	padding: 0;
+    background-color: transparent;
+    border: none;
+	cursor: pointer;
+	font-family: var(--main-font);
+	transition: var(--transition) color, var(--transition) background-color;
+	color: currentColor;
+
+	&__icon {
+		flex-shrink: 0;
+        
+        &:not(:last-child) {
+            margin-right: var(--offset-xxs);
+        }
+	}
+
+    &__text {
+        position: relative;
+        z-index: 1;
+    }
+
+	&--primary {
+		background-color: var(--blue);
+		color: var(--white);
+        text-transform: uppercase;
+
+        &.disabled,
+        &[disabled] {
+            background-color: var(--gray-62);
+            color: var(--dark-2);
+
+            @media (any-hover: hover) {
+                &:hover {
+                    background-color: var(--gray-62);
+                    color: var(--dark-2);
+                }
+            }
+        }
+	}
+
+    &--border {
+        position: relative;
+        padding: var(--offset-s) var(--offset-m);
+        border: var(--border);
+        color: var(--white);
+        font-size: rem(14);
+        font-weight: 700;
+        letter-spacing: 0.84px;
+        text-transform: uppercase;
+
+        &::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            background-color: var(--white);
+            transition: var(--transition) width;
+        }
+
+        @media (any-hover: hover) {
+            &:hover {
+                color: var(--black);
+
+                &::after {
+                    width: 100%;
+                }
+            }
+        }
+
+        &.disabled,
+        &[disabled] {
+            border-color: var(--gray-62);
+            color: var(--gray-62);
+
+            @media (any-hover: hover) {
+                &:hover {
+                    border-color: var(--gray-62);
+                    color: var(--gray-62);
+                }
+            }
+        }
+    }
+
+	&--style {
+		&_tab {}
+
+		&_more {}
+
+		&_link {}
+	}
+
+	&--transparent {
+		background-color: transparent;
+
+		@media (any-hover: hover) {
+			&:hover {
+				background-color: transparent;
+			}
+		}
+	}
+}
+
+.btns {
+    display: flex;
+}

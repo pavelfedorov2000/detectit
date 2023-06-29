@@ -1,0 +1,11 @@
+.title-container {
+    padding-bottom: var(--offset-l);
+    @include flex-center-between;
+    flex-wrap: wrap;
+
+    &--offset {
+        &_xl {
+            padding-bottom: var(--offset-xl);
+        }
+    }
+}

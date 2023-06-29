@@ -1,0 +1,37 @@
+[{
+    "href": "home.html",
+    "title": "Главная"
+}, {
+    "href": "about.html",
+    "title": "Об игре"
+}, {
+    "href": "games.html",
+    "title": "Предстоящие игры"
+}, {
+    "href": "game.html",
+    "title": "Игра"
+}, {
+    "href": "franchise.html",
+    "title": "Франшиза"
+}, {
+    "href": "corporate.html",
+    "title": "Корпоративы"
+}, {
+    "href": "audio-recording.html",
+    "title": "Аудиозапись"
+}, {
+    "href": "object.html",
+    "title": "Предмет"
+}, {
+    "href": "ciphers.html",
+    "title": "Шифры"
+}, {
+    "href": "profile.html",
+    "title": "Профайл"
+}, {
+    "href": "detectit.html",
+    "title": "Detectit"
+}, {
+    "href": "404.html",
+    "title": "Страница не найдена"
+}]

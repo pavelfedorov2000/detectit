@@ -1,0 +1,25 @@
+[{
+    "href": "#",
+    "listItem": true,
+    "listItemClass": "menu__item",
+    "class": "menu__link",
+    "text": "Об игре"
+}, {
+    "href": "#",
+    "listItem": true,
+    "listItemClass": "menu__item",
+    "class": "menu__link",
+    "text": "Предстоящие игры"
+}, {
+    "href": "#",
+    "listItem": true,
+    "listItemClass": "menu__item",
+    "class": "menu__link",
+    "text": "Корпоративы"
+}, {
+    "href": "#",
+    "listItem": true,
+    "listItemClass": "menu__item",
+    "class": "menu__link",
+    "text": "Франшиза"
+}]

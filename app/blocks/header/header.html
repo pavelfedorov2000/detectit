@@ -1,0 +1,26 @@
+<header class="header">
+    <div class="container container--fluid">
+        <div class="header__inner">
+            @@include("blocks/logo/logo.html", {
+                "class": "header__logo",
+                "src": "assets/images/logo/logo"
+            })
+            @@include('blocks/menu/menu.html', {
+                "class": "header__menu"
+            })
+            @@include("blocks/button/button.html", {
+                "class": "header__location",
+                "fancybox": true,
+                "data": {
+                    "attr": "src",
+                    "value": "#location-popup"
+                },
+                "iconClass": "header__location-icon",
+                "icon": "drop-arrow",
+                "icon_position_right": true,
+                "text": "Минск",
+            })
+            @@include('blocks/burger-btn/burger-btn.html')
+        </div>
+    </div>
+</header>

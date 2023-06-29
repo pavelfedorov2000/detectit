@@ -1,0 +1,54 @@
+<footer class="footer">
+	<div class="container">
+		<div class="grid-row footer__grid">
+            <ul class="menu-footer footer__menu">
+                @@loop("blocks/button/button.html", "../resources/assets/footer-menu.json")
+            </ul>
+            <div class="footer__col footer__col--socials">
+                <div class="footer__col-item">
+                    <span class="footer__title">Наши соцсети:</span>
+                    @@include('blocks/social/social.html')
+                </div>
+                <div class="footer__col-item">
+                    <span class="footer__title">Наши мессенджеры:</span>
+                    <div class="btns footer__messangers">
+                        @@loop("blocks/button/button.html", [{
+                           "href": "#",
+                           "class": "footer__link",
+                           "iconClass": "btn__icon footer__icon",
+                           "icon": "whatsapp",
+                           "text": "Whatsapp",
+                        }, {
+                           "href": "#",
+                           "class": "footer__link",
+                           "iconClass": "btn__icon footer__icon",
+                           "icon": "telegram",
+                           "text": "Telegram",
+                        }])
+                    </div>
+                </div>
+            </div>
+            <div class="footer__col footer__col--phones">
+                <div class="footer__col-item">
+                    <span class="footer__title">Наши телефоны:</span>
+                    <div class="menu-footer">
+                        @@loop("blocks/button/button.html", [{
+                           "href": "tel:+375447854277",
+                           "class": "footer__link",
+                           "text": "+375 (44) 785–42–77",
+                        }, {
+                           "href": "tel:+375293184224",
+                           "class": "footer__link",
+                           "text": "+375 (29) 318–42–24",
+                        }])
+                    </div>
+                </div>
+            </div>
+            <div class="footer__copy">© 2023 Detectit. Все права защищены.</div>
+            @@include("blocks/logo/logo.html", {
+                "class": "footer__logo",
+                "src": "assets/images/logo/logo",
+            })
+        </div>
+	</div>
+</footer>

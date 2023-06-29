@@ -1,0 +1,75 @@
+@@if(context.listItem){
+    <li @@if(context.listItemClass){class="@@listItemClass"}>
+        <@@if(!context.href){button}@@if(context.href){a href="@@href" } class="btn@@if(context.class){ @@class}@@if(context.style){ btn--style_@@style}@@if(context.border){ btn--border}@@if(context.primary){ btn--primary}" @@if(!context.href){type="@@if(context.type == 'submit'){submit}@@if(context.type == 'reset'){reset}@@if(!context.type){button}" } @@if(context.isDisabled){disabled}@@if(context.fancybox){data-fancybox} @@if(context.target){target="@@target"} @@if(context.expanded){ aria-expanded="@@expanded"} @@if(context.ariaLabel){aria-label="@@ariaLabel"} @@if(context.ariaControls){aria-controls="@@ariaControls"} @@if(context.style == 'tab'){role="tab"}>
+            @@if(!context.icon_position_right) {
+                @@if(context.icon){
+                    @@include('blocks/icons/@@icon.html', {
+                        @@if(context.iconClass){"class": "@@iconClass"}
+                    })
+                }
+                @@if(context.sprite){
+                    <svg class="icon btn__icon">
+                        <use xlink:href="assets/images/sprite.svg#@@sprite"></use>
+                    </svg>
+                }
+                @@if(context.img){
+                    @@include('blocks/img/img.html', {
+                        "class": "icon btn__icon",
+                        "src": "@@img.src"
+                    })
+                }
+            }
+            @@if(context.text){
+                <span class="btn__text">@@text</span>
+            }
+            @@if(context.icon_position_right){
+                @@if(context.icon){
+                    @@include('blocks/icons/@@icon.html', {
+                        @@if(context.iconClass){"class": "@@iconClass"}
+                    })
+                }
+                @@if(context.sprite){
+                    <svg class="icon">
+                        <use xlink:href="assets/images/sprite.svg#@@sprite"></use>
+                    </svg>
+                }
+                @@if(context.img){
+                    @@include('blocks/img/img.html', {
+                        "class": "icon btn__icon",
+                        "src": "@@img.src"
+                    })
+                }
+            }
+        </@@if(!context.href){button}@@if(context.href){a}>
+    </li>
+}
+
+@@if(!context.listItem){
+    <@@if(!context.href){button}@@if(context.href){a href="@@href" } class="btn@@if(context.class){ @@class}@@if(context.style){ btn--style_@@style}@@if(context.border){ btn--border}" @@if(!context.href){type="@@if(context.type == 'submit'){submit}@@if(context.type == 'reset'){reset}@@if(!context.type){button}" } @@if(context.isDisabled){disabled}@@if(context.fancybox){data-fancybox} @@if(context.data){data-@@data.attr="@@data.value"}>
+        @@if(!context.icon_position_right) {
+            @@if(context.icon){
+                @@include('blocks/icons/@@icon.html', {
+                    @@if(context.iconClass){"class": "@@iconClass"}
+                })
+            }
+            @@if(context.sprite){
+                <svg class="icon">
+                    <use xlink:href="assets/images/sprite.svg#@@sprite"></use>
+                </svg>
+            }
+        }
+        @@if(context.text){
+            <span class="btn__text">@@text</span>
+        }
+        @@if(context.icon_position_right){
+            @@include('blocks/icons/@@icon.html', {
+                @@if(context.iconClass){"class": "@@iconClass"}
+            })
+            @@if(context.sprite){
+                <svg class="icon">
+                    <use xlink:href="assets/images/sprite.svg#@@sprite"></use>
+                </svg>
+            }
+        }
+    </@@if(!context.href){button}@@if(context.href){a}>
+}

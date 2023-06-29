@@ -1,0 +1,25 @@
+<div class="promo" style="background-image: url(assets/images/content/promo-bg.jpg);">
+    <div class="container promo__container">
+        <div class="promo__inner">
+            <div class="promo__content">
+                @@include("blocks/title/title.html", {
+                    "class": "suptitle promo__suptitle",
+                    "tag": "div",
+                    "text": "Почувствуй себя",
+                })
+                @@include("blocks/title/title.html", {
+                    "class": "decor-title promo__title",
+                    "level": "1",
+                    "text": "Настоящим детективом",
+                })
+                @@include("blocks/button/button.html", {
+                    "href": "#",
+                    "border": true,
+                    "class": "promo__btn",
+                    "text": "Об игре подробнее",
+                })
+            </div>
+            <div class="promo__aside">Игра по мотивам реальных событий</div>
+        </div>
+    </div>
+</div>
