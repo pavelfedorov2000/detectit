@@ -2,7 +2,7 @@
     &__close {
         padding: var(--offset-xxs);
 
-        &-img {
+        &-icon {
             --size: var(--icon-size_l);
 
             @include media('500', max) {
@@ -12,6 +12,7 @@
             display: block;
             width: var(--size);
             height: var(--size);
+            fill: var(--white);
         }
     }
 }

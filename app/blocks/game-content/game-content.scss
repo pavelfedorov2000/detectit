@@ -1,0 +1,8 @@
+.game-cards {
+    padding-top: var(--offset-m);
+    row-gap: var(--offset-m);
+
+    @include media('1025', min) {
+        grid-template-rows: rem(450) rem(282);
+    }
+}

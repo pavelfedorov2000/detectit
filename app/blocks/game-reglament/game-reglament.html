@@ -1,0 +1,18 @@
+<section class="section section--padding-bottom_xl">
+    <div class="container">
+        <div class="grid-row">
+            <div class="grid-col-4">
+                @@include("blocks/title/title.html", {
+                   "class": "decor-title",
+                   "level": "2",
+                   "text": "Регламент",
+                })
+            </div>
+            <div class="grid-col-8">
+                <ol class="accordion-block">
+                    @@loop("blocks/accordion-item/accordion-item.html", "../resources/assets/reglament.json")
+                </ol>
+            </div>
+        </div>
+    </div>
+</section>

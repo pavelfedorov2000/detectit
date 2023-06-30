@@ -51,6 +51,12 @@
         letter-spacing: 0.84px;
         text-transform: uppercase;
 
+        @include media('500', max) {
+            padding: var(--offset-xs) var(--offset-sm);
+            font-size: rem(12);
+            letter-spacing: 0.48px;
+        }
+
         &::after {
             content: '';
             position: absolute;

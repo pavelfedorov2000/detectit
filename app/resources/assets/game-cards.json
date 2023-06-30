@@ -1,0 +1,41 @@
+[{
+    "img": {
+        "src": "assets/images/content/game-content/01"
+    },
+    "title": "Аудиозаписи"
+}, {
+    "img": {
+        "src": "assets/images/content/game-content/02"
+    },
+    "title": "Предмет"
+}, {
+    "img": {
+        "src": "assets/images/content/game-content/03"
+    },
+    "title": "Шифры"
+}, {
+    "img": {
+        "src": "assets/images/content/game-content/04"
+    },
+    "title": "Профайл",
+    "btn": "Демо-профайл"
+}, {
+    "class": "grid-col-6 grid-col-lg-4 grid-col-sm-2",
+    "img": {
+        "src": "assets/images/content/game-content/05",
+        "width": "588",
+        "height": "282"
+    },
+    "title": "Detectit",
+    "btn": "Демо-профайл"
+}, {
+    "class": "grid-col-6 grid-col-lg-4 grid-col-sm-2",
+    "img": {
+        "src": "assets/images/content/game-content/06",
+        "width": "588",
+        "height": "282"
+    },
+    "title": "Секрет",
+    "popup": true,
+    "btn": "Подробнее"
+}]

@@ -1,0 +1,23 @@
+<section class="section section--padding-bottom_xl">
+    <div class="container">
+        @@include("blocks/title_container/title_container.html", {
+           "offset": "m",
+            "title": {
+                "level": "2",
+                "class": "decor-title",
+                "text": "Из чего состоит игра?",
+            }
+        })
+        <div class="grid-row">
+            <div class="text-content grid-col-8">
+                <p>
+                    Игра состоит из 5 уникальных раундов, каждый из которых хранит свою тайну и позволит вам взглянуть на работу детектива под новым углом. Проанализировать улики, разгадать шифр, составить профиль преступника и, наконец, раскрыть преступление - все это будет возможно в рамках нашей игры.
+                </p>
+                <p>Познакомьтесь подробнее с каждым из наших раундов.</p>
+            </div>
+        </div>
+        <div class="grid-row game-cards">
+            @@loop("blocks/game-card/game-card.html", "../resources/assets/game-cards.json")
+        </div>
+    </div>
+</section>

@@ -5,12 +5,8 @@
     role="dialog"
     class="popup location-popup">
     <button class="btn location-popup__close popup__close" data-fancybox-close aria-label="Закрыть">
-        @@include("blocks/img/img.html", {
-           "class": "popup__close-img",
-           "src": "assets/images/icons/close",
-           "format": "png",
-           "width": "32",
-           "height": "32",
+        @@include('blocks/icons/close.html', {
+            "class": "popup__close-icon"
         })
     </button>
     <div class="location-popup__body">

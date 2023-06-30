@@ -4,8 +4,24 @@
     flex-wrap: wrap;
 
     &--offset {
+        &_m {
+            padding-bottom: var(--offset-m);
+        }
+
         &_xl {
             padding-bottom: var(--offset-xl);
+
+            @include media('1024', max) {
+                padding-bottom: var(--offset-l);
+            }
+
+            @include media('767', max) {
+                padding-bottom: var(--offset-m);
+            }
+
+            @include media('500', max) {
+                padding-bottom: var(--offset-s);
+            }
         }
     }
 }

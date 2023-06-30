@@ -2,10 +2,21 @@
 <div class="wrapper">
     @@include('blocks/layout/layout.html')
     <main class="page">
-        @@include("blocks/breadcrumbs/breadcrumbs.html", {
-            "currentPage": "Предстоящие игры"
-        })
+        <div class="container">
+            @@include("blocks/breadcrumbs/breadcrumbs.html", {
+                "currentPage": "Предстоящие игры"
+            })
+            @@include("blocks/title_container/title_container.html", {
+                "title": {
+                    "level": "1",
+                    "class": "h1 decor-title",
+                    "text": "Предстоящие игры",
+                }
+            })
+            <div class="games-list"></div>
+        </div>
     </main>
+    @@include('blocks/footer/footer.html')
 </div>
 @@include("blocks/link/link.html")
 </body>

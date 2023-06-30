@@ -2,10 +2,18 @@
 <div class="wrapper">
     @@include('blocks/layout/layout.html')
     <main class="page">
-        @@include("blocks/breadcrumbs/breadcrumbs.html", {
-            "currentPage": "Об игре"
-        })
+        <div class="page-top">
+            <div class="container">
+                @@include("blocks/breadcrumbs/breadcrumbs.html", {
+                    "currentPage": "Об игре"
+                })
+            </div>
+        </div>
+        @@include('blocks/about-section/about-section.html')
+        @@include('blocks/game-content/game-content.html')
+        @@include('blocks/game-reglament/game-reglament.html')
     </main>
+    @@include('blocks/footer/footer.html')
 </div>
 @@include("blocks/link/link.html")
 </body>

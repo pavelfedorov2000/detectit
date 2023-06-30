@@ -1,0 +1,41 @@
+<article class="game-article@@if(context.class){ @@class}@@if(context.style){ game-article--style_@@style}">
+    <div class="grid-row">
+        <div class="grid-col-4 grid-col-lg-12">
+            @@include("blocks/img/img.html", {
+               "class": "game-article__picture",
+               "cover": true,
+               "src": "@@img.src",
+               "width": "@@img.width",
+               "height": "@@img.height",
+            })
+        </div>
+        <div class="grid-col-8 game-article__content text-content">
+            @@include("blocks/title/title.html", {
+               "class": "game-article__title",
+               "level": "2",
+               "text": "Об игре",
+            })
+            <p>
+                Вам когда-нибудь хотелось узнать, каково это — расследовать реальные преступления? Осматривать места происшествий, анализировать улики и показания свидетелей, составлять профиль преступника, разгадывать зашифрованные послания, и, наконец, раскрыть дело? Всё это вы сможете сделать в Detectit!
+            </p>
+            <p>
+                Контекст игры максимально приближён к ситуации реального расследования, а для поиска ответов не нужны конкретные знания — только логика, сообразительность и командная работа.
+            </p>
+            <div class="btns game-article__btns">
+                @@loop("blocks/button/button.html", [{
+                    "href": "#",
+                    "primary": true,
+                    "text": "Записаться",
+                }, {
+                    "class": "game-article__btn",
+                    "fancybox": true,
+                    "data": {
+                        "attr": "src",
+                        "value": "#participants-popup"
+                    }
+                    "text": "Список команд",
+                }])
+            </div>
+        </div>
+    </div>
+</article>

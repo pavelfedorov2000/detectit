@@ -1,25 +1,36 @@
-<div class="promo" style="background-image: url(assets/images/content/promo-bg.jpg);">
-    <div class="container promo__container">
-        <div class="promo__inner">
-            <div class="promo__content">
-                @@include("blocks/title/title.html", {
-                    "class": "suptitle promo__suptitle",
-                    "tag": "div",
-                    "text": "Почувствуй себя",
-                })
-                @@include("blocks/title/title.html", {
-                    "class": "decor-title promo__title",
-                    "level": "1",
-                    "text": "Настоящим детективом",
-                })
-                @@include("blocks/button/button.html", {
-                    "href": "#",
-                    "border": true,
-                    "class": "promo__btn",
-                    "text": "Об игре подробнее",
-                })
+<!-- style="background-image: url(assets/images/content/promo-bg.jpg);" -->
+<div class="promo">
+    <picture class="promo__bg">
+        <source type="image/webp" srcset="assets/images/content/promo-bg.webp">
+        <source type="image/webp" media="(max-width: 1024px)" srcset="assets/images/content/promo-bg_tablet.webp">
+        <source type="image/webp" media="(max-width: 500px)" srcset="assets/images/content/promo-bg_mobile.webp">
+        <source media="(max-width: 1024px)" srcset="assets/images/content/promo-bg_tablet.jpg">
+        <source media="(max-width: 500px)" srcset="assets/images/content/promo-bg_mobile.jpg">
+        <img class="img-cover" src="assets/images/content/promo-bg.jpg" width="1920" height="904" alt="" loading="lazy">
+    </picture>
+    <div class="promo__body">
+        <div class="container promo__container">
+            <div class="promo__inner">
+                <div class="promo__content">
+                    @@include("blocks/title/title.html", {
+                        "class": "suptitle promo__suptitle",
+                        "tag": "div",
+                        "text": "Почувствуй себя",
+                    })
+                    @@include("blocks/title/title.html", {
+                        "class": "decor-title promo__title",
+                        "level": "1",
+                        "text": "Настоящим детективом",
+                    })
+                    @@include("blocks/button/button.html", {
+                        "href": "#",
+                        "border": true,
+                        "class": "promo__btn",
+                        "text": "Об игре подробнее",
+                    })
+                </div>
+                <div class="promo__aside">Игра по мотивам реальных событий</div>
             </div>
-            <div class="promo__aside">Игра по мотивам реальных событий</div>
         </div>
     </div>
 </div>

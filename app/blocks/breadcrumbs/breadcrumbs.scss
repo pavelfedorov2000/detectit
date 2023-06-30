@@ -1,22 +1,50 @@
 .breadcrumbs {
+    --offset: var(--offset-l);
+
+    padding-top: calc(var(--header-height) + var(--offset));
+    padding-bottom: var(--offset-s);
+
+    &__list {
+        display: flex;
+        gap: var(--offset-xxs);
+    }
+
 	&__item {
 		position: relative;
+        font-size: rem(16);
 
-		@media (any-hover: hover) {
-			&:hover {
-				
-			}
-		}
+        >* {
+            @include padding-y(var(--offset-xxs));
+        }
 
 		span {
-			
+			color: var(--gray-c2);
+            font-weight: 600;
 		}
 
 		&:not(:last-child) {
+            position: relative;
+            padding-right: calc(var(--offset-xxs) + var(--icon-size));
+
 			&:after {
 				content: '';
+                position: absolute;
+                top: 0;
                 right: 0;
+                width: var(--icon-size);
+                height: var(--icon-size);
+                background-image: url(../images/icons/crumb-arrow.svg);
 			}
 		}
 	}
+
+    &__link {
+        transition: var(--transition) color;
+
+        @media (any-hover: hover) {
+            &:hover {
+                color: var(--gray-c2);
+            }
+        }
+    }
 }

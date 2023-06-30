@@ -22,3 +22,28 @@ a {
     text-decoration: none;
     color: currentColor;
 }
+
+.text-content {
+    @include flex-column-start;
+
+    p {
+        margin-bottom: var(--space-paragraph);
+        font-size: rem(18);
+
+        & + .btn {
+            margin-top: var(--offset-m);
+        }
+    }
+
+    &--offset-paragraph {
+        &_s {
+            p {
+                margin-bottom: var(--space-paragraph_s);
+
+                & + .btn {
+                    margin-top: var(--offset-l);
+                }
+            }
+        }
+    }
+}

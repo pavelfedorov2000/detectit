@@ -1,8 +1,36 @@
 document.addEventListener('DOMContentLoaded', () => {
     app.burger.init();
     app.popup.init();
-    //app.tabs.init();
+    app.accordion.init();
     //app.select.init();
+
+    new Swiper('.about-slider', {
+        loop: true,
+        effect: 'fade',
+        autoplay: {
+            delay: 5000,
+        },
+        slidesPerView: 1,
+        spaceBetween: 24,
+        speed: 1000,
+        /* navigation: {
+            prevEl: '.swiper-button-prev',
+            nextEl: '.swiper-button-next',
+        },
+        pagination: {
+            el: ".swiper-pagination",
+            type: "progressbar",
+        },
+        breakpoints: {
+            768: {
+                slidesPerView: 2,
+            },
+            1025: {
+                slidesPerView: 4,
+            },
+        }, */
+    });
+
     /* const scrollBtns = document.querySelectorAll('[data-section]');
 
     if (!scrollBtns) return;

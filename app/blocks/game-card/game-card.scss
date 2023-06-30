@@ -1,0 +1,75 @@
+.game-card {
+    $this: &;
+
+    display: grid;
+    box-shadow: var(--shadow);
+
+    @include media('1024', max) {
+        min-height: rem(390);
+    }
+
+    @include media('500', max) {
+        min-height: rem(290);
+    }
+
+    &__picture,
+    &__content,
+    &__overlay {
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+    }
+
+    &__picture,
+    &__content {
+        transition: var(--transition) opacity;
+    }
+
+    &__content {
+        padding: var(--offset-l) var(--offset-m);
+        color: var(--white);
+
+        @include media('1024', max) {
+            display: flex;
+            justify-content: flex-end;
+            transform: rotate(-180deg);
+            writing-mode: vertical-rl;
+        }
+
+        @include media('500', max) {
+            padding: var(--offset-m) var(--offset-s);
+        }
+    }
+
+    &__overlay {
+        @include flex-center;
+        background-color: rgba(7, 10, 18, 0.90);
+        @include hide();
+        transition: var(--transition) all;
+    }
+
+    &.grid-col-3 {
+        #{$this} {
+            &__content {
+                @include media('1025', min) {
+                    display: flex;
+                    justify-content: flex-end;
+                    transform: rotate(-180deg);
+                    writing-mode: vertical-rl;
+                }
+            }
+        }
+    }
+
+    &:hover {
+        #{$this} {
+            &__overlay {
+                @include show();
+            }
+            
+            &__picture,
+            &__content {
+                opacity: 0;
+            }
+        }
+    }
+}
