@@ -13,7 +13,15 @@
                     "text": "Предстоящие игры",
                 }
             })
-            <div class="games-list"></div>
+            <div class="section games-list section--without_padding-top section--padding-bottom_xl">
+                @@loop("blocks/game-article/game-article.html", [{
+                    "src": "assets/images/content/games/01"
+                }, {
+                    "src": "assets/images/content/games/02"
+                }, {
+                    "src": "assets/images/content/games/03"
+                }])
+            </div>
         </div>
     </main>
     @@include('blocks/footer/footer.html')

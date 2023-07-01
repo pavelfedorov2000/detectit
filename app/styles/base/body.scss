@@ -30,8 +30,21 @@ a {
         margin-bottom: var(--space-paragraph);
         font-size: rem(18);
 
-        & + .btn {
-            margin-top: var(--offset-m);
+        @include media('1024', max) {
+            font-size: rem(16);
+        }
+
+        @include media('500', max) {
+            font-size: rem(14);
+        }
+
+        & + .btn,
+        & + .btns {
+            margin-top: var(--offset-l);
+
+            @include media('500', max) {
+                margin-top: var(--offset-m);
+            }
         }
     }
 
@@ -40,8 +53,13 @@ a {
             p {
                 margin-bottom: var(--space-paragraph_s);
 
-                & + .btn {
-                    margin-top: var(--offset-l);
+                & + .btn,
+                & + .btns {
+                    margin-top: var(--offset-m);
+
+                    @include media('500', max) {
+                        margin-top: var(--offset-s);
+                    }
                 }
             }
         }

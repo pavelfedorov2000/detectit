@@ -21,6 +21,22 @@ h2 {
         letter-spacing: 0.88px;
     }
 }
+.h5,
+h5 {
+    font-size: rem(22);
+    font-weight: 700;
+    letter-spacing: 0.44px;
+
+    @include media('1024', max) {
+        font-size: rem(20);
+        letter-spacing: 0.4px;
+    }
+
+    @include media('500', max) {
+        font-size: rem(14);
+        letter-spacing: 0.28px;
+    }
+}
 
 .decor-title {
     @include gradient-text(linear-gradient(#eee, #333));
@@ -48,7 +64,6 @@ h4 {
         letter-spacing: 1.76px;
     }
 }
-
 
 h {
     &1,
@@ -95,22 +110,6 @@ h {
         @include media('500', max) {
             font-size: rem(18);
             letter-spacing: 0.72px;
-        }
-    }
-
-    &5 {
-        font-size: rem(22);
-        font-weight: 700;
-        letter-spacing: 0.44px;
-
-        @include media('1024', max) {
-            font-size: rem(20);
-            letter-spacing: 0.4px;
-        }
-
-        @include media('500', max) {
-            font-size: rem(14);
-            letter-spacing: 0.28px;
         }
     }
 

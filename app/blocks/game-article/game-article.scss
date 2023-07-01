@@ -1,3 +1,38 @@
+.games-list {
+    @include row-grid(var(--offset-l));
+}
+
 .game-article {
-  // your code
+    @include media('1025', min) {
+        display: grid;
+        grid-template-columns: rem(384) 1fr;
+    }
+
+    &__content {
+        padding: var(--offset-xls) var(--offset-xxl);
+        background: linear-gradient(133deg, #0F1526 0%, #0F1526 6.67%, #0E1526 13.33%, #0E1424 20.00%, #0D1323 26.67%, #0C1221 33.33%, #0B101E 40.00%, #0A0E1B 46.67%, #080D18 53.33%, #070B15 60.00%, #060913 66.67%, #050811 73.33%, #04070F 80.00%, #03060E 86.67%, #03060D 93.33%, #03060D 100%);
+
+        @include media('1024', max) {
+            padding: var(--offset-xl) var(--offset-xlxs) var(--offset-xlxs);
+        }
+
+        @include media('767', max) {
+            padding: var(--offset-m) var(--offset-s);
+        }
+    }
+
+    &__title {
+        margin-bottom: var(--offset-s);
+    }
+
+    &__btns {
+        column-gap: var(--offset-xl);
+
+        @include media('500', max) {
+            align-self: center;
+            flex-direction: column;
+            align-items: center;
+            gap: var(--offset-xxs);
+        }
+    }
 }

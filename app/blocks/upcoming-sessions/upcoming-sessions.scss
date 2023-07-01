@@ -1,0 +1,26 @@
+.upcoming-sessions-table {
+    &__row {
+        @include padding-y(var(--offset-s));
+        border-bottom: var(--border-style) var(--border-width) #424242;
+
+        &:first-child {
+            border-top: var(--border-style) var(--border-width) #424242;
+        }
+    }
+
+    &__text,
+    &__subtext {
+        font-size: rem(18);
+        font-weight: 600;
+        letter-spacing: 0.36px;
+    }
+
+    &__subtext {
+        margin-top: var(--offset-xxxs);
+        color: var(--gray-c2);
+    }
+
+    &__btns {
+        gap: var(--offset-xxs);
+    }
+}

@@ -1,0 +1,48 @@
+<section class="section">
+    <div class="container">
+        @@include("blocks/title_container/title_container.html", {
+            "offset": "xlxs",
+            "title": {
+                "level": "2",
+                "class": "suptitle",
+                "text": "Ближайшие сеансы",
+            }
+        })
+        <div class="upcoming-sessions-table">
+            <div class="grid-row upcoming-sessions-table__row">
+                <div class="grid-col-4">
+                    <div class="upcoming-sessions-table__text">
+                        27 февраля 2023, Понедельник
+                    </div>
+                    <div class="upcoming-sessions-table__subtext">
+                        Cotton Hall (Сторожёвская 15а)
+                    </div>
+                </div>
+                <div class="grid-col-2">
+                    <div class="upcoming-sessions-table__text">19:00</div>
+                </div>
+                <div class="grid-col-3">
+                    <div class="upcoming-sessions-table__text">10 руб. с детектива</div>
+                    <div class="upcoming-sessions-table__subtext">(оплата наличными)</div>
+                </div>
+                <div class="grid-col-3">
+                    <div class="btns upcoming-sessions-table__btns btns--col">
+                        @@loop("blocks/button/button.html", [{
+                            "href": "#",
+                            "border": true,
+                            "text": "Записаться",
+                        }, {
+                            "transparent": true,
+                            "fancybox": true,
+                            "data": {
+                                "attr": "src",
+                                "value": "#participants-popup"
+                            },
+                            "text": "Список команд",
+                        }])
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
