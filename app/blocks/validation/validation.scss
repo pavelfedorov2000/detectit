@@ -1,7 +1,14 @@
-label.error {
-    color: red;
+.error-text {
+    font-size: rem(14);
+    font-weight: 700;
+    letter-spacing: 0.84px;
+    color: var(--error);
+
+    @include media('500', max) {
+        font-size: rem(12);
+    }
 }
 
-.input.error {
-    border-color: red;
+.pristine-error {
+    width: 100%;
 }

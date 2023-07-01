@@ -2,7 +2,8 @@ document.addEventListener('DOMContentLoaded', () => {
     app.burger.init();
     app.popup.init();
     app.accordion.init();
-    //app.select.init();
+    app.select.init();
+    app.validation.init();
 
     new Swiper('.about-slider', {
         loop: true,
@@ -13,55 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
         slidesPerView: 1,
         spaceBetween: 24,
         speed: 1000,
-        /* navigation: {
-            prevEl: '.swiper-button-prev',
-            nextEl: '.swiper-button-next',
-        },
-        pagination: {
-            el: ".swiper-pagination",
-            type: "progressbar",
-        },
-        breakpoints: {
-            768: {
-                slidesPerView: 2,
-            },
-            1025: {
-                slidesPerView: 4,
-            },
-        }, */
     });
-
-    /* const scrollBtns = document.querySelectorAll('[data-section]');
-
-    if (!scrollBtns) return;
-
-    scrollBtns.forEach((link) => {
-        link.addEventListener('click', () => {
-            window.scrollTo({
-                top: document.querySelector(`#${link.getAttribute('data-section')}`).offsetTop,
-                behavior: "smooth"
-            });
-        });
-    }); */
-
-    /* $('input[type="file"]').on('change', function () {
-        const $input = $(this);
-        const fileName = this.files[0].name;
-        const $placeholder = $input.closest('label').find('.placeholder');
-        $placeholder.text(fileName);
-    }); */
-
-    /* const fileInputs = document.querySelectorAll('input[type="file"]');
-
-    if (!fileInputs.length) return;
-
-    fileInputs.forEach((input) => {
-        input.addEventListener('change', function () {
-            const label = input.closest('label').querySelector('.btn__text');
-            const fileName = this.files[0].name;
-            label.textContent = fileName;
-        });
-    }); */
 
     /* const animatedItems = document.querySelectorAll('.animated');
 

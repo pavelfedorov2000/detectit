@@ -1,1 +1,17 @@
-.field {}
+.field {
+    &:not(.checkbox) {
+        @include row-grid(var(--offset-xxs));
+    }
+
+    &__label {
+        font-size: rem(18);
+        font-weight: 600;
+        letter-spacing: 0.36px;
+
+        @include media('1024', max) {
+            font-size: rem(16);
+            letter-spacing: 0.32px;
+        }
+    }
+}
+

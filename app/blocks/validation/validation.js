@@ -6,16 +6,18 @@ app.validation = {
 
         let defaultConfig = {
             // class of the parent element where the error/success class is added
-            classTo: 'form-item',
+            classTo: 'field',
             errorClass: 'error',
             successClass: 'success',
             // class of the parent element where error text element is appended
-            errorTextParent: 'form-item',
+            errorTextParent: 'field',
             // type of element to create for the error text
             errorTextTag: 'span',
             // class of the error text element
             errorTextClass: 'error-text'
         };
+
+        if (!forms.length) return;
 
         // create the pristine instance
         forms.forEach((form) => {
@@ -54,20 +56,6 @@ app.validation = {
             if (this.value.match('_')) {
                 mask.masked.reset();
             }
-        }); */
-
-        /* $('form').on('sumbit', function (e) {
-            e.preventDefault();
-
-            $.ajax({
-                type: "POST",
-                url: "send.php",
-                data: $(this).serialize(),
-            });
-            $('.form__input').removeClass('valid');
-            $(this).find("input").val("");
-            $('form').trigger('reset');
-            return false;
         }); */
     },
 };

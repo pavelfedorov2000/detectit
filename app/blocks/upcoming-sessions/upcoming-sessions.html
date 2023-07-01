@@ -1,4 +1,4 @@
-<section class="section">
+<section class="section upcoming-sessions section--padding-bottom_xl">
     <div class="container">
         @@include("blocks/title_container/title_container.html", {
             "offset": "xlxs",
@@ -9,8 +9,8 @@
             }
         })
         <div class="upcoming-sessions-table">
-            <div class="grid-row upcoming-sessions-table__row">
-                <div class="grid-col-4">
+            <div class="upcoming-sessions-table__row">
+                <div class="upcoming-sessions-table__info">
                     <div class="upcoming-sessions-table__text">
                         27 февраля 2023, Понедельник
                     </div>
@@ -18,20 +18,130 @@
                         Cotton Hall (Сторожёвская 15а)
                     </div>
                 </div>
-                <div class="grid-col-2">
+                <div class="upcoming-sessions-table__time">
                     <div class="upcoming-sessions-table__text">19:00</div>
                 </div>
-                <div class="grid-col-3">
+                <div class="upcoming-sessions-table__price">
                     <div class="upcoming-sessions-table__text">10 руб. с детектива</div>
                     <div class="upcoming-sessions-table__subtext">(оплата наличными)</div>
                 </div>
-                <div class="grid-col-3">
+                <div class="upcoming-sessions-table__btns-col">
                     <div class="btns upcoming-sessions-table__btns btns--col">
                         @@loop("blocks/button/button.html", [{
                             "href": "#",
                             "border": true,
+                            "class": "upcoming-sessions-table__btn",
                             "text": "Записаться",
                         }, {
+                            "class": "upcoming-sessions-table__btn",
+                            "transparent": true,
+                            "fancybox": true,
+                            "data": {
+                                "attr": "src",
+                                "value": "#participants-popup"
+                            },
+                            "text": "Список команд",
+                        }])
+                    </div>
+                </div>
+            </div>
+            <div class="upcoming-sessions-table__row">
+                <div class="upcoming-sessions-table__info">
+                    <div class="upcoming-sessions-table__text">
+                        28 февраля 2023, Вторник
+                    </div>
+                    <div class="upcoming-sessions-table__subtext">
+                        Cotton Hall (Сторожёвская 15а)
+                    </div>
+                </div>
+                <div class="upcoming-sessions-table__time">
+                    <div class="upcoming-sessions-table__text">19:00</div>
+                </div>
+                <div class="upcoming-sessions-table__price">
+                    <div class="upcoming-sessions-table__text">10 руб. с детектива</div>
+                    <div class="upcoming-sessions-table__subtext">(оплата наличными)</div>
+                </div>
+                <div class="upcoming-sessions-table__btns-col">
+                    <div class="btns upcoming-sessions-table__btns btns--col">
+                        @@loop("blocks/button/button.html", [{
+                            "href": "#",
+                            "border": true,
+                            "class": "upcoming-sessions-table__btn",
+                            "text": "Записаться",
+                        }, {
+                            "class": "upcoming-sessions-table__btn",
+                            "transparent": true,
+                            "fancybox": true,
+                            "data": {
+                                "attr": "src",
+                                "value": "#participants-popup"
+                            },
+                            "text": "Список команд",
+                        }])
+                    </div>
+                </div>
+            </div>
+            <div class="upcoming-sessions-table__row">
+                <div class="upcoming-sessions-table__info">
+                    <div class="upcoming-sessions-table__text">
+                        2 марта 2023, Четверг
+                    </div>
+                    <div class="upcoming-sessions-table__subtext">
+                        Online
+                    </div>
+                </div>
+                <div class="upcoming-sessions-table__time">
+                    <div class="upcoming-sessions-table__text">19:00</div>
+                </div>
+                <div class="upcoming-sessions-table__price">
+                    <div class="upcoming-sessions-table__text">50 руб. за команду</div>
+                    <div class="upcoming-sessions-table__subtext">(оплата онлайн)</div>
+                </div>
+                <div class="upcoming-sessions-table__btns-col">
+                    <div class="btns upcoming-sessions-table__btns btns--col">
+                        @@loop("blocks/button/button.html", [{
+                            "href": "#",
+                            "class": "upcoming-sessions-table__btn",
+                            "border": true,
+                            "text": "Записаться <span>на онлайн</span>",
+                        }, {
+                            "class": "upcoming-sessions-table__btn",
+                            "transparent": true,
+                            "fancybox": true,
+                            "data": {
+                                "attr": "src",
+                                "value": "#participants-popup"
+                            },
+                            "text": "Список команд",
+                        }])
+                    </div>
+                </div>
+            </div>
+            <div class="upcoming-sessions-table__row">
+                <div class="upcoming-sessions-table__info">
+                    <div class="upcoming-sessions-table__text">
+                        5 марта 2023, Воскресение
+                    </div>
+                    <div class="upcoming-sessions-table__subtext">
+                        Online
+                    </div>
+                </div>
+                <div class="upcoming-sessions-table__time">
+                    <div class="upcoming-sessions-table__text">17:00</div>
+                </div>
+                <div class="upcoming-sessions-table__price">
+                    <div class="upcoming-sessions-table__text">50 руб. за команду</div>
+                    <div class="upcoming-sessions-table__subtext">(оплата онлайн)</div>
+                </div>
+                <div class="upcoming-sessions-table__btns-col">
+                    <div class="btns upcoming-sessions-table__btns btns--col">
+                        @@loop("blocks/button/button.html", [{
+                            "href": "#",
+                            "class": "upcoming-sessions-table__btn",
+                            "border": true,
+                            "text": "Записаться <span>на онлайн</span>",
+                        }, {
+                            "class": "upcoming-sessions-table__btn",
                             "transparent": true,
                             "fancybox": true,
                             "data": {

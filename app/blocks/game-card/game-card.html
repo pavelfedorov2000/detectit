@@ -1,28 +1,28 @@
 <article class="game-card@@if(!context.class){ grid-col-3 grid-col-lg-4 grid-col-sm-2}@@if(context.class){ @@class}">
     @@include("blocks/img/img.html", {
-       "class": "game-card__picture",
-       "cover": true,
-       "src": "@@img.src",
-       "width": "@@if(context.img.width){@@img.width}@@if(!context.img.width){280}",
-       "height": "@@if(context.img.height){@@img.height}@@if(!context.img.height){450}",
+        "class": "game-card__picture",
+        "cover": true,
+        "src": "@@img.src",
+        "width": "@@if(context.img.width){@@img.width}@@if(!context.img.width){280}",
+        "height": "@@if(context.img.height){@@img.height}@@if(!context.img.height){450}",
     })
     <div class="game-card__content">
         @@include("blocks/title/title.html", {
-           "class": "game-card__title",
-           "level": "3",
-           "text": "@@title",
+            "class": "game-card__title",
+            "level": "3",
+            "text": "@@title",
         })
     </div>
     <div class="game-card__overlay">
         @@include("blocks/button/button.html", {
             @@if(!context.popup){"href": "#",}
-           "border": true,
-           "class": "game-card__btn",
-           @@if(context.popup){"fancybox": true,}
-           @@if(context.popup){"data": {
-                "attr": "src",
-                "value": "#secret-popup"
-           },}
+            "border": true,
+            "class": "game-card__btn",
+            @@if(context.popup){"fancybox": true,}
+            @@if(context.popup){"data": {
+                    "attr": "src",
+                    "value": "#secret-popup"
+            },}
            "text": "@@if(context.btn){@@btn}@@if(!context.btn){Сыграть}",
         })
     </div>

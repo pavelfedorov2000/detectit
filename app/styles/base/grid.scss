@@ -58,8 +58,6 @@
     }
 }
 
-// 12-колоночная сетка на гридах (и не нужен никакой бутсрап)
-
 .grid-row {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
@@ -98,10 +96,6 @@
             }
         }
     }
-
-    /* &-5 {
-        grid-column: span 5;
-    } */
 
     &-6 {
         grid-column: span 6;

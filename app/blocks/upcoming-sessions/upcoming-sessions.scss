@@ -1,10 +1,62 @@
+.upcoming-sessions {
+    background-image: url(../images/content/sessions-bg.jpg);
+    @include bg(cover);
+}
+
 .upcoming-sessions-table {
     &__row {
         @include padding-y(var(--offset-s));
+        @include row-grid(var(--offset-s));
         border-bottom: var(--border-style) var(--border-width) #424242;
+        
+        @include media('768', min) {
+            grid-template-columns: repeat(12, 1fr);
+            grid-template-areas:
+            'info info info info time time time time time btns btns btns'
+            'info info info info price price price price price btns btns btns'
+            ;
+        }
+
+        @include media('1025', min) {
+            grid-template-areas:
+            'info info info info time time price price price btns btns btns'
+            ;
+        }
 
         &:first-child {
             border-top: var(--border-style) var(--border-width) #424242;
+        }
+    }
+
+    &__info {
+        @include media('768', min) {
+            grid-area: info;
+        }
+    }
+
+    &__time {
+        @include media('768', min) {
+            grid-area: time;
+        }
+    }
+
+    &__price {
+        @include media('768', min) {
+            grid-area: price;
+        }
+    }
+
+    &__btns-col {
+        @include media('768', min) {
+            grid-area: btns;
+        }
+
+        @include media('1025', min) {
+            justify-self: end;
+        }
+
+        @include media('767', max) {
+            margin-top: var(--offset-s);
         }
     }
 
@@ -13,6 +65,11 @@
         font-size: rem(18);
         font-weight: 600;
         letter-spacing: 0.36px;
+
+        @include media('1024', max) {
+            font-size: rem(16);
+            letter-spacing: 0.32px;
+        }
     }
 
     &__subtext {
@@ -22,5 +79,20 @@
 
     &__btns {
         gap: var(--offset-xxs);
+
+        @include media('767', max) {
+            flex-direction: row;
+            gap: var(--offset-m);
+        }
+    }
+
+    &__btn {
+        white-space: nowrap;
+
+        .btn__text span {
+            @include media('1024', max) {
+                display: none;
+            }
+        }
     }
 }

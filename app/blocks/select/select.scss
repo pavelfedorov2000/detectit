@@ -7,14 +7,17 @@
 		@include flex-center-between;
 		cursor: pointer;
         text-align: left;
-        transition: var(--transition300ms) background-color, var(--transition300ms) color;
+        color: var(--gray-c2);
+        transition: var(--transition) border-color, var(--transition) color;
 
 		&-arrow {
-            fill: var(--black);
-			transition: var(--transition300ms) transform, var(--transition300ms) fill;
+            fill: var(--white);
+			transition: var(--transition) transform;
 		}
 
 		&[aria-expanded="true"] {
+            color: var(--white);
+            border-color: var(--white);
 
             #{$this} {
                 &__toggle-arrow {
@@ -28,44 +31,61 @@
 				}
 			}
 		}
+
+        @media (any-hover: hover) {
+            &:hover {
+                color: var(--white);
+                border-color: var(--white);
+            }
+        }
 	}
 
 	&__dropdown {
 		position: absolute;
 		left: 0;
 		right: 0;
-		transition: var(--transition300ms) all;
+		transition: var(--transition) all;
 		z-index: 25;
 		@include hide();
 	}
 
     &__content {
-        /* overflow-y: auto;
-        scrollbar-width: thin;
-        scrollbar-color: rgb(var(--dark-gray-rgb));
-
-        &::-webkit-scrollbar {
-            
-        }
-
-        &::-webkit-scrollbar-thumb {
-            
-        } */
+        padding: var(--offset-xxs) var(--offset-s);
+        background-color: var(--dark);
+        border-right: var(--border);
+        border-bottom: var(--border);
+        border-left: var(--border);
     }
 
 	&__input {
 		display: none;
 
 		&:checked+label {
-            color: var(--blue);
+            //color: var(--blue);
         }
 	}
 
 	&__label {
+        @include padding-y(var(--offset-xs));
 		@include flex-center-y;
 		width: 100%;
 		cursor: pointer;
+        color: var(--gray-ed);
+        font-size: rem(16);
 		overflow: hidden;
-        transition: var(--transition300ms) color;
+        transition: var(--transition) color;
+
+        @include media('1024', max) {
+            font-size: rem(14);
+        }
+
+        @include media('500', max) {
+            @include padding-y(var(--offset-xxs));
+            font-size: rem(12);
+        }
+
+        &:not(:last-child) {
+            border-bottom: var(--border-gray);
+        }
 	}
 }

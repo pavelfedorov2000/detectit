@@ -26,6 +26,14 @@
 
         &_xlxs {
             padding-bottom: var(--offset-xlxs);
+
+            @include media('1024', max) {
+                padding-bottom: var(--offset-xl);
+            }
+
+            @include media('500', max) {
+                padding-bottom: var(--offset-l);
+            }
         }
     }
 }

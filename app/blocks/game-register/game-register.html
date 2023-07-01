@@ -1,0 +1,122 @@
+<section class="section game-register section--padding-bottom_xl">
+    <div class="container">
+        @@include("blocks/title_container/title_container.html", {
+            "offset": "xlxs",
+            "title": {
+                "level": "2",
+                "class": "suptitle",
+                "text": "Регистрация на мероприятие",
+            }
+        })
+        <form action="#" class="grid-row register-form js-form">
+            <fieldset class="register-form__common">
+                <legend class="register-form__legend">Данные игры:</legend>
+                <div class="register-form__fields">
+                    @@loop("blocks/field/field.html", [{
+                        "label": "Название команды",
+                        "name": "team_name",
+                        "placeholder": "Введите название команды",
+                        "required": true,
+                    }, {
+                        "inputType": "number",
+                        "label": "Количество игроков",
+                        "name": "players",
+                        "placeholder": "Введите количество игроков (от 4 до 10)",
+                        "min": "4",
+                        "max": "10",
+                        "required": true,
+                    }])
+                    <div class="select">
+                        <button class="input select__toggle" aria-controls="event-date" aria-expanded="false" type="button">
+                            <span class="select__toggle-text">Введите дату мероприятия</span>
+                            @@include('blocks/icons/drop-arrow.html', {
+                                "class": "select__toggle-arrow"
+                            })
+                        </button>
+                        <div id="event-date" class="select__dropdown">
+                            <div class="select__content">
+                                <input id="eventDate0" class="select__input" type="radio" name="event_date" checked>
+                                <label for="eventDate0" tabindex="0" class="select__label" data-value="Введите дату мероприятия">
+                                    Введите дату мероприятия
+                                </label>
+                                <input id="eventDate1" class="select__input" type="radio" name="event_date">
+                                <label for="eventDate1" tabindex="0" class="select__label" data-value="27 февраля 2023, Понедельник / Cotton Hall">
+                                    27 февраля 2023, Понедельник / Cotton Hall
+                                </label>
+                                <input id="eventDate2" class="select__input" type="radio" name="event_date">
+                                <label for="eventDate2" tabindex="0" class="select__label" data-value="28 февраля 2023, Вторник / Cotton Hall">
+                                    28 февраля 2023, Вторник / Cotton Hall
+                                </label>
+                                <input id="eventDate3" class="select__input" type="radio" name="event_date">
+                                <label for="eventDate3" tabindex="0" class="select__label" data-value="2 марта 2023, Четверг / Online">
+                                    2 марта 2023, Четверг / Online
+                                </label>
+                                <input id="eventDate4" class="select__input" type="radio" name="event_date">
+                                <label for="eventDate4" tabindex="0" class="select__label" data-value="5 марта 2023, Воскресение / Online">
+                                    5 марта 2023, Воскресение / Online
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </fieldset>
+            <fieldset class="register-form__personal">
+                <legend class="register-form__legend">Личные данные</legend>
+                <div class="register-form__fields">
+                    @@loop("blocks/field/field.html", [{
+                        "inputType": "tel",
+                        "label": "Номер телефона",
+                        "name": "phone",
+                        "placeholder": "Введите номер телефона",
+                        "required": true,
+                    }, {
+                        "inputType": "email",
+                        "label": "Email",
+                        "name": "email",
+                        "placeholder": "Введите email",
+                        "required": true,
+                    }, {
+                        "label": "Промокод",
+                        "name": "promocode",
+                        "placeholder": "Введите промокод, если есть",
+                    }])
+                </div>
+            </fieldset>
+            <div class="register-form__attention text-content">
+                <strong class="register-form__strong">Важно</strong>
+                <p>Для участия в игре необходимо заполнить форму регистрации.</p>
+                <p>Пожалуйста, будьте особенно внимательны, когда указываете Ваш номер телефона и электронный адрес.</p>
+                <p>После нашего подтверждения, ваша команда будет зарегистрирована и появится в списке участников по кнопке «список команд».</p>
+            </div>
+            <div class="register-form__footer">
+                <div class="field register-form__item">
+                    <span class="field__label">Это ваша первая игра в Detectit?</span>
+                    <div class="btns register-form__radios">
+                        @@loop("blocks/radio/radio.html", [{
+                            "isChecked": true,
+                            "name": "isFirstGame",
+                            "text": "Да",
+                        }, {
+                            "name": "isFirstGame",
+                            "text": "Нет",
+                        }])
+                    </div>
+                </div>
+                @@include("blocks/checkbox/checkbox.html", {
+                    "isChecked": true,
+                    "class": "field register-form__agree",
+                    "name": "politics_agree",
+                    "text": "Я согласен с политикой обработки персональных данных",
+                    "required": true,
+                    "requiredMessage": "Необходимо принять условия"
+                })
+                @@include("blocks/button/button.html", {
+                    "type": "submit",
+                    "border": true,
+                    "class": "register-form__btn",
+                    "text": "Записаться",
+                })
+            </div>
+        </form>
+    </div>
+</section>

@@ -1,6 +1,8 @@
 .radiobutton {
-    $this: &; // .radio
+    $this: &;
 
+    cursor: pointer;
+    @include padding-y(var(--offset-xxs));
     @include flex-center-y;
 
     &__input {
@@ -13,8 +15,7 @@
         &:checked ~ #{$this} {
             &__style {
                 &:before {
-                    content: '';
-                    position: absolute;
+                    opacity: 1;
                 }
             }
         }
@@ -22,11 +23,31 @@
 
     &__style {
         position: relative;
+        margin-right: var(--offset-s);
         flex-shrink: 0;
-        transition: var(--transition) border-color, var(--transition) background-color;
+        @include round(var(--icon-size));
+        border: var(--border);
+
+        &:before {
+            content: '';
+            @include position-center-xy;
+            @include round(rem(8));
+            background-color: var(--white);
+            opacity: 0;
+            transition: var(--transition) opacity;
+        }
     }
 
     &__text {
+        font-size: rem(16);
         transition: var(--transition) color;
+
+        @include media('1024', max) {
+            font-size: rem(14);
+        }
+
+        @include media('500', max) {
+            font-size: rem(12);
+        }
     }
 }

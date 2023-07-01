@@ -1,7 +1,14 @@
 .checkbox {
-    $this: &; // .checkbox
+    $this: &;
 
+    cursor: pointer;
+    position: relative;
+    padding-bottom: var(--offset-l);
     @include flex-center-y;
+
+    @include media('500', max) {
+        padding-bottom: var(--offset-m);
+    }
 
     &__input {
         width: 1px;
@@ -13,11 +20,7 @@
         &:checked ~ #{$this} {
             &__style {
                 &:before {
-                    content: '';
-                    position: absolute;
-                    @include position-center-y;
-                    //background-image: url(../images/check.svg);
-                    //@include bg(contain);
+                    opacity: 1;
                 }
             }
         }
@@ -25,11 +28,39 @@
 
     &__style {
         position: relative;
+        margin-right: var(--offset-s);
         flex-shrink: 0;
-        transition: var(--transition) border-color, var(--transition) background-color;
+        width: var(--icon-size);
+        height: var(--icon-size);
+        border: var(--border);
+
+        &:before {
+            content: '';
+            @include position-center-xy;
+            width: rem(11);
+            height: rem(10);
+            background-image: url(../images/icons/check.svg);
+            @include bg(contain);
+            opacity: 0;
+            transition: var(--transition) opacity;
+        }
     }
 
     &__text {
-        transition: var(--transition) color;
+        font-size: rem(16);
+
+        @include media('1024', max) {
+            font-size: rem(14);
+        }
+
+        @include media('500', max) {
+            font-size: rem(12);
+        }
+    }
+
+    .pristine-error {
+        position: absolute;
+        bottom: 0;
+        left: 0;
     }
 }
