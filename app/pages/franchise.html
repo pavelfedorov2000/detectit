@@ -2,10 +2,19 @@
 <div class="wrapper">
     @@include('blocks/layout/layout.html')
     <main class="page">
-        @@include("blocks/breadcrumbs/breadcrumbs.html", {
-            "currentPage": "Франшиза"
-        })
+        <div class="page-top">
+            <div class="container">
+                @@include("blocks/breadcrumbs/breadcrumbs.html", {
+                    "currentPage": "Франшиза"
+                })
+            </div>
+            @@include('blocks/benefits-section/benefits-section.html')
+            @@include('blocks/geography-section/geography-section.html')
+        </div>
     </main>
+    @@include('blocks/any-questions/any-questions.html', {
+        "title": "Хотите обсудить корпоратив?"
+    })
     @@include('blocks/footer/footer.html')
 </div>
 @@include("blocks/link/link.html")

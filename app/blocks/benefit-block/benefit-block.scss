@@ -1,0 +1,67 @@
+.benefit-block {
+    $this: &;
+
+    @include row-grid(var(--offset-l));
+
+    @include media('500', max) {
+        row-gap: var(--offset-s);
+    }
+    
+    @include media('1025', min) {
+        align-items: center;
+        grid-template-columns: repeat(12, 1fr);
+    }
+
+    &__picture,
+    &__content {
+        @include media('1025', min) {
+            grid-row: 1 / 2;
+        }
+    }
+
+    &__picture {
+        @include media('1025', min) {
+            grid-column: span 6;
+        }
+    }
+
+    &__content {
+        @include media('1025', min) {
+            grid-column: 8 / -1;
+        }
+
+        p {
+            color: var(--gray-ed);
+        }
+    }
+
+    &__title {
+        &:not(:last-child) {
+            margin-bottom: var(--offset-m);
+
+            @include media('1024', max) {
+                margin-bottom: var(--offset-s);
+            }
+
+            @include media('500', max) {
+                margin-bottom: var(--offset-xxs);
+            }
+        }
+    }
+
+    &:nth-child(even) {
+        #{$this} {
+            &__picture {
+                @include media('1025', min) {
+                    grid-column: 7 / -1;
+                }
+            }
+
+            &__content {
+                @include media('1025', min) {
+                    grid-column: 1 / span 5;
+                }
+            }
+        }
+    }
+}

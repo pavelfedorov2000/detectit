@@ -15,3 +15,43 @@
     }
 }
 
+.input {
+    width: 100%;
+    padding: var(--offset-s) var(--offset-m);
+    background-color: transparent;
+    border: var(--border-gray);
+    font-size: rem(16);
+    font-weight: 600;
+    color: var(--white);
+    transition: var(--transition) border-color;
+
+    @include media('1024', max) {
+        font-size: rem(14);
+    }
+
+    @include media('500', max) {
+        padding: var(--offset-xs) var(--offset-s);
+        font-size: rem(12);
+    }
+
+    &:focus {
+        border-color: var(--white);
+    }
+
+    &::placeholder {
+        color: var(--gray-c2);
+    }
+
+    &[aria-invalid="true"] {
+        border-color: var(--error);
+        background-image: url(../images/icons/attention.svg);
+        background-size: var(--icon-size);
+        background-position: calc(100% - var(--offset-m)) 50%;
+        background-repeat: no-repeat;
+    }
+}
+
+textarea {
+    min-height: rem(112);
+}
+

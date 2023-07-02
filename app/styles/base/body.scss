@@ -26,9 +26,16 @@ a {
 .text-content {
     @include flex-column-start;
 
+    h2 {
+        margin-bottom: var(--title-offset_m);
+    }
+
     p {
-        margin-bottom: var(--space-paragraph);
         font-size: rem(18);
+
+        &:not(:last-child) {
+            margin-bottom: var(--space-paragraph);
+        }
 
         @include media('1024', max) {
             font-size: rem(16);
@@ -51,7 +58,9 @@ a {
     &--offset-paragraph {
         &_s {
             p {
-                margin-bottom: var(--space-paragraph_s);
+                &:not(:last-child) {
+                    margin-bottom: var(--space-paragraph_s);
+                }
 
                 & + .btn,
                 & + .btns {

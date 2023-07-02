@@ -1,0 +1,44 @@
+<aside class="section any-questions">
+    <div class="container">
+        <div class="grid-row">
+            <div class="grid-col-5 text-content">
+                @@include("blocks/title/title.html", {
+                    "class": "decor-title",
+                    "level": "2",
+                    "text": "@@title",
+                })
+                <p>
+                    По всем интересующим вас вопросам можно обратиться к нам на почту <a href="mailto:detectit@inbox.ru">detectit@inbox.ru</a> или заполнить форму и мы свяжемся с вами.
+                </p>
+            </div>
+            <form class="grid-col-6 contact-form" action="#">
+                <div class="contact-form__fields">
+                    @@loop("blocks/field/field.html", [{
+                        "inputType": "tel",
+                        "label": "Имя",
+                        "name": "phone",
+                        "placeholder": "Введите ваше имя",
+                        "required": true,
+                    }, {
+                        "inputType": "email",
+                        "label": "Email",
+                        "name": "email",
+                        "placeholder": "Введите email",
+                        "required": true,
+                    }, {
+                        "textarea": true,
+                        "label": "Сообщение",
+                        "name": "message",
+                        "placeholder": "Введите ваше сообщение",
+                    }])
+                </div>
+                @@include("blocks/button/button.html", {
+                    "type": "submit",
+                    "class": "contact-form__btn",
+                    "border": true,
+                    "text": "Отправить",
+                })
+            </form>
+        </div>
+    </div>
+</aside>

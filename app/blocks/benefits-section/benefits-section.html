@@ -1,0 +1,14 @@
+<section class="section section--without_padding-top section--padding-bottom_xxl">
+    <div class="container">
+        @@include("blocks/title_container/title_container.html", {
+            "title": {
+                "level": "2",
+                "class": "h1 decor-title",
+                "text": "Наши преимущества",
+            }
+        })
+        <div class="grid-row grid-row--full">
+            @@loop("blocks/benefit-block/benefit-block.html", "../resources/assets/benefits.json")
+        </div>
+    </div>
+</section>

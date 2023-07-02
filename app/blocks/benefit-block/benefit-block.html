@@ -1,0 +1,18 @@
+<div class="grid-col-12 benefit-block">
+    <div class="benefit-block__picture">
+        @@include("blocks/img/img.html", {
+            "cover": true,
+            "src": "@@src",
+            "width": "588",
+            "height": "392",
+        })
+    </div>
+    <div class="benefit-block__content text-content">
+        @@include("blocks/title/title.html", {
+            "class": "suptitle benefit-block__title",
+            "level": "3",
+            "text": "@@title",
+        })
+        <p>@@text</p>
+    </div>
+</div>

@@ -66,6 +66,10 @@
     @include media('767', max) {
         grid-template-columns: repeat(4, 1fr);
     }
+
+    &--full {
+        row-gap: var(--offset-l);
+    }
 }
 
 .grid-col {
@@ -94,6 +98,14 @@
             @include media('500', max) {
                 padding-top: var(--offset-m);
             }
+        }
+    }
+
+    &-5 {
+        grid-column: span 5;
+
+        & + #{$this}-6 {
+            grid-column: 7 / -1;
         }
     }
 
@@ -130,8 +142,8 @@
         }
     }
 
-    &-9 {
-        grid-column: span 9;
+    &-12 {
+        grid-column: 1 / -1;
     }
 
     &-lg {

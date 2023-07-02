@@ -89,6 +89,11 @@
     &__btn {
         white-space: nowrap;
 
+        @include media('1025', min) {
+            min-width: rem(248);
+            text-align: center;
+        }
+
         .btn__text span {
             @include media('1024', max) {
                 display: none;

@@ -1,7 +1,3 @@
-.games-list {
-    @include row-grid(var(--offset-l));
-}
-
 .game-article {
     @include media('1025', min) {
         display: grid;
