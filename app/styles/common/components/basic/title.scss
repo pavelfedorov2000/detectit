@@ -40,7 +40,7 @@ h5 {
 }
 
 .decor-title {
-    @include gradient-text(linear-gradient(#eee, #333));
+    @include gradient-text(url(../images/icons/title-bg.png));
 }
 
 .suptitle,
@@ -66,7 +66,7 @@ h4 {
     }
 }
 
-h {
+h, .h {
     &1,
     &2,
     &3,
@@ -80,22 +80,6 @@ h {
     &5,
     &6 {
         font-family: var(--main-font);
-    }
-
-    &1 {
-        font-size: rem(56);
-        line-height: 1.2;
-        letter-spacing: 2.24px;
-
-        @include media('1024', max) {
-            font-size: rem(40);
-            letter-spacing: 1.6px;
-        }
-
-        @include media('500', max) {
-            font-size: rem(30);
-            letter-spacing: 1.2px;
-        }
     }
 
     &3 {
@@ -128,6 +112,24 @@ h {
         @include media('500', max) {
             font-size: rem(14);
             letter-spacing: 0.28px;
+        }
+    }
+}
+
+h {
+    &1 {
+        font-size: rem(56);
+        line-height: 1.2;
+        letter-spacing: 2.24px;
+
+        @include media('1024', max) {
+            font-size: rem(40);
+            letter-spacing: 1.6px;
+        }
+
+        @include media('500', max) {
+            font-size: rem(30);
+            letter-spacing: 1.2px;
         }
     }
 }

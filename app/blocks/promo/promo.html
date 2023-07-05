@@ -1,15 +1,16 @@
-<!-- style="background-image: url(assets/images/content/promo-bg.jpg);" -->
-<div class="promo">
-    <picture class="promo__bg">
-        <source type="image/webp" srcset="assets/images/content/@@bgi.webp">
-        <source type="image/webp" media="(max-width: 1024px)" srcset="assets/images/content/@@bgi_tablet.webp">
-        <source type="image/webp" media="(max-width: 500px)" srcset="assets/images/content/@@bgi_mobile.webp">
-        <source media="(max-width: 1024px)" srcset="assets/images/content/@@bgi_tablet.jpg">
-        <source media="(max-width: 500px)" srcset="assets/images/content/@@bgi_mobile.jpg">
-        <img class="img-cover" src="assets/images/content/@@bgi.jpg" width="1920" height="904" alt="" loading="lazy">
-    </picture>
+<div class="promo" @@if(context.bgi){style="background-image: url(@@bgi)"}>
+    @@if(!context.bgi){
+        <picture class="promo__bg">
+            <source type="image/webp" srcset="assets/images/content/@@bgi.webp">
+            <source type="image/webp" media="(max-width: 1024px)" srcset="assets/images/content/@@bgi_tablet.webp">
+            <source type="image/webp" media="(max-width: 500px)" srcset="assets/images/content/@@bgi_mobile.webp">
+            <source media="(max-width: 1024px)" srcset="assets/images/content/@@bgi_tablet.jpg">
+            <source media="(max-width: 500px)" srcset="assets/images/content/@@bgi_mobile.jpg">
+            <img class="img-cover" src="assets/images/content/@@bgi.jpg" width="1920" height="904" alt="" loading="lazy">
+        </picture>
+    }
     <div class="promo__body">
-        <div class="container promo__container">
+        <div class="container promo__container@@if(context.outer){ promo__container--outer}">
             <div class="promo__inner@@if(context.column){ promo__inner--column}">
                 <div class="promo__content">
                     @@if(context.suptitle){
@@ -32,12 +33,18 @@
                         })
                     }
                     <div class="btns promo__btns">
-                        @@include("blocks/button/button.html", {
-                            "href": "#",
-                            "border": true,
-                            "class": "promo__btn",
-                            "text": "@@btn.text",
-                        })
+                        @@if(context.btn){
+                            @@include("blocks/button/button.html", {
+                                @@if(!context.btn.data){"href": "#",}
+                                "border": true,
+                                "class": "promo__btn",
+                                @@if(context.btn.data){"data": {
+                                    "attr": "@@btn.data.attr",
+                                    "value": "@@btn.data.value"
+                                },}
+                                "text": "@@btn.text",
+                            })
+                        }
                         @@if(context.secondBtn){
                             @@include("blocks/button/button.html", {
                                 "href": "#",

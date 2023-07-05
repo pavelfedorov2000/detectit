@@ -1,0 +1,27 @@
+<section class="section section--padding-top_xxl section--padding-bottom_xxl" style="background-image: url(assets/images/content/clouds-bg.jpg)">
+    <div class="container">
+        <div class="grid-row">
+            <div class="grid-col-6 text-content">
+                @@include("blocks/title/title.html", {
+                    "class": "h1 decor-title",
+                    "level": "2",
+                    "text": "Почему выбирают нас?",
+                })
+                <p>
+                    На нашем счёту уже более 150 игровых дней, проведённых в рамках регулярных игр и множество успешных корпоративов. Мы знаем как сделать ваше мероприятие атмосферным и увлекательным!
+                </p>
+                @@include("blocks/button/button.html", {
+                    "data": {
+                        "attr": "section",
+                        "value": "contact-us"
+                    },
+                    "border": true,
+                    "text": "Заказать корпоратив",
+                })
+            </div>
+            <div class="grid-col-6 grid-row">
+                @@include('blocks/numbers/numbers.html')
+            </div>
+        </div>
+    </div>
+</section>

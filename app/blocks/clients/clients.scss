@@ -1,0 +1,38 @@
+.clients-list {
+    --logoWidth: 220;
+    --logoHeight: 155;
+    --baseWidth: #{rem(var(--logoWidth))};
+
+    @include media('1024', max) {
+        --logoWidth: 117;
+        --logoHeight: 82;
+    }
+
+    @include media('500', max) {
+        --logoWidth: 60;
+        --logoHeight: 42;
+    }
+
+    @include grid-auto-fit(var(--baseWidth), var(--gap));
+
+    &__item {
+        @include flex-center;
+        background-color: var(--white);
+        aspect-ratio: var(--logoWidth) / var(--logoHeight);
+
+        picture {
+            display: block;
+            max-width: var(--logoWidth);
+            max-height: var(--logoHeight);
+        }
+
+        img {
+            --imWidth: attr(width);
+            --imgHeight: attr(height);
+
+            display: block;
+            width: calc(var(--imWidth) / var(--logoWidth) * 100%);
+            height: calc(var(--imgHeight) / var(--logoHeight) * 100%);
+        }
+    }
+}

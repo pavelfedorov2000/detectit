@@ -2,9 +2,24 @@
 <div class="wrapper">
     @@include('blocks/layout/layout.html')
     <main class="page">
+        @@include("blocks/promo/promo.html", {
+            "bgi": "assets/images/content/promo-corporate.jpg",
+            "title": "Detecti для вас и ваших коллег!",
+            "btn": {
+                "data": {
+                    "attr": "section",
+                    "value": "contact-us"
+                },
+                "text": "Заказать корпоратив"
+            }
+        })
         @@include("blocks/breadcrumbs/breadcrumbs.html", {
             "currentPage": "Корпоративы"
         })
+        @@include('blocks/corporates-with-detectit/corporates-with-detectit.html')
+        @@include('blocks/why-choose-us/why-choose-us.html')
+        @@include('blocks/play-online/play-online.html')
+        @@include('blocks/clients/clients.html')
     </main>
     @@include('blocks/any-questions/any-questions.html', {
         "title": "хотите обсудить корпоратив?"

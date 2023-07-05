@@ -16,6 +16,19 @@ document.addEventListener('DOMContentLoaded', () => {
         speed: 1000,
     });
 
+    const scrollBtns = document.querySelectorAll('[data-section]');
+
+    if (!scrollBtns) return;
+
+    scrollBtns.forEach((link) => {
+        link.addEventListener('click', () => {
+            window.scrollTo({
+                top: document.querySelector(`#${link.getAttribute('data-section')}`).offsetTop,
+                behavior: "smooth"
+            });
+        });
+    });
+
     /* const animatedItems = document.querySelectorAll('.animated');
 
     if (!animatedItems.length) return;

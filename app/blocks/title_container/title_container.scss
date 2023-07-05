@@ -3,6 +3,10 @@
     @include flex-center-between;
     flex-wrap: wrap;
 
+    & + .section {
+        padding-top: 0;
+    }
+
     &--offset {
         &_m {
             padding-bottom: var(--offset-m);

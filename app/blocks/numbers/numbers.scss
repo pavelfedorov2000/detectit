@@ -1,0 +1,70 @@
+.numbers {
+    grid-column: 1 / -1;
+    row-gap: rem(72);
+
+    @include media('1024', max) {
+        row-gap: var(--offset-xl);
+        grid-column: 3 / -3;
+    }
+
+    @include media('767', max) {
+        row-gap: var(--offset-m);
+        grid-column: 1 / -1;
+    }
+
+    @include media('500', max) {
+        padding-top: rem(30);
+    }
+
+    // .numbers__item
+
+    &__item {
+        @include row-grid(var(--offset-m));
+        justify-items: center;
+        text-align: center;
+        grid-column: span 4;
+
+        @include media('767', max) {
+            grid-column: span 2;
+        }
+
+        @include media('500', max) {
+            row-gap: var(--offset-xxs);
+        }
+
+        &:last-child {
+            @include media('767', max) {
+                grid-column: 1 / -1;
+            }
+        }
+
+        &:nth-child(1),
+        &:nth-child(2) {
+            @include media('768', min) {
+                grid-column: span 6;
+            }
+        }
+    }
+
+    // .numbers__item-value
+
+    &__item-value {
+        @extend %text-64;
+    }
+
+    // .numbers__item-property
+
+    &__item-property {
+        font-size: rem(16);
+        font-weight: 600;
+        text-transform: uppercase;
+
+        @include media('1024', max) {
+            font-size: rem(14);
+        }
+
+        @include media('500', max) {
+            font-size: rem(12);
+        }
+    }
+}

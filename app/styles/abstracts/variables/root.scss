@@ -6,7 +6,7 @@
     --dark-2: #2B2B32;
     --dark-3: #2A2A2A;
     --gray-c2: #c2c2c2;
-    --gray-cc: #CCCCCC;
+    --gray-cc: #ccc;
     --gray-ed: #EDEDED;
     --gray-62: #626262;
     --blue: #142040;
@@ -86,4 +86,22 @@
 	--border: var(--border-width) var(--border-style) var(--white);
     --border-gray: var(--border-width) var(--border-style) var(--gray-62);
 	--shadow: 0 10px 30px 15px rgba(7, 10, 18, 0.25);
+}
+
+%text-64 {
+    font-family: var(--second-font);
+    font-size: rem(64);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2.56px;
+
+    @include media('1024', max) {
+        font-size: rem(40);
+        letter-spacing: 1.6px;
+    }
+
+    @include media('500', max) {
+        font-size: rem(32);
+        letter-spacing: 1.28px;
+    }
 }

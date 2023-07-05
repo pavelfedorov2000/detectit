@@ -1,0 +1,29 @@
+.counter-list {
+    $this: &;
+
+    @include row-grid(var(--offset-l));
+
+    &__item {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        grid-template-rows: auto auto;
+        gap: var(--offset-xxs) var(--offset-l);
+        align-items: flex-start;
+
+        p {
+            grid-column: 2 / 3;
+        }
+    }
+
+    &__item-num {
+        @extend %text-64;
+        color: var(--gray-62);
+        grid-row: 1 / -1;
+
+        & + #{$this}__item-title {
+            &:last-child {
+                grid-row: 1 / -1;
+            }
+        }
+    }
+}
