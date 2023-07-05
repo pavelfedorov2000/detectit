@@ -2,7 +2,17 @@
 <div class="wrapper">
     @@include("blocks/layout/layout.html")
     <main class="page">
-        @@include("blocks/promo/promo.html")
+        @@include("blocks/promo/promo.html", {
+            "bgi": "promo-bg",
+            "suptitle": "Почувствуй себя",
+            "title": "Настоящим детективом",
+            "btn": {
+                "text": "Об игре подробнее"
+            },
+            "aside": {
+                "text": "Игра по мотивам реальных событий"
+            }
+        })
         @@include('blocks/video-section/video-section.html')
     </main>
     @@include("blocks/footer/footer.html")

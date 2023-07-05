@@ -2,15 +2,27 @@
 <div class="wrapper">
     @@include('blocks/layout/layout.html')
     <main class="page">
-        <div class="page-top">
-            <div class="container">
-                @@include("blocks/breadcrumbs/breadcrumbs.html", {
-                    "currentPage": "Франшиза"
-                })
-            </div>
-            @@include('blocks/benefits-section/benefits-section.html')
-            @@include('blocks/geography-section/geography-section.html')
-        </div>
+        @@include("blocks/promo/promo.html", {
+            "bgi": "promo-bg",
+            "column": true,
+            "title": "Франшиза",
+            "subtitle": "Detectit в вашем городе",
+            "btn": {
+                "text": "Хочу франшизу"
+            },
+            "secondBtn": {
+                "text": "Презентация франшизы"
+            },
+            "aside": {
+                "mt": "auto",
+                "text": "Detectit —<br> не только лучшая игра,<br> но ещё и прибыльный бизнес."
+            }
+        })
+        @@include("blocks/breadcrumbs/breadcrumbs.html", {
+            "currentPage": "Франшиза"
+        })
+        @@include('blocks/benefits-section/benefits-section.html')
+        @@include('blocks/geography-section/geography-section.html')
     </main>
     @@include('blocks/any-questions/any-questions.html', {
         "title": "Хотите обсудить корпоратив?"

@@ -26,6 +26,7 @@
 
 .section {
     @include padding-y(var(--section-padding));
+    @include bg(cover);
 
     &--padding {
         &-top {
@@ -63,8 +64,16 @@
     grid-template-columns: repeat(12, 1fr);
     column-gap: var(--gap);
 
+    @include media('1024', max) {
+        row-gap: var(--offset-l);
+    }
+
     @include media('767', max) {
         grid-template-columns: repeat(4, 1fr);
+    }
+
+    @include media('500', max) {
+        row-gap: var(--offset-m);
     }
 
     &--full {
@@ -90,7 +99,7 @@
             grid-column: 1 / -1;
         }
 
-        & + #{$this}-8 {
+        /* & + #{$this}-8 {
             @include media('1024', max) {
                 padding-top: var(--offset-l);
             }
@@ -98,11 +107,23 @@
             @include media('500', max) {
                 padding-top: var(--offset-m);
             }
-        }
+        } */
     }
 
     &-5 {
         grid-column: span 5;
+
+        @include media('1024', max) {
+            grid-column: 1 / -1;
+        }
+
+        & + #{$this}-5 {
+            grid-column: 7 / -2;
+
+            @include media('1024', max) {
+                grid-column: 1 / -1;
+            }
+        }
 
         & + #{$this}-6 {
             grid-column: 7 / -1;
@@ -120,13 +141,13 @@
             grid-column: 8 / -1;
 
             @include media('1024', max) {
-                padding-top: var(--offset-l);
+                //padding-top: var(--offset-l);
                 grid-column: 1 / -1;
             }
 
-            @include media('500', max) {
+            /* @include media('500', max) {
                 padding-top: var(--offset-m);
-            }
+            } */
         }
     }
 
