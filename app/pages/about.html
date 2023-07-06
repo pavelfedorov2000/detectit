@@ -1,6 +1,8 @@
 @@include("blocks/head/head.html", {"title": "Об игре"})
 <div class="wrapper">
-    @@include('blocks/layout/layout.html')
+    @@include('blocks/layout/layout.html', {
+        "menu": "about-menu"
+    })
     <main class="page">
         @@include("blocks/breadcrumbs/breadcrumbs.html", {
             "currentPage": "Об игре"

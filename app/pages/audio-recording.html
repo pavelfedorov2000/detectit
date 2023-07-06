@@ -1,6 +1,8 @@
 @@include("blocks/head/head.html", {"title": "Аудиозапись"})
 <div class="wrapper">
-    @@include('blocks/layout/layout.html')
+    @@include('blocks/layout/layout.html', {
+        "menu": "about-menu"
+    })
     <main class="page">
         @@include("blocks/promo/promo.html", {
             "class": "promo-audio",

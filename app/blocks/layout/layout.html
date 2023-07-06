@@ -1,3 +1,7 @@
-@@include("blocks/header/header.html")
+@@include("blocks/header/header.html", {
+    @@if(context.menu){"menu": "@@menu"}
+})
 @@include('blocks/location-popup/location-popup.html')
+@@include('blocks/tooltip-popup/tooltip-popup.html')
 @@include('blocks/secret-popup/secret-popup.html')
+@@include('blocks/game-participants-popup/game-participants-popup.html')

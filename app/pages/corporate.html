@@ -1,6 +1,8 @@
 @@include("blocks/head/head.html", {"title": "Корпоративы"})
 <div class="wrapper">
-    @@include('blocks/layout/layout.html')
+    @@include('blocks/layout/layout.html', {
+        "menu": "corporate-menu"
+    })
     <main class="page">
         @@include("blocks/promo/promo.html", {
             "bgi": "assets/images/content/promo-corporate.jpg",

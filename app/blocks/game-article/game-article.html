@@ -18,6 +18,9 @@
         <p>
             Контекст игры максимально приближён к ситуации реального расследования, а для поиска ответов не нужны конкретные знания — только логика, сообразительность и командная работа.
         </p>
+        @@if(context.text){
+            <p>@@text</p>
+        }
         <div class="btns game-article__btns">
             @@loop("blocks/button/button.html", [{
                 "href": "#",
@@ -28,7 +31,7 @@
                 "fancybox": true,
                 "data": {
                     "attr": "src",
-                    "value": "#participants-popup"
+                    "value": "#game-participants-popup"
                 },
                 "text": "Список команд",
             }])

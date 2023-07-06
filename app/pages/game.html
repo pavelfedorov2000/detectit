@@ -1,6 +1,8 @@
 @@include("blocks/head/head.html", {"title": "Лапландский демон"})
 <div class="wrapper">
-    @@include('blocks/layout/layout.html')
+    @@include('blocks/layout/layout.html', {
+        "menu": "games-menu"
+    })
     <main class="page">
         @@include("blocks/breadcrumbs/breadcrumbs.html", {
             "prevPage": "Предстоящие игры",

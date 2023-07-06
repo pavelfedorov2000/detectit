@@ -1,4 +1,13 @@
 .popup {
+    &--size {
+        &_xl {
+            padding: var(--offset-xlxs) var(--offset-xxl);
+            width: rem(1032);
+            background-color: var(--blue);
+            color: var(--white);
+        }
+    }
+
     &__close {
         padding: var(--offset-xxs);
 
@@ -14,5 +23,24 @@
             height: var(--size);
             fill: var(--white);
         }
+    }
+
+    &__top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: var(--offset-l);
+        padding-bottom: var(--offset-s);
+
+        &-wrap {
+            @include row-grid(var(--offset-xxs));
+        }
+    }
+
+    &__suptitle {
+        font-size: rem(14);
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.84px;
     }
 }

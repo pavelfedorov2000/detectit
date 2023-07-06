@@ -31,6 +31,7 @@
     "id": "reglament_heading_4",
     "controls": "reglament_collapse_4",
     "title": "Раунды",
+    "arrow_position_right": true,
     "text1": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur enim fugit delectus maxime possimus corrupti eligendi consequatur modi natus! Ipsa fuga consequatur hic asperiores atque consequuntur odio accusamus perferendis veniam?",
     "text2": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur enim fugit delectus maxime possimus corrupti eligendi consequatur modi natus! Ipsa fuga consequatur hic asperiores atque consequuntur odio accusamus perferendis veniam?",
     "text3": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur enim fugit delectus maxime possimus corrupti eligendi consequatur modi natus! Ipsa fuga consequatur hic asperiores atque consequuntur odio accusamus perferendis veniam?"

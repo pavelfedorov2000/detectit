@@ -6,7 +6,8 @@
                 "src": "assets/images/logo/logo"
             })
             @@include('blocks/menu/menu.html', {
-                "class": "header__menu"
+                "class": "header__menu",
+                @@if(context.menu){"menu": "@@menu"}
             })
             @@include("blocks/button/button.html", {
                 "class": "header__location",

@@ -68,6 +68,14 @@
             }
         }
 
+        &.active {
+            &::after {
+                @include media('1025', min) {
+                    width: 100%;
+                }
+            }
+        }
+ 
         @media (any-hover: hover) {
             &:hover {
                 &::after {

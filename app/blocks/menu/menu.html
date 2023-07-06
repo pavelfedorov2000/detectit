@@ -1,5 +1,5 @@
 <nav id="menu" class="menu@@if(context.class){ @@class}">
     <ul class="menu__list">
-        @@loop("blocks/button/button.html", "../resources/assets/menu.json")
+        @@loop("blocks/button/button.html", "../resources/assets/@@if(context.menu){@@menu}@@if(!context.menu){menu}.json")
     </ul>
 </nav>

@@ -1,0 +1,21 @@
+<div style="display: none;"
+    id="location-confirm-popup"
+    role="dialog"
+    class="tooltip-popup popup">
+    
+    <div class="btns">
+        @@loop("blocks/button/button.html", [{
+            "border": true,
+            "text": "Да",
+        }, {
+            "fancybox": true,
+            "data": {
+                "attr": "src",
+                "value": "#location-popup"
+            },
+            "border": true,
+            "text": "Нет",
+        }])
+    </div>
+</div>
+

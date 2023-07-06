@@ -62,14 +62,6 @@ ol.accordion-block {
             }
         }
 
-        @media (any-hover: hover) {
-            &:hover {
-                &::before {
-                    color: var(--gray-c2);
-                }
-            }
-        }
-
         &[aria-expanded="true"] {
             //margin-bottom: var(--offset-xxs);
 
@@ -161,6 +153,16 @@ ol.accordion-block {
             #{$this} {
                 &__toggle {
                     padding: var(--offset-xxs) 0 var(--offset-xxs) var(--offset-xl);
+
+                    @media (any-hover: hover) {
+                        &:hover {
+                            background-color: transparent;
+        
+                            &::before {
+                                color: var(--gray-c2);
+                            }
+                        }
+                    }
 
                     &-text {
                         @include media('1025', min) {
