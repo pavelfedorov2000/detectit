@@ -1,27 +1,96 @@
-<li class="accordion-item">
+<@@if(context.listItem){li}@@if(!context.listItem){div} class="accordion-item@@if(context.style){ accordion-item--style_@@style}">
     <h3 class="accordion-item__heading">
         <button class="btn accordion-item__toggle"
                 type="button"
                 id="@@id"
                 aria-controls="@@controls"
                 aria-expanded="@@if(context.isExpanded){true}@@if(!context.isExpanded){false}">
+            @@if(!context.arrow_position_right){
+                @@include('blocks/icons/drop-arrow.html', {
+                    "class": "accordion-item__toggle-arrow"
+                })
+            }
             <span class="accordion-item__toggle-text">@@title</span>
-            @@include('blocks/icons/drop-arrow.html', {
-                "class": "accordion-item__toggle-arrow"
-            })
+            @@if(context.arrow_position_right){
+                @@include('blocks/icons/drop-arrow.html', {
+                    "class": "accordion-item__toggle-arrow"
+                })
+            }
         </button>
     </h3>
-    <div class="accordion-item__content text-content"
+    <div class="accordion-item__content text-content text-content--offset-items_s"
          id="@@controls"
          aria-labelledby="@@id">
-        @@if(context.text1){
-            <p>@@text1</p>
+        @@if(context.section1){
+            <div class="grid-row">
+                @@if(context.section1){
+                    <section class="grid-col-9">
+                        @@if(context.section1.title){
+                            <h5>@@section1.title</h5>
+                        }
+                        @@if(context.section1.text){
+                            <p>@@section1.text</p>
+                        }
+                        @@if(context.section1.answer){
+                            <p>@@section1.answer</p>
+                        }
+                    </section>
+                }
+                @@if(context.section2){
+                    <section class="grid-col-9">
+                        @@if(context.section2.title){
+                            <h5>@@section2.title</h5>
+                        }
+                        @@if(context.section2.text){
+                            <p>@@section2.text</p>
+                        }
+                        @@if(context.section2.answer){
+                            <p>@@section2.answer</p>
+                        }
+                    </section>
+                }
+                @@if(context.section3){
+                    <section class="grid-col-9">
+                        @@if(context.section3.title){
+                            <h5>@@section3.title</h5>
+                        }
+                        @@if(context.section3.text){
+                            <p>@@section3.text</p>
+                        }
+                        @@if(context.section3.answer){
+                            <p>@@section3.answer</p>
+                        }
+                    </section>
+                }
+            </div>
         }
-        @@if(context.text2){
-            <p>@@text2</p>
-        }
-        @@if(context.text3){
-            <p>@@text3</p>
+        @@if(!context.section1){
+            @@if(!context.style){
+                <div class="grid-row">
+                    <div class="grid-col-9">
+                        @@if(context.text1){
+                            <p>@@text1</p>
+                        }
+                        @@if(context.text2){
+                            <p>@@text2</p>
+                        }
+                        @@if(context.text3){
+                            <p>@@text3</p>
+                        }
+                    </div>
+                </div>
+            }
+            @@if(context.style){
+                @@if(context.text1){
+                    <p>@@text1</p>
+                }
+                @@if(context.text2){
+                    <p>@@text2</p>
+                }
+                @@if(context.text3){
+                    <p>@@text3</p>
+                }
+            }
         }
     </div>
-</li>
+</@@if(context.listItem){li}@@if(!context.listItem){div}>

@@ -8,13 +8,16 @@ app.accordion = {
 
         accordionItemToggles.forEach((toggleBtn) => {
             toggleBtn.addEventListener('click', () => {
-                const accordionItemContent = toggleBtn.closest('.accordion-item').querySelector('.accordion-item__content');
+                const accordionItem = toggleBtn.closest('.accordion-item');
+                const accordionItemContent = accordionItem.querySelector('.accordion-item__content');
 
                 if (toggleBtn.getAttribute('aria-expanded') === 'false') {
                     toggleBtn.setAttribute('aria-expanded', true);
+                    accordionItem.classList.add('active');
                     accordionItemContent.style.maxHeight = accordionItemContent.scrollHeight + "px";
                 } else {
                     toggleBtn.setAttribute('aria-expanded', false);
+                    accordionItem.classList.remove('active');
                     accordionItemContent.style.maxHeight = null;
                 }
             });

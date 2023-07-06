@@ -5,52 +5,61 @@ ol.accordion-block {
 .accordion-item {
     $this: &;
 
-    border-bottom: var(--border-gray);
-
-    &:not(:first-child) {
-        padding-top: var(--offset-xxs);
-    }
-
-    &:not(:last-child) {
-        padding-bottom: var(--offset-xxs);
-    }
+    background: linear-gradient(133deg, #0F1526 0%, #0F1526 6.67%, #0E1526 13.33%, #0E1424 20.00%, #0D1323 26.67%, #0C1221 33.33%, #0B101E 40.00%, #0A0E1B 46.67%, #080D18 53.33%, #070B15 60.00%, #060913 66.67%, #050811 73.33%, #04070F 80.00%, #03060E 86.67%, #03060D 93.33%, #03060D 100%);
+    transition: var(--transition) padding-bottom;
     // .accordion-item__toggle
 
     &__toggle {
         position: relative;
-        padding-left: var(--offset-xl);
+        padding: var(--offset-s) var(--offset-m);
+        @include flex-center-y;
+        gap: var(--offset-m);
         width: 100%;
         text-align: left;
-        @include padding-y(var(--offset-xxs));
-        @include flex-center-y;
-        gap: var(--offset-s);
+        transition: var(--transition) background-color;
+
+        @include media('1024', max) {
+            @include padding-y(var(--offset-xs));
+        }
+
+        @include media('767', max) {
+            @include padding-x(var(--offset-s));
+        }
+
+        @media (any-hover: hover) {
+            &:hover {
+                background-color: var(--blue);
+            }
+        }
 
         &-text {
             flex-grow: 1;
-            font-size: rem(20);
+            font-size: rem(22);
             font-weight: 600;
             line-height: 1.6;
             letter-spacing: 0.4px;
             text-transform: uppercase;
+
+            @include media('1024', max) {
+                font-size: rem(16);
+                letter-spacing: 0.32px;
+            }
+
+            @include media('500', max) {
+                font-size: rem(14);
+                letter-spacing: 0.28px;
+            }
         }
 
         &-arrow {
-            width: var(--icon-size_l);
-            height: var(--icon-size_l);
+            flex-shrink: 0;
             fill: var(--gray-c2);
             transition: var(--transition) transform;
-        }
 
-        &::before {
-            content: '0'counter(accordion);
-            counter-increment: accordion;
-            position: absolute;
-            top: var(--offset-xs);
-            left: 0;
-            font-size: rem(20);
-            letter-spacing: 0.4px;
-            color: var(--gray-62);
-            transition: var(--transition) color;
+            @include media('768', min) {
+                width: var(--icon-size_l);
+                height: var(--icon-size_l);
+            }
         }
 
         @media (any-hover: hover) {
@@ -81,9 +90,114 @@ ol.accordion-block {
     // .accordion-item__content
 
     &__content {
-        padding-left: var(--offset-xl);
+        padding-left: var(--offset-xxxl);
         max-height: 0;
         overflow: hidden;
         transition: var(--transition) max-height;
+
+        @include media('1024', max) {
+            padding-right: var(--offset-m);
+        }
+
+        @include media('767', max) {
+            @include padding-x(var(--offset-s));
+        }
+
+        section {
+            &:not(:last-child) {
+                @include media('1025', min) {
+                    margin-bottom: var(--offset-xl);
+                }
+            }
+        }
+
+        h5, h6 {
+            font-size: rem(14);
+            letter-spacing: 0.84px;
+            color: var(--gray-c2);
+
+            & + p + p {
+                font-size: rem(16);
+                color: var(--white);
+                font-weight: 600;
+
+                @include media('1024', max) {
+                    font-size: rem(14);
+                }
+
+                @include media('500', max) {
+                    font-size: rem(12);
+                }
+            }
+        }
+
+        p {
+            color: var(--gray-ed);
+        }
+    }
+
+    &.active {
+        padding-bottom: var(--offset-xl);
+
+        @include media('767', max) {
+            padding-bottom: var(--offset-m);
+        }
+
+        #{$this}__content {
+            padding-top: var(--offset-s);
+        }
+    }
+
+    &--style {
+        &_counter {
+            padding-bottom: var(--offset-xxs);
+            border-bottom: var(--border-gray);
+            background: transparent;
+
+            &:not(:first-child) {
+                padding-top: var(--offset-xxs);
+            }
+
+            #{$this} {
+                &__toggle {
+                    padding: var(--offset-xxs) 0 var(--offset-xxs) var(--offset-xl);
+
+                    &-text {
+                        @include media('1025', min) {
+                            font-size: rem(20);
+                        }
+                    }
+
+                    &::before {
+                        content: '0'counter(accordion);
+                        counter-increment: accordion;
+                        position: absolute;
+                        top: var(--offset-xs);
+                        left: 0;
+                        font-size: rem(20);
+                        letter-spacing: 0.4px;
+                        color: var(--gray-62);
+                        transition: var(--transition) color;
+                    }
+                }
+
+                &__content {
+                    padding-left: var(--offset-xl);
+                }
+            }
+
+            &.active {
+                padding-bottom: 0;
+
+                @include media('767', max) {
+                    padding-bottom: 0;
+                }
+
+                #{$this}__content {
+                    padding-top: var(--offset-xxs);
+                    margin-bottom: var(--offset-xxs);
+                }
+            }
+        }
     }
 }

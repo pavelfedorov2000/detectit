@@ -2,10 +2,55 @@
 <div class="wrapper">
     @@include('blocks/layout/layout.html')
     <main class="page">
+        @@include("blocks/promo/promo.html", {
+            "bgi": "assets/images/content/promo-ciphers.jpg",
+            "title": {
+                "text": "Шифры"
+            },
+            "text": "Возможно ли описать человека лишь по одной вещи?<br>Разумеется, нет. Однако можно отметить некоторые детали, которые укажут на владельца среди еще четырех не имеющих отношения к предмету лиц."
+        })
         @@include("blocks/breadcrumbs/breadcrumbs.html", {
             "prevPage": "Об игре",
             "currentPage": "Шифры"
         })
+        <section class="section">
+            <div class="container">
+                @@include("blocks/title_container/title_container.html", {
+                    "offset": "xl",
+                    "title": {
+                        "level": "2",
+                        "class": "h1 decor-title",
+                        "text": "Задание",
+                    }
+                })
+                <div class="text-content">
+                    <div class="grid-row offset_xl">
+                        <div class="grid-col-8">
+                            <p>
+                                В твиттере было зафиксировано подозрительное директ-сообщение. По имеющейся информации, аккаунт, с которого оно было отправлено, используется для связи внутри небольшой преступной группы, специализирующейся на кражах. 
+                            </p>
+                            <p>
+                                Исходя из того, что аккаунт вновь активен, предполагается, что группа готовит свое новое преступление. Ваша задача – понять, где произойдет преступление и что является его целью.
+                            </p>
+                        </div>
+                        <div class="grid-col-4">
+                            @@include("blocks/img/img.html", {
+                                "cover": true,
+                                "src": "assets/images/content/twit",
+                                "width": "384",
+                                "height": "407",
+                            })
+                        </div>
+                    </div>
+                    @@include('blocks/accordion-item/accordion-item.html', {
+                        "id": "task_heading",
+                        "controls": "task_collapse",
+                        "title": "Ответ к заданию",
+                        "text1": "Всем известный и очень прельщающий воров Лувр находится под стеклянной пирамидой. Белых людей там достаточно, ведь музей содержит множество произведений скульпторов. Одним из таких произведений является женщина, к рукам которой вор не сможет прикоснуться – целью преступников была Венера Милосская.",
+                    })
+                </div>
+            </div>
+        </section>
     </main>
     @@include('blocks/footer/footer.html')
 </div>

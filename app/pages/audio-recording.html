@@ -2,10 +2,65 @@
 <div class="wrapper">
     @@include('blocks/layout/layout.html')
     <main class="page">
+        @@include("blocks/promo/promo.html", {
+            "class": "promo-audio",
+            "bgi": "assets/images/content/promo-audio.jpg",
+            "title": {
+                "text": "Аудиозапись"
+            },
+            "text": "Иногда только по одной аудиозаписи можно определить характер преступления, где оно происходит и сколько людей в нём замешано."
+        })
         @@include("blocks/breadcrumbs/breadcrumbs.html", {
             "prevPage": "Об игре",
             "currentPage": "Аудиозапись"
         })
+        <section class="section">
+            <div class="container">
+                @@include("blocks/title_container/title_container.html", {
+                    "offset": "xl",
+                    "title": {
+                        "level": "2",
+                        "class": "h1 decor-title",
+                        "text": "Задание",
+                    }
+                })
+                <div class="text-content">
+                    <p>Прослушайте аудио и попробуйте ответить на следующие вопросы:</p>
+                    @@include("blocks/img/img.html", {
+                        "class": "audio-frame",
+                        "src": "assets/images/content/audio",
+                        "format": "png",
+                        "width": "710",
+                        "height": "48",
+                    })
+                    <ul>
+                        <li>Что происходит? (конкретное преступление)</li>
+                        <li>Где происходит?</li>
+                        <li>Сколько людей участвует?</li>
+                    </ul>
+                    @@include('blocks/accordion-item/accordion-item.html', {
+                        "id": "task_heading",
+                        "controls": "task_collapse",
+                        "title": "Ответ к заданию",
+                        "section1": {
+                            "title": "Что происходит:",
+                            "text": "Вы могли слышать, как человек достал и с помощью штопора открыл бутылку, после чего, вынув нечто из кармана, подсыпал это в нее и взболтал, далее тут же направился в зал, где, наполнив 2 бокала, удалился. Исходя из контекста, вероятнее всего подсыпан был яд.",
+                            "answer": "Ответ - попытка отравления/покушение на убийство."
+                        },
+                        "section2": {
+                            "title": "Где происходит:",
+                            "text": "Когда злоумышленник добавлял яд в вино вы могли сначала слышать звон столовых приборов, потом, когда он вышел к жертвам, на фоне звучала лёгкая музыка и разговоры людей. Наиболее вероятными ответами будут:",
+                            "answer": "Ответ - ресторан/кафе."
+                        },
+                        "section3": {
+                            "title": "Сколько людей:",
+                            "text": "Вполне очевидным является факт, что есть злоумышленник, который добавлял яд в напиток, и жертва, а точнее жертвы, ведь вы могли слышать, как злоумышленник наливает спиртное в два бокала. Итого:",
+                            "answer": "Ответ - 3ое: злоумышленник и две жертвы."
+                        }
+                    })
+                </div>
+            </div>
+        </section>
     </main>
     @@include('blocks/footer/footer.html')
 </div>

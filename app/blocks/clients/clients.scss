@@ -18,21 +18,6 @@
     &__item {
         @include flex-center;
         background-color: var(--white);
-        aspect-ratio: var(--logoWidth) / var(--logoHeight);
-
-        picture {
-            display: block;
-            max-width: var(--logoWidth);
-            max-height: var(--logoHeight);
-        }
-
-        img {
-            --imWidth: attr(width);
-            --imgHeight: attr(height);
-
-            display: block;
-            width: calc(var(--imWidth) / var(--logoWidth) * 100%);
-            height: calc(var(--imgHeight) / var(--logoHeight) * 100%);
-        }
+        aspect-ratio: calc((var(--logoWidth) / 2)) / calc(var(--logoHeight) / 2);
     }
 }

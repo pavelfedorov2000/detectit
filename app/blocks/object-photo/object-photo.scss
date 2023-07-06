@@ -1,0 +1,38 @@
+.object-photo {
+    --imgWidth: 144;
+    --imgHeight: 179;
+
+    @include media('500', max) {
+        --imgWidth: 115;
+        --imgHeight: 142;
+    }
+
+    &__figure {
+        display: flex;
+        align-items: flex-start;
+        gap: var(--offset-xxs);
+    }
+
+    &__letter {
+        font-size: rem(16);
+        color: var(--gray-ed);
+
+        @include media('1024', max) {
+            font-size: rem(14);
+        }
+
+        @include media('500', max) {
+            font-size: rem(12);
+        }
+    }
+
+    &__img {
+        display: block;
+        aspect-ratio: var(--imgWidth) / var(--imgHeight);
+
+        @include media('501', min) {
+            flex-shrink: 0;
+            width: var(--imgWidth);
+        }
+    }
+}

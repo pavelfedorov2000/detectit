@@ -53,6 +53,7 @@
     &__picture {
         position: relative;
         display: block;
+        aspect-ratio: 294 / 196;
 
         &::before {
             content: '';
@@ -90,6 +91,50 @@
             grid-column: 1 / -1;
         }
     }
+
+    &.align {
+        &-end {
+            @include media('1025', min) {
+                align-items: flex-end;
+            }
+        }
+    }
+}
+
+.offset {
+    &-top {
+        &_m {
+            margin-top: var(--offset-m);
+
+            @include media('1024', max) {
+                margin-top: var(--offset-xxs);
+            }
+        }
+    }
+
+    &_xl {
+        margin-bottom: var(--offset-xl);
+
+        @include media('1024', max) {
+            margin-bottom: var(--offset-l);
+        }
+
+        @include media('500', max) {
+            margin-bottom: var(--offset-m);
+        }
+    }
+
+    &_xls {
+        margin-bottom: var(--offset-xls);
+
+        @include media('500', max) {
+            margin-bottom: var(--offset-m);
+        }
+    }
+}
+
+.align-center {
+    align-items: center;
 }
 
 .grid-col {
@@ -172,6 +217,14 @@
 
     &-8 {
         grid-column: span 8;
+
+        @include media('1024', max) {
+            grid-column: 1 / -1;
+        }
+    }
+
+    &-9 {
+        grid-column: span 9;
 
         @include media('1024', max) {
             grid-column: 1 / -1;

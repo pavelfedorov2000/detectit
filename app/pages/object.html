@@ -2,10 +2,59 @@
 <div class="wrapper">
     @@include('blocks/layout/layout.html')
     <main class="page">
+        @@include("blocks/promo/promo.html", {
+            "bgi": "assets/images/content/promo-object.jpg",
+            "title": {
+                "text": "Предмет"
+            },
+            "text": "Возможно ли описать человека лишь по одной вещи?<br>Разумеется, нет. Однако можно отметить некоторые детали, которые укажут на владельца среди еще четырех не имеющих отношения к предмету лиц."
+        })
         @@include("blocks/breadcrumbs/breadcrumbs.html", {
             "prevPage": "Об игре",
             "currentPage": "Предмет"
         })
+        <section class="section">
+            <div class="container">
+                @@include("blocks/title_container/title_container.html", {
+                    "offset": "xl",
+                    "title": {
+                        "level": "2",
+                        "class": "h1 decor-title",
+                        "text": "Задание",
+                    }
+                })
+                <div class="text-content text-content--offset-items_s">
+                    <div class="grid-row offset_xls">
+                        <div class="grid-col-9">
+                            <p>
+                                В течение минуты проанализируйте предоставленного питомца и подумайте о характеристиках человека, которому он может принадлежать. Вам также предложены фотографии пяти людей, один из которых -владелец этой собаки.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="grid-row align-end offset_xl">
+                        <div class="grid-col-6">
+                            @@include("blocks/img/img.html", {
+                                "cover": true,
+                                "src": "assets/images/content/dog",
+                                "width": "588",
+                                "height": "360",
+                            })
+                        </div>
+                        <div class="grid-col-6">
+                            <p>Выберите любое фото, что увеличить его и лучше рассмотреть детали</p>
+                            @@include('blocks/object-photos/object-photos.html')
+                        </div>
+                    </div>
+                    @@include('blocks/accordion-item/accordion-item.html', {
+                        "id": "task_heading",
+                        "controls": "task_collapse",
+                        "title": "Ответ к заданию",
+                        "text1": "Что мы видим? Собака явно не на прогулке – она что-то делает, вероятнее всего, осуществляет поисковую деятельность. Исходя из фона, можно предположить, что идет проверка грузов/вещей, например, в аэропорту, на складе или другом подобном месте. ",
+                        "text2": "Вероятнее всего, собака служебная, в связи с этим мы отсекаем слепого мужчину — «A» и гражданских парня и девушку — «C» и «E». Остается военный с нашивкой военно-морского флота США и охранник MSA security – под буквами «D» и «B» соответственно. Морфлот маловероятен, так как собак в море особо не используют. Остается секьюрити «B», который вполне может быть связан с обеспечением безопасности подобного плана, плюс если бы вы проверили в поисковике MSA security, то с легкостью бы обнаружили чем занимается эта компания. А занимается она как раз проверкой грузов с помощью четвероногих помощников. Верный ответ – «В.»"
+                    })
+                </div>
+            </div>
+        </section>
     </main>
     @@include('blocks/footer/footer.html')
 </div>

@@ -1,0 +1,22 @@
+.object-photos {
+    --items: 3;
+    --gaps: calc(var(--items) - 1);
+    --width: calc(100% / var(--items));
+    --colGap: var(--offset-xl);
+
+    @include media('767', max) {
+        --items: 2;
+        --colGap: var(--offset-s);
+    }
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--offset-s) var(--colGap);
+
+    >* {
+        @include media('500', max) {
+            width: calc(var(--width) - var(--colGap) * var(--gaps) / var(--items));
+        }
+    }
+}

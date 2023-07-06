@@ -65,6 +65,7 @@
     }
 
     @include media('500', max) {
+        --section-padding: var(--offset-l);
         --section-padding_xl: var(--offset-m);
         --section-padding_xxl: var(--offset-l);
     }

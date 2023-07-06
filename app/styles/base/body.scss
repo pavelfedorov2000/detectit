@@ -21,6 +21,10 @@ body {
 a {
     text-decoration: none;
     color: currentColor;
+
+    &[data-fancybox] {
+        cursor: pointer;
+    }
 }
 
 .text-content {
@@ -55,13 +59,58 @@ a {
         }
     }
 
-    &--offset-paragraph {
+    li {
+        font-size: rem(18);
+
+        @include media('1024', max) {
+            font-size: rem(16);
+        }
+
+        @include media('500', max) {
+            font-size: rem(14);
+        }
+    }
+
+    ul {
+        &:not(:last-child) {
+            margin-bottom: var(--offset-xl);
+        }
+
+        li {
+            position: relative;
+            margin-left: rem(10);
+            padding-left: rem(18);
+
+            &::before {
+                content: '';
+                position: absolute;
+                top: var(--offset-xxs);
+                left: 0;
+                @include round(rem(7));
+                background-color: var(--white);
+            }
+
+            &:not(:last-child) {
+                margin-bottom: var(--offset-xxs);
+            }
+        }
+    }
+
+    &--offset-items {
         &_s {
-            p {
+            h1, h2, h3, h4, h5, h6 {
+                &:not(.accordion-item__heading) {
+                    margin-bottom: var(--offset-s);
+                }
+            }
+
+            p, ul, ol {
                 &:not(:last-child) {
                     margin-bottom: var(--space-paragraph_s);
                 }
+            }
 
+            p {
                 & + .btn,
                 & + .btns {
                     margin-top: var(--offset-m);
@@ -72,5 +121,14 @@ a {
                 }
             }
         }
+    }
+}
+
+.audio-frame {
+    display: block;
+    @include margin-y(var(--offset-l));
+
+    @include media('500', max) {
+        @include margin-y(var(--offset-m));
     }
 }

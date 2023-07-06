@@ -3,10 +3,14 @@
     @@include("blocks/layout/layout.html")
     <main class="page">
         @@include("blocks/promo/promo.html", {
-            "bgi": "promo-bg",
+            "src": "promo-bg",
             "outer": true,
-            "suptitle": "Почувствуй себя",
-            "title": "Настоящим детективом",
+            "suptitle": {
+                "text": "Почувствуй себя"
+            },
+            "title": {
+                "text": "Настоящим детективом"
+            },
             "btn": {
                 "text": "Об игре подробнее"
             },

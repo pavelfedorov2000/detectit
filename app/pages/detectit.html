@@ -2,10 +2,44 @@
 <div class="wrapper">
     @@include('blocks/layout/layout.html')
     <main class="page">
+        @@include("blocks/promo/promo.html", {
+            "class": "promo-audio",
+            "bgi": "assets/images/content/promo-detectit.jpg",
+            "title": {
+                "text": "Detectit"
+            },
+            "text": "По форме раунд повторяет Профайл, однако содержит более красочные и размашистые сюжеты, а вопросы более точечные и сложные."
+        })
         @@include("blocks/breadcrumbs/breadcrumbs.html", {
             "prevPage": "Об игре",
             "currentPage": "Detectit"
         })
+        <div class="section">
+            <div class="container">
+                <div class="grid-row offset-top_m">
+                    <div class="grid-col-6">
+                        <a data-fancybox="files" data-src="assets/images/content/detectit/01.jpg">
+                            @@include("blocks/img/img.html", {
+                                "cover": true,
+                                "src": "assets/images/content/detectit/01",
+                                "width": "588",
+                                "height": "830",
+                            })
+                        </a>
+                    </div>
+                    <div class="grid-col-6">
+                        <a data-fancybox="files" data-src="assets/images/content/detectit/02.jpg">
+                            @@include("blocks/img/img.html", {
+                                "cover": true,
+                                "src": "assets/images/content/detectit/02",
+                                "width": "588",
+                                "height": "830",
+                            })
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
     </main>
     @@include('blocks/footer/footer.html')
 </div>

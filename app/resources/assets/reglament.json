@@ -1,22 +1,33 @@
 [{
+    "listItem": true,
+    "style": "counter",
     "id": "reglament_heading_1",
     "controls": "reglament_collapse_1",
     "title": "Где проходят игры?",
+    "arrow_position_right": true,
     "text1": "Как правило, это практически всегда уютные бары и рестораны, в которых могут комфортно расположиться и играть наши команды. В последнее время чаще всего мы играли в Cotton Hall, иногда – в Jamaica, и всегда ищем лучшие места для Detectit, о появлении которых наши игроки узнают первыми!",
     "text2": "С началом пандемии covid-19 у наших детективов также появилась возможность расследовать преступления в режиме online!",
     "text3": "Онлайн-версия столь же полноценна, как и полюбившиеся многим нашим «штатным» детективам «офлайн» игры. Разница лишь в том, что в Detectit-online все задания и вопросы вы будете получать на платформе, ссылка на которую будет доступна после регистрации на одну из наших игр."
 }, {
+    "listItem": true,
+    "style": "counter",
     "id": "reglament_heading_2",
     "controls": "reglament_collapse_2",
     "title": "Как принять участие?",
+    "arrow_position_right": true,
     "text1": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur enim fugit delectus maxime possimus corrupti eligendi consequatur modi natus! Ipsa fuga consequatur hic asperiores atque consequuntur odio accusamus perferendis veniam?",
     "text2": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur enim fugit delectus maxime possimus corrupti eligendi consequatur modi natus! Ipsa fuga consequatur hic asperiores atque consequuntur odio accusamus perferendis veniam?"
 }, {
+    "listItem": true,
+    "style": "counter",
     "id": "reglament_heading_3",
     "controls": "reglament_collapse_3",
     "title": "Формат",
+    "arrow_position_right": true,
     "text1": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur enim fugit delectus maxime possimus corrupti eligendi consequatur modi natus! Ipsa fuga consequatur hic asperiores atque consequuntur odio accusamus perferendis veniam?"
 }, {
+    "listItem": true,
+    "style": "counter",
     "id": "reglament_heading_4",
     "controls": "reglament_collapse_4",
     "title": "Раунды",
@@ -24,20 +35,29 @@
     "text2": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur enim fugit delectus maxime possimus corrupti eligendi consequatur modi natus! Ipsa fuga consequatur hic asperiores atque consequuntur odio accusamus perferendis veniam?",
     "text3": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur enim fugit delectus maxime possimus corrupti eligendi consequatur modi natus! Ipsa fuga consequatur hic asperiores atque consequuntur odio accusamus perferendis veniam?"
 }, {
+    "listItem": true,
+    "style": "counter",
     "id": "reglament_heading_5",
     "controls": "reglament_collapse_5",
     "title": "Интернет",
+    "arrow_position_right": true,
     "text1": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur enim fugit delectus maxime possimus corrupti eligendi consequatur modi natus! Ipsa fuga consequatur hic asperiores atque consequuntur odio accusamus perferendis veniam?",
     "text2": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur enim fugit delectus maxime possimus corrupti eligendi consequatur modi natus! Ipsa fuga consequatur hic asperiores atque consequuntur odio accusamus perferendis veniam?"
 }, {
+    "listItem": true,
+    "style": "counter",
     "id": "reglament_heading_6",
     "controls": "reglament_collapse_6",
     "title": "Продолжительность игры",
+    "arrow_position_right": true,
     "text1": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur enim fugit delectus maxime possimus corrupti eligendi consequatur modi natus! Ipsa fuga consequatur hic asperiores atque consequuntur odio accusamus perferendis veniam?"
 }, {
+    "listItem": true,
+    "style": "counter",
     "id": "reglament_heading_7",
     "controls": "reglament_collapse_7",
     "title": "Стоимость",
+    "arrow_position_right": true,
     "text1": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur enim fugit delectus maxime possimus corrupti eligendi consequatur modi natus! Ipsa fuga consequatur hic asperiores atque consequuntur odio accusamus perferendis veniam?",
     "text2": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur enim fugit delectus maxime possimus corrupti eligendi consequatur modi natus! Ipsa fuga consequatur hic asperiores atque consequuntur odio accusamus perferendis veniam?",
     "text3": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur enim fugit delectus maxime possimus corrupti eligendi consequatur modi natus! Ipsa fuga consequatur hic asperiores atque consequuntur odio accusamus perferendis veniam?"
