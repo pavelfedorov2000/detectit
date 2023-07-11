@@ -2,9 +2,9 @@
     @@if(!context.bgi){
         <picture class="promo__bg">
             <source type="image/webp" srcset="assets/images/content/@@src.webp">
-            <source type="image/webp" media="(max-width: 1024px)" srcset="assets/images/content/@@src_tablet.webp">
+            <source type="image/webp" media="(max-width: 1100px)" srcset="assets/images/content/@@src_tablet.webp">
             <source type="image/webp" media="(max-width: 500px)" srcset="assets/images/content/@@src_mobile.webp">
-            <source media="(max-width: 1024px)" srcset="assets/images/content/@@src_tablet.jpg">
+            <source media="(max-width: 1100px)" srcset="assets/images/content/@@src_tablet.jpg">
             <source media="(max-width: 500px)" srcset="assets/images/content/@@src_mobile.jpg">
             <img class="img-cover" src="assets/images/content/@@src.jpg" width="1920" height="904" alt="Мужчина стоит спиной и задумчиво смотрит в окно" loading="lazy">
         </picture>
@@ -69,7 +69,7 @@
                     </div>
                 </div>
                 @@if(context.aside){
-                    <div class="promo__aside">@@aside.text</div>
+                    <div class="decor-title promo__aside@@if(context.aside.class){ @@aside.class}">@@aside.text</div>
                 }
             </div>
         </div>

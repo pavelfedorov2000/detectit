@@ -4,7 +4,7 @@
     display: grid;
     box-shadow: var(--shadow);
 
-    @include media('1024', max) {
+    @include media('1100', max) {
         min-height: rem(390);
     }
 
@@ -28,7 +28,7 @@
         padding: var(--offset-l) var(--offset-m);
         color: var(--white);
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             display: flex;
             justify-content: flex-end;
             transform: rotate(-180deg);
@@ -50,7 +50,7 @@
     &.grid-col-3 {
         #{$this} {
             &__content {
-                @include media('1025', min) {
+                @include media('1101', min) {
                     display: flex;
                     justify-content: flex-end;
                     transform: rotate(-180deg);

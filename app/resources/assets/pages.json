@@ -11,6 +11,9 @@
     "href": "game.html",
     "title": "Игра"
 }, {
+    "href": "register.html",
+    "title": "Регисрация"
+}, {
     "href": "franchise.html",
     "title": "Франшиза"
 }, {
@@ -34,4 +37,7 @@
 }, {
     "href": "404.html",
     "title": "Страница не найдена"
+}, {
+    "href": "popups.html",
+    "title": "Попапы"
 }]

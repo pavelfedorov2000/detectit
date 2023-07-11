@@ -2,7 +2,7 @@
     grid-column: 1 / -1;
     row-gap: rem(72);
 
-    @include media('1024', max) {
+    @include media('1100', max) {
         row-gap: var(--offset-xl);
         grid-column: 3 / -3;
     }
@@ -19,8 +19,10 @@
     // .numbers__item
 
     &__item {
-        @include row-grid(var(--offset-m));
-        justify-items: center;
+        @include flex-center-y;
+        flex-direction: column-reverse;
+        justify-content: flex-end;
+        gap: var(--offset-m);
         text-align: center;
         grid-column: span 4;
 
@@ -29,7 +31,7 @@
         }
 
         @include media('500', max) {
-            row-gap: var(--offset-xxs);
+            gap: var(--offset-xxs);
         }
 
         &:last-child {
@@ -59,7 +61,7 @@
         font-weight: 600;
         text-transform: uppercase;
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             font-size: rem(14);
         }
 

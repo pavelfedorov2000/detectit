@@ -17,13 +17,7 @@
             })
             <div class="section section--without_padding-top section--padding-bottom_xl">
                 <div class="grid-row grid-row--full">
-                    @@loop("blocks/game-article/game-article.html", [{
-                        "src": "assets/images/content/games/01"
-                    }, {
-                        "src": "assets/images/content/games/02"
-                    }, {
-                        "src": "assets/images/content/games/03"
-                    }])
+                    @@loop("blocks/game-article/game-article.html", "../resources/assets/games.json")
                 </div>
             </div>
         </div>

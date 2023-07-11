@@ -61,7 +61,7 @@
 		display: none;
 
 		&:checked+label {
-            //color: var(--blue);
+            color: var(--c2);
         }
 	}
 
@@ -75,7 +75,7 @@
 		overflow: hidden;
         transition: var(--transition) color;
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             font-size: rem(14);
         }
 

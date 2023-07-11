@@ -26,11 +26,11 @@
 		background-color: var(--primary);
 		color: var(--white);
 
-        @media (any-hover: hover) {
+        /* @media (any-hover: hover) {
             &:hover {
                 background-color: var(--blue);
             }
-        }
+        } */
 
         &.disabled,
         &[disabled] {
@@ -48,7 +48,7 @@
 
     &--border {
         position: relative;
-        border: var(--border);
+        border: var(--border-button);
         color: var(--white);
 
         &::after {
@@ -63,7 +63,7 @@
             transition: var(--transition) width;
         }
 
-        @media (any-hover: hover) {
+        /* @media (any-hover: hover) {
             &:hover {
                 color: var(--black);
 
@@ -71,7 +71,7 @@
                     width: 100%;
                 }
             }
-        }
+        } */
 
         &.disabled,
         &[disabled] {
@@ -96,12 +96,11 @@
         letter-spacing: 0.84px;
         text-transform: uppercase;
 
-        /* @media (any-hover: hover) {
+        @media (any-hover: hover) {
             &:hover {
-                font-size: rem(15);
-                letter-spacing: 1.2px;
+                transform: scale(1.025);
             }
-        } */
+        }
 
         @include media('500', max) {
             padding: var(--offset-xs) var(--offset-sm);
@@ -119,11 +118,22 @@
         @include padding-x(var(--offset-xxs));
         border: var(--border-width) var(--border-style) transparent;
 
-        @media (any-hover: hover) {
+        &.disabled,
+        &[disabled] {
+            color: var(--gray-62);
+
+            @media (any-hover: hover) {
+                &:hover {
+                    color: var(--gray-62);
+                }
+            }
+        }
+
+        /* @media (any-hover: hover) {
             &:hover {
                 border-color: var(--white);
             }
-        }
+        } */
     }
 }
 

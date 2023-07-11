@@ -1,4 +1,4 @@
-<section class="section game-register section--padding-bottom_xl">
+<section id="event-register" class="section game-register section--padding-bottom_xl">
     <div class="container">
         @@include("blocks/title_container/title_container.html", {
             "offset": "xlxs",
@@ -26,35 +26,38 @@
                         "max": "10",
                         "required": true,
                     }])
-                    <div class="select">
-                        <button class="input select__toggle" aria-controls="event-date" aria-expanded="false" type="button">
-                            <span class="select__toggle-text">Введите дату мероприятия</span>
-                            @@include('blocks/icons/drop-arrow.html', {
-                                "class": "select__toggle-arrow"
-                            })
-                        </button>
-                        <div id="event-date" class="select__dropdown">
-                            <div class="select__content">
-                                <input id="eventDate0" class="select__input" type="radio" name="event_date" checked>
-                                <label for="eventDate0" tabindex="0" class="select__label" data-value="Введите дату мероприятия">
-                                    Введите дату мероприятия
-                                </label>
-                                <input id="eventDate1" class="select__input" type="radio" name="event_date">
-                                <label for="eventDate1" tabindex="0" class="select__label" data-value="27 февраля 2023, Понедельник / Cotton Hall">
-                                    27 февраля 2023, Понедельник / Cotton Hall
-                                </label>
-                                <input id="eventDate2" class="select__input" type="radio" name="event_date">
-                                <label for="eventDate2" tabindex="0" class="select__label" data-value="28 февраля 2023, Вторник / Cotton Hall">
-                                    28 февраля 2023, Вторник / Cotton Hall
-                                </label>
-                                <input id="eventDate3" class="select__input" type="radio" name="event_date">
-                                <label for="eventDate3" tabindex="0" class="select__label" data-value="2 марта 2023, Четверг / Online">
-                                    2 марта 2023, Четверг / Online
-                                </label>
-                                <input id="eventDate4" class="select__input" type="radio" name="event_date">
-                                <label for="eventDate4" tabindex="0" class="select__label" data-value="5 марта 2023, Воскресение / Online">
-                                    5 марта 2023, Воскресение / Online
-                                </label>
+                    <div class="field">
+                        <span class="field__label">Дата мероприятия</span>
+                        <div class="select">
+                            <button class="input select__toggle" aria-controls="event-date" aria-expanded="false" type="button">
+                                <span class="select__toggle-text">Введите дату мероприятия</span>
+                                @@include('blocks/icons/drop-arrow.html', {
+                                    "class": "select__toggle-arrow"
+                                })
+                            </button>
+                            <div id="event-date" class="select__dropdown">
+                                <div class="select__content">
+                                    <input id="eventDate0" class="select__input" type="radio" name="event_date" checked>
+                                    <label for="eventDate0" tabindex="0" class="select__label" data-value="Введите дату мероприятия">
+                                        Введите дату мероприятия
+                                    </label>
+                                    <input id="eventDate1" class="select__input" type="radio" name="event_date">
+                                    <label for="eventDate1" tabindex="0" class="select__label" data-value="27 февраля 2023, Понедельник / Cotton Hall">
+                                        27 февраля 2023, Понедельник / Cotton Hall
+                                    </label>
+                                    <input id="eventDate2" class="select__input" type="radio" name="event_date">
+                                    <label for="eventDate2" tabindex="0" class="select__label" data-value="28 февраля 2023, Вторник / Cotton Hall">
+                                        28 февраля 2023, Вторник / Cotton Hall
+                                    </label>
+                                    <input id="eventDate3" class="select__input" type="radio" name="event_date">
+                                    <label for="eventDate3" tabindex="0" class="select__label" data-value="2 марта 2023, Четверг / Online">
+                                        2 марта 2023, Четверг / Online
+                                    </label>
+                                    <input id="eventDate4" class="select__input" type="radio" name="event_date">
+                                    <label for="eventDate4" tabindex="0" class="select__label" data-value="5 марта 2023, Воскресение / Online">
+                                        5 марта 2023, Воскресение / Online
+                                    </label>
+                                </div>
                             </div>
                         </div>
                     </div>

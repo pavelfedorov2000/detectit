@@ -16,19 +16,52 @@ document.addEventListener('DOMContentLoaded', () => {
         speed: 1000,
     });
 
-    const scrollBtns = document.querySelectorAll('[data-section]');
+    const scrollToSection = () => {
+        const scrollBtns = document.querySelectorAll('[data-section]');
 
-    if (!scrollBtns) return;
+        if (!scrollBtns) return;
 
-    scrollBtns.forEach((link) => {
-        link.addEventListener('click', () => {
-            window.scrollTo({
-                top: document.querySelector(`#${link.getAttribute('data-section')}`).offsetTop,
-                behavior: "smooth"
+        scrollBtns.forEach((link) => {
+            link.addEventListener('click', () => {
+                window.scrollTo({
+                    top: document.querySelector(`#${link.getAttribute('data-section')}`).offsetTop,
+                    behavior: "smooth"
+                });
             });
         });
+    }
+
+    scrollToSection();
+
+    const locationConfirm = document.querySelector('#location-confirm');
+    const locationConfirmYesBtn = locationConfirm.querySelectorAll('.btn')[0];
+    const locationConfirmNoBtn = locationConfirm.querySelectorAll('.btn')[1];
+    const locationLink = document.querySelector('.header__location-link');
+
+    if (!locationConfirm) return;
+
+    function showLocationConfirm() {
+        setTimeout(() => {
+            locationConfirm.classList.add('active');
+        }, 3000);
+    }
+
+    showLocationConfirm();
+
+    if (!locationConfirmYesBtn) return;
+
+    locationConfirmYesBtn.addEventListener('click', () => {
+        locationConfirm.classList.remove('active');
+        //showLocationConfirm();
     });
 
+    locationConfirmNoBtn.addEventListener('click', () => {
+        locationConfirm.classList.remove('active');
+    });
+
+    locationLink.addEventListener('click', () => {
+        locationConfirm.classList.remove('active');
+    });
     /* const animatedItems = document.querySelectorAll('.animated');
 
     if (!animatedItems.length) return;

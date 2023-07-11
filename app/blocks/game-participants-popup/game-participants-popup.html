@@ -1,4 +1,4 @@
-<article style="display: none;"
+<div style="display: none;"
     id="game-participants-popup"
     role="dialog"
     class="popup popup--size_xl">
@@ -7,7 +7,7 @@
             @@include("blocks/title/title.html", {
                 "class": "popup__suptitle",
                 "tag": "div",
-                "text": "Лапландский демон",
+                "text": "Список участников",
             })
             @@include("blocks/title/title.html", {
                 "class": "h3 decor-title",
@@ -23,8 +23,8 @@
     </div>
     <div class="text-content text-content--offset-items_s">
         <p>Подтвержденные команды</p>
-        <div class="grid-row offset_s">
-            <div class="grid-col-6">
+        <div class="grid-row offset_s grid-row--4">
+            <div class="grid-col-2">
                 <ol>
                     <li>01. Котокот (8)</li>
                     <li>02. Я и бал принцесс (8–10)</li>
@@ -38,7 +38,7 @@
                     <li>10. Мистик бюро (8–10)</li>
                 </ol>
             </div>
-            <div class="grid-col-6">
+            <div class="grid-col-2">
                 <ol>
                     <li>01. Котокот (8)</li>
                     <li>02. Я и бал принцесс (8–10)</li>
@@ -54,15 +54,15 @@
             </div>
         </div>
         <p>Резерв</p>
-        <div class="grid-row">
-            <div class="grid-col-6">
+        <div class="grid-row grid-row--4">
+            <div class="grid-col-2">
                 <ol>
                     <li>01. Котокот (8)</li>
                     <li>02. Я и бал принцесс (8–10)</li>
                     <li>03. Шуршунчики (8–10)</li>
                 </ol>
             </div>
-            <div class="grid-col-6">
+            <div class="grid-col-2">
                 <ol>
                     <li>01. Котокот (8)</li>
                     <li>02. Я и бал принцесс (8–10)</li>
@@ -71,4 +71,4 @@
             </div>
         </div>
     </div>
-</article>
+</div>

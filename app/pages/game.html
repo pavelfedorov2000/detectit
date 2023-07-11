@@ -18,7 +18,18 @@
             })
             @@include('blocks/game-article/game-article.html', {
                 "class": "section--without_padding-top section--padding-bottom_xl",
-                "src": "assets/images/content/games/01"
+                "src": "assets/images/content/games/01",
+                "btn": {
+                    "data": {
+                        "attr": "section",
+                        "value": "event-register"
+                    }
+                },
+                "secondBtn": {
+                    "href": "#",
+                    "border": true,
+                    "text": "Записаться на онлайн"
+                }
             })
         </div>
         @@include('blocks/upcoming-sessions/upcoming-sessions.html')

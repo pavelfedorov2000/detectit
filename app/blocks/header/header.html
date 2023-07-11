@@ -9,18 +9,21 @@
                 "class": "header__menu",
                 @@if(context.menu){"menu": "@@menu"}
             })
-            @@include("blocks/button/button.html", {
-                "class": "header__location",
-                "fancybox": true,
-                "data": {
-                    "attr": "src",
-                    "value": "#location-popup"
-                },
-                "iconClass": "header__location-icon",
-                "icon": "drop-arrow",
-                "icon_position_right": true,
-                "text": "Минск",
-            })
+            <div class="header__location">
+                @@include("blocks/button/button.html", {
+                    "class": "header__location-link",
+                    "fancybox": true,
+                    "data": {
+                        "attr": "src",
+                        "value": "#location-popup"
+                    },
+                    "iconClass": "header__location-icon",
+                    "icon": "drop-arrow",
+                    "icon_position_right": true,
+                    "text": "Минск",
+                })
+                @@include('blocks/tooltip-popup/tooltip-popup.html')
+            </div>
             @@include('blocks/burger-btn/burger-btn.html')
         </div>
     </div>

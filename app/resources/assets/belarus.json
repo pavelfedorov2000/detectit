@@ -1,0 +1,26 @@
+[{
+   "listItem": true,
+   "href": "#",
+   "class": "location-popup__link",
+   "text": "Минск"
+}, {
+   "listItem": true,
+   "href": "#",
+   "class": "location-popup__link",
+   "text": "Бобруйск"
+}, {
+   "listItem": true,
+   "href": "#",
+   "class": "location-popup__link",
+   "text": "Гомель"
+}, {
+   "listItem": true,
+   "href": "#",
+   "class": "location-popup__link",
+   "text": "Жлобин"
+}, {
+   "listItem": true,
+   "href": "#",
+   "class": "location-popup__link",
+   "text": "Новополоцк | Полоцк"
+}]

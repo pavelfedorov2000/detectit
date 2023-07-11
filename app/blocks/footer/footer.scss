@@ -1,11 +1,23 @@
 .footer {
     @include padding-y(var(--offset-xlxs));
+    position: relative;
     background-color: var(--black);
     color: var(--white);
+    /* background: linear-gradient(180deg, #070A12 0%, rgba(7, 10, 18, 0.60) 20.63%, rgba(7, 10, 18, 0.60) 100%), url(<path-to-image>), lightgray -56.168px -32.779px / 104.109% 105.95% no-repeat; */
     background-image: url(../images/content/footer-bg.jpg);
     @include bg(cover);
 
-    @include media('1024', max) {
+    /* &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        background: linear-gradient(180deg, #070A12 0%, rgba(7, 10, 18, 0.60) 20.63%, rgba(7, 10, 18, 0.60) 100%);
+    } */
+
+    @include media('1100', max) {
         padding-top: var(--offset-xxl);
         padding-bottom: rem(28);
     }
@@ -16,7 +28,7 @@
         background-image: url(../images/content/footer-bg_mobile.jpg);
     }
 
-    @include media('1025', min) {
+    @include media('1101', min) {
         min-height: rem(550);
         display: flex;
         align-items: flex-end;
@@ -30,11 +42,11 @@
         '. . . copy copy copy copy copy copy . logo logo'
         ;
 
-        @media (min-width: 768px) and (max-width: 1024px) {
+        @media (min-width: 768px) and (max-width: 1100px) {
             grid-template-rows: auto var(--offset-xxs) auto auto;
         }
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             row-gap: var(--offset-s);
             grid-template-areas:
             'menu menu menu menu menu menu socials socials socials socials socials socials'
@@ -73,7 +85,7 @@
         &--phones {
             grid-area: phones;
             
-            @include media('1025', min) {
+            @include media('1101', min) {
                 justify-self: end;
             }
         }
@@ -98,7 +110,7 @@
     &__logo {
         grid-area: logo;
         
-        @include media('1025', min) {
+        @include media('1101', min) {
             justify-self: end;
         }
 

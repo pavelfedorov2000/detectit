@@ -42,7 +42,7 @@
         font-size: rem(16);
         transition: var(--transition) color;
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             font-size: rem(14);
         }
 

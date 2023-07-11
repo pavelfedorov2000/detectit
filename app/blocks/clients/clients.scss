@@ -3,7 +3,7 @@
     --logoHeight: 155;
     --baseWidth: #{rem(var(--logoWidth))};
 
-    @include media('1024', max) {
+    @include media('1100', max) {
         --logoWidth: 117;
         --logoHeight: 82;
     }

@@ -15,7 +15,7 @@
         &_xl {
             padding-bottom: var(--offset-xl);
 
-            @include media('1024', max) {
+            @include media('1100', max) {
                 padding-bottom: var(--offset-l);
             }
 
@@ -31,7 +31,7 @@
         &_xlxs {
             padding-bottom: var(--offset-xlxs);
 
-            @include media('1024', max) {
+            @include media('1100', max) {
                 padding-bottom: var(--offset-xl);
             }
 

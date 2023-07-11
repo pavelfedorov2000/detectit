@@ -51,7 +51,7 @@
     --icon-size: #{rem(24)};
     --icon-size_l: #{rem(32)};
 
-    @include media('1024', max) {
+    @include media('1100', max) {
         --container-padding: var(--offset-xxls);
         --header-height: var(--offset-xxl);
         --gap: var(--offset-s);
@@ -83,8 +83,10 @@
 	--transition-long: var(--duration500ms) var(--transition-timing);
 
     --border-width: 1px;
+    --border-width-button: 2px;
     --border-style: solid;
 	--border: var(--border-width) var(--border-style) var(--white);
+    --border-button: var(--border-width-button) var(--border-style) var(--white);
     --border-gray: var(--border-width) var(--border-style) var(--gray-62);
 	--shadow: 0 10px 30px 15px rgba(7, 10, 18, 0.25);
 }
@@ -96,7 +98,7 @@
     text-transform: uppercase;
     letter-spacing: 2.56px;
 
-    @include media('1024', max) {
+    @include media('1100', max) {
         font-size: rem(40);
         letter-spacing: 1.6px;
     }

@@ -2,27 +2,25 @@
 <div class="wrapper">
     @@include('blocks/layout/layout.html')
     <main class="page">
-        <div class="container">
-            @@include("blocks/promo/promo.html", {
-                "src": "promo-bg",
-                "cols": "4",
-                "centerAlign": true,
-                "title": {
-                    "class": "title-64",
-                    "tag": "div",
-                    "text": "404"
-                },
-                "subtitle": {
-                    "class": "promo__subtitle",
-                    "level": "1",
-                    "text": "Страница не найдена",
-                },
-                "text": "Неправильно набран адрес, или такой страницы на сайте больше не существует.",
-                "btn": {
-                    "text": "Перейти на главную"
-                }
-            })
-        </div>
+        @@include("blocks/promo/promo.html", {
+            "src": "promo-bg",
+            "cols": "4",
+            "centerAlign": true,
+            "title": {
+                "class": "title-64",
+                "tag": "div",
+                "text": "404"
+            },
+            "subtitle": {
+                "class": "promo__subtitle",
+                "level": "1",
+                "text": "Страница не найдена",
+            },
+            "text": "Неправильно набран адрес или такой страницы на сайте больше не существует.",
+            "btn": {
+                "text": "Перейти на главную"
+            }
+        })
     </main>
     @@include("blocks/footer/footer.html")
 </div>

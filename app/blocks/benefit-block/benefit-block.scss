@@ -7,26 +7,26 @@
         row-gap: var(--offset-s);
     }
     
-    @include media('1025', min) {
+    @include media('1101', min) {
         align-items: center;
         grid-template-columns: repeat(12, 1fr);
     }
 
     &__picture,
     &__content {
-        @include media('1025', min) {
+        @include media('1101', min) {
             grid-row: 1 / 2;
         }
     }
 
     &__picture {
-        @include media('1025', min) {
+        @include media('1101', min) {
             grid-column: span 6;
         }
     }
 
     &__content {
-        @include media('1025', min) {
+        @include media('1101', min) {
             grid-column: 8 / -1;
         }
 
@@ -39,7 +39,7 @@
         &:not(:last-child) {
             margin-bottom: var(--offset-m);
 
-            @include media('1024', max) {
+            @include media('1100', max) {
                 margin-bottom: var(--offset-s);
             }
 
@@ -52,13 +52,13 @@
     &:nth-child(even) {
         #{$this} {
             &__picture {
-                @include media('1025', min) {
+                @include media('1101', min) {
                     grid-column: 7 / -1;
                 }
             }
 
             &__content {
-                @include media('1025', min) {
+                @include media('1101', min) {
                     grid-column: 1 / span 5;
                 }
             }

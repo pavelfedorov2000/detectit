@@ -9,7 +9,7 @@ body {
     -webkit-text-size-adjust: none;
     text-size-adjust: none;
 
-    @include media('1024', max) {
+    @include media('1100', max) {
         overflow-x: hidden;
     }
 
@@ -41,7 +41,7 @@ a {
             margin-bottom: var(--space-paragraph);
         }
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             font-size: rem(16);
         }
 
@@ -57,17 +57,35 @@ a {
                 margin-top: var(--offset-m);
             }
         }
+
+        a {
+            border-bottom: var(--border);
+            transition: var(--transition) color, var(--transition) border-color;
+
+            @media (any-hover: hover) {
+                &:hover {
+                    color: var(--gray-c2);
+                    border-color: var(--gray-c2);
+                }
+            }
+        }
     }
 
     li {
         font-size: rem(18);
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             font-size: rem(16);
         }
 
         @include media('500', max) {
             font-size: rem(14);
+        }
+    }
+
+    ol li {
+        @include media('1101', min) {
+            font-size: rem(16);
         }
     }
 

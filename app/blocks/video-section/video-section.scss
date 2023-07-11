@@ -1,11 +1,21 @@
 .video {
+    --player-size: #{rem(103)};
+
+    @include media('1100', max) {
+        --player-size: #{rem(60)};
+    }
+
+    @include media('500', max) {
+        --player-size: #{rem(40)};
+    }
+
     position: relative;
 
     &::before {
         content: '';
         @include position-center-xy;
-        width: rem(103);
-        height: rem(103);
+        width: var(--player-size);
+        height: var(--player-size);
         background-image: url(../images/icons/play.png);
         @include bg(contain);
     }

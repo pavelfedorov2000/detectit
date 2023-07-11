@@ -20,13 +20,14 @@
     &__list {
         display: flex;
         gap: var(--offset-xxs);
+        flex-wrap: wrap;
     }
 
 	&__item {
 		position: relative;
         font-size: rem(16);
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             font-size: rem(14);
         }
 

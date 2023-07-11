@@ -8,7 +8,7 @@
         font-weight: 600;
         letter-spacing: 0.36px;
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             font-size: rem(16);
             letter-spacing: 0.32px;
         }
@@ -25,7 +25,7 @@
     color: var(--white);
     transition: var(--transition) border-color;
 
-    @include media('1024', max) {
+    @include media('1100', max) {
         font-size: rem(14);
     }
 

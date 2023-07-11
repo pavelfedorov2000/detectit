@@ -1,0 +1,43 @@
+[{
+    "src": "assets/images/content/games/01",
+    "btn": {
+        "href": "#"
+    },
+    "secondBtn": {
+        "transparent": true,
+        "fancybox": true,
+        "data": {
+            "attr": "src",
+            "value": "#game-participants-popup"
+        },
+        "text": "Список команд"
+    }
+}, {
+    "src": "assets/images/content/games/02",
+    "btn": {
+        "href": "#"
+    },
+    "secondBtn": {
+        "transparent": true,
+        "fancybox": true,
+        "data": {
+            "attr": "src",
+            "value": "#game-participants-popup"
+        },
+        "text": "Список команд"
+    }
+}, {
+    "src": "assets/images/content/games/03",
+    "btn": {
+        "href": "#"
+    },
+    "secondBtn": {
+        "transparent": true,
+        "fancybox": true,
+        "data": {
+            "attr": "src",
+            "value": "#game-participants-popup"
+        },
+        "text": "Список команд"
+    }
+}]

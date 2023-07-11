@@ -1,13 +1,15 @@
-<div style="display: none;"
-    id="location-confirm-popup"
-    role="dialog"
-    class="tooltip-popup popup">
-    
-    <div class="btns">
+<div id="location-confirm" role="dialog"
+    class="tooltip-popup">
+    <div class="tooltip-popup__text">
+        Мы правильно определили ваш город?
+    </div>
+    <div class="btns tooltip-popup__btns">
         @@loop("blocks/button/button.html", [{
+            "class": "tooltip-popup__btn",
             "border": true,
             "text": "Да",
         }, {
+            "class": "tooltip-popup__btn",
             "fancybox": true,
             "data": {
                 "attr": "src",

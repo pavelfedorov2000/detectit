@@ -19,7 +19,7 @@
     &-audio {
         min-height: rem(700);
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             min-height: rem(517);
         }
 
@@ -36,7 +36,7 @@
         }
     }
 
-    @include media('1024', max) {
+    @include media('1100', max) {
         min-height: rem(600);
     }
 
@@ -59,7 +59,7 @@
         padding-bottom: var(--section-padding_xxl);
         display: flex;
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             --offset: var(--offset-xxl); // xlxs
             flex-direction: column;
             padding-bottom: var(--offset-xxl); // 108
@@ -75,20 +75,22 @@
         display: flex;
 
         &--outer {
-            @include media('1025', min) {
-                --container-width: #{rem(1500)};
+            display: block;
+
+            @include media('1441', min) {
+                --container-width: calc(1500 / 1920 * 100%);
                 margin-left: auto;
                 margin-right: var(--offset-xxls);
             }
         }
 
-        @include media('1025', min) {
+        /* @include media('1101', min) {
             flex-grow: 1;
-        }
+        } */
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             width: 100%;
-            flex-direction: column;
+            @include flex-column;
             flex-grow: 1;
         }
     }
@@ -98,12 +100,11 @@
         display: flex;
         align-items: flex-end;
         justify-content: space-between;
-        flex-grow: 1;
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             flex-direction: column;
-            align-items: flex-start;
-            justify-content: flex-start;
+            //align-items: flex-start;
+            //justify-content: flex-start;
             flex-grow: 1;
             gap: var(--offset-l);
         }
@@ -111,6 +112,7 @@
         &--column {
             flex-direction: column;
             align-items: flex-start;
+            justify-content: flex-end;
 
             #{$this}__aside {
                 align-self: end;
@@ -125,11 +127,11 @@
         @include row-grid(var(--offset-xxs));
         align-content: start;
 
-        /* @include media('1025', min) {
+        /* @include media('1101', min) {
             max-width: rem(588);
         } */
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             align-content: end;
             width: 100%;
             flex-grow: 1;
@@ -156,7 +158,7 @@
         font-size: rem(18);
         color: var(--gray-ed);
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             font-size: rem(16);
         }
 
@@ -181,12 +183,19 @@
             &__text {
                 font-size: rem(16);
 
-                @include media('1024', max) {
+                @include media('1100', max) {
                     font-size: rem(14);
                 }
 
                 @include media('500', max) {
                     font-size: rem(12);
+                }
+            }
+
+            &__btns {
+                @include media('500', max) {
+                    margin-top: var(--offset-xxl);
+                    justify-self: center;
                 }
             }
         }
@@ -197,10 +206,9 @@
         column-gap: var(--offset-xl);
 
         @include media('500', max) {
-            margin-top: var(--offset-xxl);
+            margin-top: var(--offset-m);
             flex-direction: column;
             align-items: center;
-            justify-self: center;
             gap: var(--offset-s);
         }
     }
@@ -225,17 +233,24 @@
             text-transform: uppercase;
         }
         
-        @include media('1025', min) {
+        @include media('1101', min) {
+            align-self: end;
             max-width: rem(350); // 135
             text-align: right;
             font-size: rem(24);
             letter-spacing: 0.96px;
         }
+
+        &.tablet-hide {
+            @include media('1100', max) {
+                display: none;
+            }
+        }
+
+        br {
+            @include media('1100', max) {
+                display: none;
+            }
+        }
     }
 }
-
-/* .grid-col-4 {
-    .promo__text {
-        font-size: rem(16);
-    }
-} */

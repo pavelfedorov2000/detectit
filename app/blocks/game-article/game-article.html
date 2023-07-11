@@ -22,19 +22,32 @@
             <p>@@text</p>
         }
         <div class="btns game-article__btns">
-            @@loop("blocks/button/button.html", [{
-                "href": "#",
-                "primary": true,
-                "text": "Записаться",
-            }, {
-                "transparent": true,
-                "fancybox": true,
-                "data": {
-                    "attr": "src",
-                    "value": "#game-participants-popup"
-                },
-                "text": "Список команд",
-            }])
+            @@if(context.btn){
+                @@include("blocks/button/button.html", {
+                    @@if(context.btn.href){"href": "@@btn.href",}
+                    @@if(context.btn.data){"data": {
+                        "attr": "@@btn.data.attr",
+                        "value": "@@btn.data.value"
+                    },}
+                    "primary": true,
+                    "text": "Записаться",
+                })
+            }
+            @@if(context.secondBtn){
+                @@include("blocks/button/button.html", {
+                    @@if(context.secondBtn.href){"href": "@@secondBtn.href",}
+                    @@if(context.secondBtn.border){"border": true,}
+                    @@if(context.secondBtn.transparent){"transparent": true,}
+                    @@if(context.secondBtn.fancybox){"fancybox": true,}
+                    @@if(context.secondBtn.data){
+                        "data": {
+                            "attr": "@@secondBtn.data.attr",
+                            "value": "@@secondBtn.data.value"
+                        },
+                    }
+                    "text": "@@secondBtn.text",
+                })
+            }
         </div>
     </div>
 </article>

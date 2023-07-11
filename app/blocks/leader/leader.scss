@@ -1,0 +1,21 @@
+.leader {
+    @include row-grid(var(--offset-s));
+
+    &__item {
+        display: flex;
+        gap: var(--offset-m);
+        font-size: rem(18);
+        font-weight: 600;
+        letter-spacing: 0.36px;
+
+        @include media('500', max) {
+            font-size: rem(14);
+            letter-spacing: 0.28px;
+        }
+    }
+
+    &__property {
+        min-width: rem(78);
+        color: var(--gray-c2);
+    }
+}

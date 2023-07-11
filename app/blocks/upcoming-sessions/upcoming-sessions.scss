@@ -5,6 +5,7 @@
         border-bottom: var(--border-style) var(--border-width) #424242;
         
         @include media('768', min) {
+            align-items: baseline;
             grid-template-columns: repeat(12, 1fr);
             grid-template-areas:
             'info info info info time time time time time btns btns btns'
@@ -12,7 +13,7 @@
             ;
         }
 
-        @include media('1025', min) {
+        @include media('1101', min) {
             grid-template-areas:
             'info info info info time time price price price btns btns btns'
             ;
@@ -46,7 +47,7 @@
             grid-area: btns;
         }
 
-        @include media('1025', min) {
+        @include media('1101', min) {
             justify-self: end;
         }
 
@@ -61,7 +62,7 @@
         font-weight: 600;
         letter-spacing: 0.36px;
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             font-size: rem(16);
             letter-spacing: 0.32px;
         }
@@ -84,13 +85,13 @@
     &__btn {
         white-space: nowrap;
 
-        @include media('1025', min) {
+        @include media('1101', min) {
             min-width: rem(248);
             text-align: center;
         }
 
         .btn__text span {
-            @include media('1024', max) {
+            @include media('1100', max) {
                 display: none;
             }
         }

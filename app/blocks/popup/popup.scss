@@ -5,6 +5,11 @@
             width: rem(1032);
             background-color: var(--blue);
             color: var(--white);
+
+            @include media('1100', max) {
+                width: rem(648);
+                padding: var(--offset-m);
+            }
         }
     }
 
@@ -42,5 +47,9 @@
         font-weight: 700;
         text-transform: uppercase;
         letter-spacing: 0.84px;
+    }
+
+    ol {
+        @include row-grid(var(--offset-xxxs));
     }
 }

@@ -1,7 +1,7 @@
 .menu {
     $this: &; // .menu
 
-    @include media('1024', max) {
+    @include media('1100', max) {
         position: fixed;
         top: 0;
         right: -150%;
@@ -24,7 +24,7 @@
     }
 
     &__list {
-        @include media('1025', min) {
+        @include media('1101', min) {
             display: flex;
             gap: var(--offset-l);
         }
@@ -32,7 +32,7 @@
 
     &__item {
         &:not(:last-child) {
-            @include media('1024', max) {
+            @include media('1100', max) {
                 border-bottom: 1px solid var(--dark-2);
             }
         }
@@ -46,7 +46,7 @@
         letter-spacing: 0.64px;
         text-transform: uppercase;
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             display: flex;
             justify-content: center;
             padding: var(--offset-xs);
@@ -56,7 +56,7 @@
         }
 
         &::after {
-            @include media('1025', min) {
+            @include media('1101', min) {
                 content: '';
                 position: absolute;
                 bottom: 0;
@@ -70,7 +70,7 @@
 
         &.active {
             &::after {
-                @include media('1025', min) {
+                @include media('1101', min) {
                     width: 100%;
                 }
             }

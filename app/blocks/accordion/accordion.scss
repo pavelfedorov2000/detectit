@@ -1,5 +1,9 @@
 ol.accordion-block {
     counter-reset: accordion;
+
+    @include media('1101', min) {
+        @include row-grid(var(--offset-xxs));
+    }
 }
 
 .accordion-item {
@@ -18,7 +22,7 @@ ol.accordion-block {
         text-align: left;
         transition: var(--transition) background-color;
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             @include padding-y(var(--offset-xs));
         }
 
@@ -40,7 +44,7 @@ ol.accordion-block {
             letter-spacing: 0.4px;
             text-transform: uppercase;
 
-            @include media('1024', max) {
+            @include media('1100', max) {
                 font-size: rem(16);
                 letter-spacing: 0.32px;
             }
@@ -63,8 +67,6 @@ ol.accordion-block {
         }
 
         &[aria-expanded="true"] {
-            //margin-bottom: var(--offset-xxs);
-
             #{$this} {
                 &__toggle {
                     &::before {
@@ -87,7 +89,7 @@ ol.accordion-block {
         overflow: hidden;
         transition: var(--transition) max-height;
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             padding-right: var(--offset-m);
         }
 
@@ -97,7 +99,7 @@ ol.accordion-block {
 
         section {
             &:not(:last-child) {
-                @include media('1025', min) {
+                @include media('1101', min) {
                     margin-bottom: var(--offset-xl);
                 }
             }
@@ -113,7 +115,7 @@ ol.accordion-block {
                 color: var(--white);
                 font-weight: 600;
 
-                @include media('1024', max) {
+                @include media('1100', max) {
                     font-size: rem(14);
                 }
 
@@ -146,13 +148,25 @@ ol.accordion-block {
             border-bottom: var(--border-gray);
             background: transparent;
 
+            @include media('1100', max) {
+                padding-bottom: 0;
+            }
+
             &:not(:first-child) {
                 padding-top: var(--offset-xxs);
+
+                @include media('1100', max) {
+                    padding-top: 0;
+                }
             }
 
             #{$this} {
                 &__toggle {
                     padding: var(--offset-xxs) 0 var(--offset-xxs) var(--offset-xl);
+
+                    @include media('1100', max) {
+                        padding-left: rem(36);
+                    }
 
                     @media (any-hover: hover) {
                         &:hover {
@@ -165,7 +179,7 @@ ol.accordion-block {
                     }
 
                     &-text {
-                        @include media('1025', min) {
+                        @include media('1101', min) {
                             font-size: rem(20);
                         }
                     }
@@ -174,12 +188,18 @@ ol.accordion-block {
                         content: '0'counter(accordion);
                         counter-increment: accordion;
                         position: absolute;
-                        top: var(--offset-xs);
+                        top: var(--offset-xxs);
                         left: 0;
                         font-size: rem(20);
+                        line-height: 1.6;
                         letter-spacing: 0.4px;
                         color: var(--gray-62);
                         transition: var(--transition) color;
+
+                        @include media('1100', max) {
+                            font-size: rem(16);
+                            letter-spacing: 0.32px;
+                        }
                     }
                 }
 
@@ -189,15 +209,15 @@ ol.accordion-block {
             }
 
             &.active {
-                padding-bottom: 0;
+                padding-bottom: var(--offset-s);
 
-                @include media('767', max) {
-                    padding-bottom: 0;
+                @include media('1100', max) {
+                    padding-bottom: var(--offset-xxs);
                 }
 
                 #{$this}__content {
                     padding-top: var(--offset-xxs);
-                    margin-bottom: var(--offset-xxs);
+                    //margin-bottom: var(--offset-xxs);
                 }
             }
         }

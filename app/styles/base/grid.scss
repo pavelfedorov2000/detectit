@@ -1,11 +1,15 @@
 .container {
-    max-width: calc(var(--container-width) + var(--container-padding) * 2);
+    width: calc(var(--container-width) + var(--container-padding) * 2);
+    max-width: 100%;
     @include padding-x(var(--container-padding));
     margin: 0 auto;
 
+    @include media('1440', max) {
+        width: 100%;
+    }
+
     &--fluid {
         --container-width: var(--container-width-header);
-        width: 100%;
     }
 }
 
@@ -14,7 +18,7 @@
     @include flex-column;
     min-height: 100vh;
 
-    @include media('1024', max) {
+    @include media('1100', max) {
         overflow-x: hidden;
     }
 }
@@ -68,11 +72,12 @@
 }
 
 .grid-row {
+    width: 100%;
     display: grid;
     grid-template-columns: repeat(12, 1fr);
     column-gap: var(--gap);
 
-    @include media('1024', max) {
+    @include media('1100', max) {
         row-gap: var(--offset-l);
     }
 
@@ -92,9 +97,19 @@
         }
     }
 
+    &--4 {
+        grid-template-columns: repeat(4, 1fr);
+
+        .grid-col-2 {
+            @include media('500', max) {
+                grid-column: 1 / -1;
+            }
+        }
+    }
+
     &.align {
         &-end {
-            @include media('1025', min) {
+            @include media('1101', min) {
                 align-items: flex-end;
             }
         }
@@ -106,7 +121,7 @@
         &_m {
             margin-top: var(--offset-m);
 
-            @include media('1024', max) {
+            @include media('1100', max) {
                 margin-top: var(--offset-xxs);
             }
         }
@@ -116,10 +131,14 @@
         margin-bottom: var(--offset-s);
     }
 
+    &_l {
+        margin-bottom: var(--offset-l);
+    }
+
     &_xl {
         margin-bottom: var(--offset-xl);
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             margin-bottom: var(--offset-l);
         }
 
@@ -155,32 +174,22 @@
     &-4 {
         grid-column: span 4;
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             grid-column: 1 / -1;
         }
-
-        /* & + #{$this}-8 {
-            @include media('1024', max) {
-                padding-top: var(--offset-l);
-            }
-
-            @include media('500', max) {
-                padding-top: var(--offset-m);
-            }
-        } */
     }
 
     &-5 {
         grid-column: span 5;
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             grid-column: 1 / -1;
         }
 
         & + #{$this}-5 {
             grid-column: 7 / -2;
 
-            @include media('1024', max) {
+            @include media('1100', max) {
                 grid-column: 1 / -1;
             }
         }
@@ -188,7 +197,7 @@
         & + #{$this}-6 {
             grid-column: 7 / -1;
 
-            @include media('1024', max) {
+            @include media('1100', max) {
                 grid-column: 1 / -1;
             }
         }
@@ -197,21 +206,16 @@
     &-6 {
         grid-column: span 6;
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             grid-column: 1 / -1;
         }
 
         & + #{$this}-5 {
             grid-column: 8 / -1;
 
-            @include media('1024', max) {
-                //padding-top: var(--offset-l);
+            @include media('1100', max) {
                 grid-column: 1 / -1;
             }
-
-            /* @include media('500', max) {
-                padding-top: var(--offset-m);
-            } */
         }
     }
 
@@ -222,7 +226,7 @@
     &-8 {
         grid-column: span 8;
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             grid-column: 1 / -1;
         }
     }
@@ -230,9 +234,13 @@
     &-9 {
         grid-column: span 9;
 
-        @include media('1024', max) {
+        @include media('1100', max) {
             grid-column: 1 / -1;
         }
+    }
+
+    &-10 {
+        grid-column: span 10;
     }
 
     &-12 {
@@ -241,7 +249,17 @@
 
     &-lg {
         &-4 {
-            @include media('1024', max) {
+            @include media('1100', max) {
+                grid-column: span 4;
+            }
+        }
+
+        &-7 {
+            @include media('1100', max) {
+                grid-column: span 7;
+            }
+
+            @include media('767', max) {
                 grid-column: span 4;
             }
         }
