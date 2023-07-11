@@ -82,6 +82,12 @@
                 margin-left: auto;
                 margin-right: var(--offset-xxls);
             }
+
+            #{$this}__inner {
+                @include media('1100', max) {
+                    justify-content: space-between;
+                }
+            }
         }
 
         /* @include media('1101', min) {
@@ -103,8 +109,8 @@
 
         @include media('1100', max) {
             flex-direction: column;
-            //align-items: flex-start;
-            //justify-content: flex-start;
+            align-items: flex-start;
+            justify-content: flex-end;
             flex-grow: 1;
             gap: var(--offset-l);
         }
