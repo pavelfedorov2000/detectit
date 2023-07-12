@@ -1,11 +1,14 @@
 .container {
-    width: calc(var(--container-width) + var(--container-padding) * 2);
+    --width: calc(var(--container-width) + var(--container-padding) * 2);
+
+    width: var(--width);
     max-width: 100%;
     @include padding-x(var(--container-padding));
     margin: 0 auto;
 
     @include media('1440', max) {
         width: 100%;
+        max-width: var(--width);
     }
 
     &--fluid {
@@ -32,8 +35,16 @@
     @include padding-y(var(--section-padding));
     @include bg(cover);
 
+    .breadcrumbs {
+        --header-height: 0rem;
+    }
+
     &--padding {
         &-top {
+            &_header {
+                padding-top: var(--header-height);
+            }
+
             &_xl {
                 padding-top: var(--section-padding_xl);
             }

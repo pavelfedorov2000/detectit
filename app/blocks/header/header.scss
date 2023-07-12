@@ -1,5 +1,5 @@
 .header {
-    --container-padding: var(--offset-m);
+    --container-padding: var(--offset-xl);
 
     @include flex-center-y;
     position: absolute;
@@ -9,6 +9,10 @@
     z-index: 25;
     height: var(--header-height);
     background: linear-gradient(180deg, rgba(7, 10, 18, 0.80) 0%, rgba(7, 10, 18, 0.00) 100%);
+
+    @include media('1100', max) {
+        --container-padding: var(--offset-m);
+    }
 
     @include media('767', max) {
         --container-padding: var(--offset-s);
