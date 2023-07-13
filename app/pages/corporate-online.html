@@ -1,0 +1,33 @@
+@@include("blocks/head/head.html", {"title": "Корпоративы"})
+<div class="wrapper">
+    @@include('blocks/layout/layout.html', {
+        "menu": "corporate-menu"
+    })
+    <main class="page">
+        @@include("blocks/promo/promo.html", {
+            "bgi": "assets/images/content/promo-corporate.jpg",
+            "title": {
+                "text": "Detectit для вас и ваших коллег!"
+            },
+            "btn": {
+                "data": {
+                    "attr": "section",
+                    "value": "contact-us"
+                },
+                "text": "Заказать корпоратив"
+            }
+        })
+        @@include('blocks/corporates-with-detectit/corporates-with-detectit.html', {"online": true})
+        @@include('blocks/why-choose-us/why-choose-us.html')
+        @@include('blocks/play-online/play-online.html')
+        @@include('blocks/clients/clients.html')
+    </main>
+    @@include('blocks/any-questions/any-questions.html', {
+        "title": "хотите обсудить корпоратив?"
+    })
+    @@include('blocks/footer/footer.html')
+</div>
+@@include("blocks/link/link.html")
+</body>
+
+</html>

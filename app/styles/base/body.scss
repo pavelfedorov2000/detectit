@@ -37,6 +37,10 @@ a {
     p {
         font-size: rem(18);
 
+        b {
+            font-weight: 600;
+        }
+
         &:not(:last-child) {
             margin-bottom: var(--space-paragraph);
         }

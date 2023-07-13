@@ -5,19 +5,18 @@
     })
     <main class="page">
         @@include("blocks/promo/promo.html", {
-            "class": "promo-audio",
             "bgi": "assets/images/content/promo-detectit.jpg",
             "title": {
                 "text": "Detectit"
             },
             "text": "По форме раунд повторяет Профайл, однако содержит более красочные и размашистые сюжеты, а вопросы более точечные и сложные."
         })
-        @@include("blocks/breadcrumbs/breadcrumbs.html", {
-            "prevPage": "Об игре",
-            "currentPage": "Detectit"
-        })
         <div class="section">
             <div class="container">
+                @@include("blocks/breadcrumbs/breadcrumbs.html", {
+                    "prevPage": "Об игре",
+                    "currentPage": "Detectit"
+                })
                 <div class="grid-row offset-top_m">
                     <div class="grid-col-6">
                         <a data-fancybox="files" data-src="assets/images/content/detectit/01.jpg">

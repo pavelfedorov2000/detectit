@@ -5,7 +5,7 @@
     padding-bottom: var(--offset-s);
 
     @include media('500', max) {
-        --offset: var(--offset-m);
+        --offset: var(--offset-s);
         padding-bottom: var(--offset-xxs);
     }
 

@@ -1,5 +1,8 @@
 <section class="section">
     <div class="container">
+        @@include("blocks/breadcrumbs/breadcrumbs.html", {
+            "currentPage": "Регистрация"
+        })
         @@include("blocks/title_container/title_container.html", {
             "title": {
                 "class": "decor-title h1",
@@ -8,7 +11,9 @@
             }
         })
         <div class="text-content">
-            @@include('blocks/leader/leader.html')
+            @@include('blocks/leader/leader.html', {
+                @@if(context.online){"online": true}
+            })
             <div class="grid-row">
                 <div class="grid-col-10 grid-col-lg-7">
                     <p>

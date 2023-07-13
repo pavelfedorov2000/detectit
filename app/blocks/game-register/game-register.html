@@ -66,30 +66,55 @@
             <fieldset class="register-form__personal">
                 <legend class="register-form__legend">Личные данные</legend>
                 <div class="register-form__fields">
-                    @@loop("blocks/field/field.html", [{
+                    @@include("blocks/field/field.html", {
                         "inputType": "tel",
                         "label": "Номер телефона",
                         "name": "phone",
                         "placeholder": "Введите номер телефона",
                         "required": true,
-                    }, {
-                        "inputType": "email",
-                        "label": "Email",
-                        "name": "email",
-                        "placeholder": "Введите email",
-                        "required": true,
-                    }, {
+                    })
+                    @@if(!context.online){
+                        @@include("blocks/field/field.html", {
+                            "inputType": "email",
+                            "label": "Email",
+                            "name": "email",
+                            "placeholder": "Введите email",
+                            "required": true,
+                        })
+                    }
+                    @@include("blocks/field/field.html", {
                         "label": "Промокод",
                         "name": "promocode",
                         "placeholder": "Введите промокод, если есть",
-                    }])
+                    })
                 </div>
             </fieldset>
             <div class="register-form__attention text-content">
                 <strong class="register-form__strong">Важно</strong>
-                <p>Для участия в игре необходимо заполнить форму регистрации.</p>
-                <p>Пожалуйста, будьте особенно внимательны, когда указываете Ваш номер телефона и электронный адрес.</p>
-                <p>После нашего подтверждения, ваша команда будет зарегистрирована и появится в списке участников по кнопке «список команд».</p>
+                <p>
+                    @@if(!context.online){
+                        Для участия в игре необходимо заполнить форму регистрации.
+                    }
+                    @@if(context.online){
+                        Обязательно корректно указывайте свой email - на него придут ссылки доступа к игровой платформе.
+                    }
+                </p>
+                <p>
+                    @@if(!context.online){
+                        Пожалуйста, будьте особенно внимательны, когда указываете Ваш номер телефона и электронный адрес.
+                    }
+                    @@if(context.online){
+                        <b>Для игроков из РФ:</b>
+                    }
+                </p>
+                <p>
+                    @@if(!context.online){
+                        После нашего подтверждения, ваша команда будет зарегистрирована и появится в списке участников по кнопке «список команд».
+                    }
+                    @@if(context.online){
+                        Если у вас возникают проблемы с оплатой — напишите нам Вконтакте или в Инстаграм.
+                    }
+                </p>
             </div>
             <div class="register-form__footer">
                 <div class="field register-form__item">
@@ -116,8 +141,7 @@
                 @@include("blocks/button/button.html", {
                     "type": "submit",
                     "border": true,
-                    "class": "register-form__btn",
-                    "text": "Записаться",
+                    "text": "Записаться@@if(context.online){ и оплатить}",
                 })
             </div>
         </form>

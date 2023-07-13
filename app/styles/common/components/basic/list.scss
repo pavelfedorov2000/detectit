@@ -3,12 +3,24 @@
 
     @include row-grid(var(--offset-l));
 
+    @include media('500', max) {
+        @include row-grid(var(--offset-m));
+    }
+
     &__item {
         display: grid;
         grid-template-columns: auto 1fr;
         grid-template-rows: auto auto;
         gap: var(--offset-xxs) var(--offset-l);
         align-items: flex-start;
+
+        @include media('1100', max) {
+            column-gap: var(--offset-m);
+        }
+
+        @include media('500', max) {
+            column-gap: var(--offset-s);
+        }
 
         p {
             grid-column: 2 / 3;

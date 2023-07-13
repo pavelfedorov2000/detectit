@@ -8,8 +8,8 @@ fieldset {
 
 	@include media('1101', min) {
 		grid-template-areas:
-			'common common common common common . . personal personal personal personal personal'
-			'footer footer footer footer footer . . attention attention attention attention attention'
+			'common common common common common . personal personal personal personal personal .'
+			'footer footer footer footer footer . attention attention attention attention attention .'
 		;
 	}
 

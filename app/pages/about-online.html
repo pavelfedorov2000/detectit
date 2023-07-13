@@ -1,0 +1,19 @@
+@@include("blocks/head/head.html", {"title": "Об игре"})
+<div class="wrapper">
+    @@include('blocks/layout/layout.html', {
+        "menu": "about-menu"
+    })
+    <main class="page">
+        <div class="online">
+            @@include('blocks/about-section/about-section.html')
+            @@include('blocks/game-content/game-content.html')
+            @@include('blocks/online-platform/online-platform.html')
+        </div>
+        @@include('blocks/game-reglament/game-reglament.html')
+    </main>
+    @@include('blocks/footer/footer.html')
+</div>
+@@include("blocks/link/link.html")
+</body>
+
+</html>

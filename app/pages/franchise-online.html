@@ -1,0 +1,40 @@
+@@include("blocks/head/head.html", {"title": "Франшиза"})
+<div class="wrapper">
+    @@include('blocks/layout/layout.html', {
+        "menu": "franchise-menu"
+    })
+    <main class="page">
+        @@include("blocks/promo/promo.html", {
+            "bgi": "assets/images/content/promo-franchise.jpg",
+            "column": true,
+            "title": {
+                "text": "Франшиза"
+            },
+            "subtitle": {
+                "class": "promo__subtitle",
+                "text": "Detectit в вашем городе"
+            },
+            "btn": {
+                "text": "Хочу франшизу"
+            },
+            "secondBtn": {
+                "text": "Презентация франшизы"
+            },
+            "aside": {
+                "mt": "auto",
+                "class": "tablet-hide",
+                "text": "Detectit —<br> не только лучшая игра,<br> но ещё и прибыльный бизнес."
+            }
+        })
+        @@include('blocks/benefits-section/benefits-section.html', {"online": true})
+        @@include('blocks/geography-section/geography-section.html')
+    </main>
+    @@include('blocks/any-questions/any-questions.html', {
+        "title": "Остались вопросы?"
+    })
+    @@include('blocks/footer/footer.html')
+</div>
+@@include("blocks/link/link.html")
+</body>
+
+</html>

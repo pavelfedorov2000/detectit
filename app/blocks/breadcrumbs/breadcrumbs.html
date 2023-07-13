@@ -1,19 +1,17 @@
 <nav class="breadcrumbs" aria-label="Хлебные крошки">
-    <div class="container">
-        <ol class="breadcrumbs__list">
+    <ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item">
+            <a class="breadcrumbs__link" href="#">
+                Главная
+            </a>
+        </li>
+        @@if(context.prevPage){
             <li class="breadcrumbs__item">
-                <a class="breadcrumbs__link" href="#">
-                    Главная
-                </a>
+                <a class="breadcrumbs__link" href="#">@@prevPage</a>
             </li>
-            @@if(context.prevPage){
-                <li class="breadcrumbs__item">
-                    <a class="breadcrumbs__link" href="#">@@prevPage</a>
-                </li>
-            }
-            <li class="breadcrumbs__item">
-                <span>@@currentPage</span>
-            </li>
-        </ol>
-    </div>
+        }
+        <li class="breadcrumbs__item">
+            <span>@@currentPage</span>
+        </li>
+    </ol>
 </nav>

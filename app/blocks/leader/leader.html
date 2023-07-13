@@ -13,10 +13,20 @@
     </div>
     <div class="leader__item">
         <dt class="leader__property">Место</dt>
-        <dd class="leader__value">Cotton Hall (Сторожёвская 15а)</dd>
+        <dd class="leader__value">
+            @@if(!context.online){
+                Cotton Hall (Сторожёвская 15а)
+            }
+            @@if(context.online){Online}
+        </dd>
     </div>
     <div class="leader__item">
         <dt class="leader__property">Оплата</dt>
-        <dd class="leader__value">10 руб. с детектива (оплата наличными)</dd>
+        <dd class="leader__value">
+            @@if(!context.online){
+                10 руб. с детектива (оплата наличными)
+            }
+            @@if(context.online){Оплачено}
+        </dd>
     </div>
 </dl>

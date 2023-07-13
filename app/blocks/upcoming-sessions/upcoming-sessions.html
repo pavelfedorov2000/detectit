@@ -1,4 +1,4 @@
-<section class="section section--padding-bottom_xl" style="background-image: url(assets/images/content/sessions-bg.jpg);">
+<section class="section section--padding-bottom_xl section--with_gradient" style="background-image: url(assets/images/content/sessions-bg.jpg);">
     <div class="container">
         @@include("blocks/title_container/title_container.html", {
             "offset": "xlxs",
@@ -103,7 +103,7 @@
                             "href": "#",
                             "class": "upcoming-sessions-table__btn",
                             "border": true,
-                            "text": "Записаться <span>на онлайн</span>",
+                            "text": "Записаться@@if(!context.online){ <span>на онлайн</span>}",
                         }, {
                             "class": "upcoming-sessions-table__btn",
                             "transparent": true,
@@ -139,7 +139,7 @@
                             "href": "#",
                             "class": "upcoming-sessions-table__btn",
                             "border": true,
-                            "text": "Записаться <span>на онлайн</span>",
+                            "text": "Записаться@@if(!context.online){ <span>на онлайн</span>}",
                         }, {
                             "class": "upcoming-sessions-table__btn",
                             "transparent": true,

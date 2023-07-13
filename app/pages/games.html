@@ -4,18 +4,18 @@
         "menu": "games-menu"
     })
     <main class="page">
-        @@include("blocks/breadcrumbs/breadcrumbs.html", {
-            "currentPage": "Предстоящие игры"
-        })
-        <div class="container">
-            @@include("blocks/title_container/title_container.html", {
-                "title": {
-                    "level": "1",
-                    "class": "h1 decor-title",
-                    "text": "Предстоящие игры",
-                }
-            })
-            <div class="section section--without_padding-top section--padding-bottom_xl">
+        <div class="section section--padding-bottom_xl">
+            <div class="container">
+                @@include("blocks/breadcrumbs/breadcrumbs.html", {
+                    "currentPage": "Предстоящие игры"
+                })
+                @@include("blocks/title_container/title_container.html", {
+                    "title": {
+                        "level": "1",
+                        "class": "h1 decor-title",
+                        "text": "Предстоящие игры",
+                    }
+                })
                 <div class="grid-row grid-row--full">
                     @@loop("blocks/game-article/game-article.html", "../resources/assets/games.json")
                 </div>

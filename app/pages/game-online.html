@@ -1,0 +1,46 @@
+@@include("blocks/head/head.html", {"title": "Лапландский демон"})
+<div class="wrapper">
+    @@include('blocks/layout/layout.html', {
+        "menu": "games-menu"
+    })
+    <main class="page">
+        <section class="section online section--without_padding-top section--padding-bottom_xl">
+            <div class="container">
+                @@include("blocks/breadcrumbs/breadcrumbs.html", {
+                    "prevPage": "Предстоящие игры",
+                    "currentPage": "Лапландский демон"
+                })
+                @@include("blocks/title_container/title_container.html", {
+                    "title": {
+                        "level": "1",
+                        "class": "h1 decor-title",
+                        "text": "Лапландский демон",
+                    }
+                })
+                @@include('blocks/game-article/game-article.html', {
+                    "class": "offset_xxl",
+                    "src": "assets/images/content/games/01",
+                    "btn": {
+                        "data": {
+                            "attr": "section",
+                            "value": "event-register"
+                        }
+                    }
+                })
+                @@include('blocks/accordion-item/accordion-item.html', {
+                    "id": "online-play_heading",
+                    "controls": "online-play_collapse",
+                    "title": "Как мы играем онлайн?",
+                    "text1": "Онлайн-версия Detectit столь же полноценна, как и полюбившиеся многим нашим «штатным» детективам традиционные «офлайн» игры. Разница лишь в том, что в Detectit-online все задания и вопросы вы будете получать на платформе, ссылка на которую будет доступна после регистрации на одну из наших игр.",
+                })
+            </div>
+        </section>
+        @@include('blocks/upcoming-sessions/upcoming-sessions.html', {"online": true})
+        @@include('blocks/game-register/game-register.html', {"online": true})
+    </main>
+    @@include('blocks/footer/footer.html')
+</div>
+@@include("blocks/link/link.html")
+</body>
+
+</html>
