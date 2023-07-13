@@ -209,6 +209,14 @@
 
     &_xxl {
         margin-bottom: var(--offset-xxl);
+
+        @include media('1100', max) {
+            margin-bottom: var(--offset-xl);
+        }
+
+        @include media('500', max) {
+            margin-bottom: var(--offset-l);
+        }
     }
 }
 
