@@ -28,10 +28,13 @@
                 <div class="upcoming-sessions-table__btns-col">
                     <div class="btns upcoming-sessions-table__btns btns--col">
                         @@loop("blocks/button/button.html", [{
-                            "href": "#",
                             "border": true,
                             "class": "upcoming-sessions-table__btn",
                             "text": "Записаться",
+                            "data": {
+                                "attr": "section",
+                                "value": "event-register"
+                            }
                         }, {
                             "class": "upcoming-sessions-table__btn",
                             "transparent": true,
@@ -64,10 +67,13 @@
                 <div class="upcoming-sessions-table__btns-col">
                     <div class="btns upcoming-sessions-table__btns btns--col">
                         @@loop("blocks/button/button.html", [{
-                            "href": "#",
                             "border": true,
                             "class": "upcoming-sessions-table__btn",
                             "text": "Записаться",
+                            "data": {
+                                "attr": "section",
+                                "value": "event-register"
+                            }
                         }, {
                             "class": "upcoming-sessions-table__btn",
                             "transparent": true,
@@ -100,10 +106,16 @@
                 <div class="upcoming-sessions-table__btns-col">
                     <div class="btns upcoming-sessions-table__btns btns--col">
                         @@loop("blocks/button/button.html", [{
-                            "href": "#",
+                            @@if(!context.online){"href": "#",}
                             "class": "upcoming-sessions-table__btn",
                             "border": true,
                             "text": "Записаться@@if(!context.online){ <span>на онлайн</span>}",
+                            @@if(context.online){
+                                "data": {
+                                    "attr": "section",
+                                    "value": "event-register"
+                                }
+                            }
                         }, {
                             "class": "upcoming-sessions-table__btn",
                             "transparent": true,
@@ -136,10 +148,16 @@
                 <div class="upcoming-sessions-table__btns-col">
                     <div class="btns upcoming-sessions-table__btns btns--col">
                         @@loop("blocks/button/button.html", [{
-                            "href": "#",
+                            @@if(!context.online){"href": "#",}
                             "class": "upcoming-sessions-table__btn",
                             "border": true,
                             "text": "Записаться@@if(!context.online){ <span>на онлайн</span>}",
+                            @@if(context.online){
+                                "data": {
+                                    "attr": "section",
+                                    "value": "event-register"
+                                }
+                            }
                         }, {
                             "class": "upcoming-sessions-table__btn",
                             "transparent": true,
