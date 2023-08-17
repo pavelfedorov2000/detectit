@@ -16,7 +16,7 @@
                     <div class="grid-col-@@if(context.cols){@@cols}@@if(!context.cols){6} promo__content">
                         @@if(context.suptitle){
                             @@include("blocks/title/title.html", {
-                                "class": "suptitle",
+                                "class": "h3 suptitle",
                                 @@if(context.suptitle.level){"level": "@@suptitle.level",}
                                 @@if(!context.suptitle.level){"tag": "div",}
                                 "text": "@@suptitle.text",
@@ -32,7 +32,7 @@
                         }
                         @@if(context.subtitle){
                             @@include("blocks/title/title.html", {
-                                "class": "suptitle@@if(context.subtitle.class){ @@subtitle.class}",
+                                "class": "h3 suptitle@@if(context.subtitle.class){ @@subtitle.class}",
                                 @@if(context.subtitle.level){"level": "@@subtitle.level",}
                                 @@if(!context.subtitle.level){"tag": "div",}
                                 "text": "@@subtitle.text",

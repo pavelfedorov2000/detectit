@@ -48,6 +48,14 @@
                     "text": "@@secondBtn.text",
                 })
             }
+            @@if(context.thirdBtn){
+                @@include("blocks/button/button.html", {
+                    "transparent": true,
+                    "blank": true,
+                    "href": "#",
+                    "text": "@@thirdBtn.text"
+                })
+            }
         </div>
     </div>
 </article>

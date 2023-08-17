@@ -5,6 +5,14 @@ document.addEventListener('DOMContentLoaded', () => {
     app.select.init();
     app.validation.init();
 
+    const videos = document.querySelectorAll('.video');
+
+    videos.forEach((video) => {
+        video.addEventListener('click', () => {
+            video.classList.add('loaded');
+        });
+    });
+
     new Swiper('.about-slider', {
         loop: true,
         effect: 'fade',

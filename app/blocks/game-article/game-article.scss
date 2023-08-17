@@ -28,7 +28,7 @@
     &__btns {
         column-gap: var(--offset-xl);
 
-        @include media('500', max) {
+        @include media('767', max) {
             align-self: center;
             flex-direction: column;
             align-items: center;

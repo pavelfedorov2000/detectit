@@ -106,6 +106,22 @@
         }
     }
 
+    &--without {
+        &_padding-top {
+            padding-top: var(--offset-xxs);
+
+            @include media('1100', max) {
+                padding-top: 0;
+            }
+
+            &:last-child {
+                @include media('1101', min) {
+                    padding-top: 0;
+                }
+            }
+        }
+    }
+
     &__picture {
         position: relative;
         display: block;

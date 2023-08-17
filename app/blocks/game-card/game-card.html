@@ -19,10 +19,12 @@
             "border": true,
             "class": "game-card__btn",
             @@if(context.popup){"fancybox": true,}
-            @@if(context.popup){"data": {
+            @@if(context.popup){
+                "data": {
                     "attr": "src",
                     "value": "#secret-popup"
-            },}
+                },
+            }
            "text": "@@if(context.btn){@@btn}@@if(!context.btn){Сыграть}",
         })
     </div>

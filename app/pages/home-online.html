@@ -1,0 +1,31 @@
+@@include("blocks/head/head.html", {"title": "Главная (онлайн)"})
+<div class="wrapper">
+    @@include("blocks/layout/layout.html")
+    <main class="page">
+        @@include("blocks/promo/promo.html", {
+            "src": "promo-bg",
+            "outer": true,
+            "suptitle": {
+                "text": "Почувствуй себя"
+            },
+            "title": {
+                "text": "Настоящим<br> детективом"
+            },
+            "btn": {
+                "text": "Об игре подробнее"
+            },
+            "aside": {
+                "text": "Игра<br> по мотивам<br> реальных<br> событий"
+            }
+        })
+        @@include('blocks/video-section/video-section.html', {
+            "online": true,
+            "src": "assets/images/content/video-bg-online"
+        })
+    </main>
+    @@include("blocks/footer/footer.html")
+</div>
+@@include("blocks/link/link.html")
+</body>
+
+</html>

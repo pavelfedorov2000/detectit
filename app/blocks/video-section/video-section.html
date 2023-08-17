@@ -1,4 +1,4 @@
-<section class="section section--padding-top_xl section--padding-bottom_xxl">
+<section class="section section--padding-top_xl section--padding-bottom_xxl@@if(context.online){ online}">
     <div class="container">
         @@include("blocks/title_container/title_container.html", {
             "offset": "xl",
@@ -9,14 +9,23 @@
                 "text": "Познакомься с нашей атмосферой",
             }
         })
-        <button class="video" data-fancybox data-src="#video" type="button">
+        <div class="video">
             @@include("blocks/img/img.html", {
                "class": "video__bg",
                "cover": true,
-               "src": "assets/images/content/video-bg",
+               "src": "@@src",
                "width": "1200",
                "height": "656",
             })
-        </button>
+            <button class="video__player" type="button">
+                @@include("blocks/img/img.html", {
+                    "src": "assets/images/icons/play",
+                    "format": "png",
+                    "width": "103",
+                    "height": "103",
+                })
+            </button>
+            <iframe class="video__iframe img-cover" height="315" src="https://www.youtube.com/embed/7IC9H0Z3Z9Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
     </div>
 </section>

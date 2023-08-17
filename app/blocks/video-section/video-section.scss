@@ -1,4 +1,6 @@
 .video {
+    $this: &;
+
     --player-size: #{rem(103)};
 
     @include media('1100', max) {
@@ -10,20 +12,45 @@
     }
 
     position: relative;
-    display: block;
+    display: grid;
     border: none;
 
-    &::before {
-        content: '';
+    &__player {
         @include position-center-xy;
         width: var(--player-size);
         height: var(--player-size);
-        background-image: url(../images/icons/play.png);
-        @include bg(contain);
+        border: none;
+        background-color: transparent;
+        transition: var(--transition) all;
+    }
+
+    &__bg,
+    &__iframe {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
     }
 
     &__bg {
         display: block;
         aspect-ratio: 600 / 328;
+        transition: var(--transition) all;
+    }
+
+    &__iframe {
+        @include hide();
+        transition: var(--transition) all;
+    }
+
+    &.loaded {
+        #{$this} {
+            &__player,
+            &__bg {
+                @include hide();
+            }
+
+            &__iframe {
+                @include show();
+            }
+        }
     }
 }

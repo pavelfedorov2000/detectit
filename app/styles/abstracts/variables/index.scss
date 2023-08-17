@@ -51,6 +51,11 @@
     --icon-size: #{rem(24)};
     --icon-size_l: #{rem(32)};
 
+    @include media('1440', max) {
+        --section-padding_xl: var(--offset-xxl);
+        --section-padding_xxl: var(--offset-xxxl);
+    }
+
     @include media('1100', max) {
         --container-padding: var(--offset-xxls);
         --header-height: var(--offset-xxl);

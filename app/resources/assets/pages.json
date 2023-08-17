@@ -2,6 +2,9 @@
     "href": "home.html",
     "title": "Главная"
 }, {
+    "href": "home-online.html",
+    "title": "Главная (онлайн)"
+}, {
     "href": "about.html",
     "title": "Об игре"
 }, {

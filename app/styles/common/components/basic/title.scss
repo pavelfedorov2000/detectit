@@ -1,5 +1,6 @@
-.h1,
-h1, h2, h3 {
+.h1, .h2, .h3,
+h1, h2, h3,
+.suptitle {
     font-family: var(--second-font);
     font-weight: 700;
 }
@@ -52,7 +53,6 @@ h5 {
     @extend %text-64;
 }
 
-.suptitle,
 h4 {
     font-family: var(--main-font);
     font-size: rem(30);
