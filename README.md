@@ -1,6 +1,38 @@
 # Detectit
 **Офлайн и онлайн детективные игры**
 
+## Скриншоты
+
+![Главная](screenshots/home.jpg)
+
+<details>
+<summary>Все страницы</summary>
+
+| | |
+|---|---|
+| **Главная** | **Главная (онлайн)** |
+| <img src="screenshots/home.jpg" width="400"> | <img src="screenshots/home-online.jpg" width="400"> |
+| **Об игре** | **Об игре (онлайн)** |
+| <img src="screenshots/about.jpg" width="400"> | <img src="screenshots/about-online.jpg" width="400"> |
+| **Предстоящие игры** | **Предстоящие игры (онлайн)** |
+| <img src="screenshots/games.jpg" width="400"> | <img src="screenshots/games-online.jpg" width="400"> |
+| **Страница игры** | **Страница игры (онлайн)** |
+| <img src="screenshots/game.jpg" width="400"> | <img src="screenshots/game-online.jpg" width="400"> |
+| **Регистрация** | **Регистрация (онлайн)** |
+| <img src="screenshots/register.jpg" width="400"> | <img src="screenshots/register-online.jpg" width="400"> |
+| **Франшиза** | **Франшиза (онлайн)** |
+| <img src="screenshots/franchise.jpg" width="400"> | <img src="screenshots/franchise-online.jpg" width="400"> |
+| **Корпоративы** | **Корпоративы (онлайн)** |
+| <img src="screenshots/corporate.jpg" width="400"> | <img src="screenshots/corporate-online.jpg" width="400"> |
+| **Аудиозапись** | **Предмет** |
+| <img src="screenshots/audio-recording.jpg" width="400"> | <img src="screenshots/object.jpg" width="400"> |
+| **Шифры** | **Профайл** |
+| <img src="screenshots/ciphers.jpg" width="400"> | <img src="screenshots/profile.jpg" width="400"> |
+| **Detectit** | **404** |
+| <img src="screenshots/detectit.jpg" width="400"> | <img src="screenshots/404.jpg" width="400"> |
+
+</details>
+
 ## Команды для запуска
 
 ### Запуск с отслеживанием изменений
