@@ -8,9 +8,10 @@
     top: calc(100% + var(--beforeHeight));
     width: var(--width);
     padding: var(--offset-l) var(--offset-xl);
-    background: var(--gradient-tooltip, linear-gradient(133deg, #334062 0%, #323F62 6.67%, #313E60 13.33%, #2F3C5E 20.00%, #2C395C 26.67%, #293658 33.33%, #253154 40.00%, #202D4F 46.67%, #1B284A 53.33%, #162345 60.00%, #121F40 66.67%, #0E1B3D 73.33%, #0C183A 80.00%, #0A1638 86.67%, #091537 93.33%, #081536 100%));
+    background: var(--gradient-tooltip, linear-gradient(133deg, #334062 0%, #323f62 6.67%, #313e60 13.33%, #2f3c5e 20%, #2c395c 26.67%, #293658 33.33%, #253154 40%, #202d4f 46.67%, #1b284a 53.33%, #162345 60%, #121f40 66.67%, #0e1b3d 73.33%, #0c183a 80%, #0a1638 86.67%, #091537 93.33%, #081536 100%));
     color: var(--white);
     box-shadow: var(--shadow);
+
     @include hide();
     transition: var(--transition) all;
 
@@ -41,7 +42,7 @@
         right: var(--offset-xl);
         width: var(--beforeWidth);
         height: var(--beforeHeight);
-        background: var(--gradient-tooltip, linear-gradient(133deg, #334062 0%, #323F62 6.67%, #313E60 13.33%, #2F3C5E 20.00%, #2C395C 26.67%, #293658 33.33%, #253154 40.00%, #202D4F 46.67%, #1B284A 53.33%, #162345 60.00%, #121F40 66.67%, #0E1B3D 73.33%, #0C183A 80.00%, #0A1638 86.67%, #091537 93.33%, #081536 100%));
+        background: var(--gradient-tooltip, linear-gradient(133deg, #334062 0%, #323f62 6.67%, #313e60 13.33%, #2f3c5e 20%, #2c395c 26.67%, #293658 33.33%, #253154 40%, #202d4f 46.67%, #1b284a 53.33%, #162345 60%, #121f40 66.67%, #0e1b3d 73.33%, #0c183a 80%, #0a1638 86.67%, #091537 93.33%, #081536 100%));
         clip-path: polygon(0% 100%, 50% 0%, 100% 100%);
     }
 

@@ -10,6 +10,7 @@
     "no-console": ["warn", {"allow": ["error", "info", "warn"]}],
     "prefer-rest-params": "warn",
     "semi": ["error", "always"],
+    "indent": ["error", 4, {"SwitchCase": 1}],
     "wrap-iife": "off",
     "import/no-extraneous-dependencies": ["error", {"devDependencies": ["gulpfile.babel.js", "tasks/**/*"]}],
     "import/prefer-default-export": "off",

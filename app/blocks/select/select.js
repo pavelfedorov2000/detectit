@@ -12,7 +12,7 @@ app.select = {
             const selectLabels = select.querySelectorAll('.select__label');
 
             selectToggle.addEventListener('click', () => {
-                if ('active' === select.getAttribute('data-state')) {
+                if (select.getAttribute('data-state') === 'active') {
                     select.setAttribute('data-state', '');
                     selectToggle.setAttribute('aria-expanded', false);
                 } else {
@@ -20,7 +20,7 @@ app.select = {
                     selectToggle.setAttribute('aria-expanded', true);
                 }
             });
-        
+
             selectLabels.forEach((label) => {
                 label.addEventListener('click', (e) => {
                     selectToggleText.textContent = e.target.textContent;

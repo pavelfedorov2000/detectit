@@ -10,7 +10,7 @@
     }
 
     &:not(:first-child) {
-        --header-height: 0rem;
+        --header-height: 0;
     }
 
     & + .section {
@@ -23,8 +23,8 @@
         flex-wrap: wrap;
     }
 
-	&__item {
-		position: relative;
+    &__item {
+        position: relative;
         font-size: rem(16);
 
         @include media('1100', max) {
@@ -39,12 +39,12 @@
             @include padding-y(var(--offset-xxs));
         }
 
-		span {
-			color: var(--gray-c2);
+        span {
+            color: var(--gray-c2);
             font-weight: 600;
-		}
+        }
 
-		&:not(:last-child) {
+        &:not(:last-child) {
             position: relative;
             padding-right: calc(var(--offset-xxs) + var(--icon-size));
 
@@ -52,16 +52,17 @@
                 padding-right: var(--icon-size);
             }
 
-			&:after {
-				content: '';
+            &::after {
+                content: '';
+
                 @include position-center-y;
                 right: 0;
                 width: var(--icon-size);
                 height: var(--icon-size);
                 background-image: url(../images/icons/crumb-arrow.svg);
-			}
-		}
-	}
+            }
+        }
+    }
 
     &__link {
         transition: var(--transition) color;

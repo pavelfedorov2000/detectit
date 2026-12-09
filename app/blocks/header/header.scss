@@ -8,7 +8,7 @@
     right: 0;
     z-index: 25;
     height: var(--header-height);
-    background: linear-gradient(180deg, rgba(7, 10, 18, 0.80) 0%, rgba(7, 10, 18, 0.00) 100%);
+    background: linear-gradient(180deg, rgba(7, 10, 18, 0.8) 0%, rgba(7, 10, 18, 0) 100%);
 
     @include media('1100', max) {
         --container-padding: var(--offset-m);
@@ -20,7 +20,7 @@
 
     &__inner {
         @include flex-center-y;
-        
+
         @include media('1101', min) {
             gap: var(--offset-m);
         }
@@ -40,13 +40,14 @@
             margin-left: auto;
             margin-right: var(--offset-xl);
         }
-        
+
         @include media('767', max) {
             margin-right: auto;
         }
 
         &-link {
             @extend .menu__link;
+
             @include flex-center-y;
 
             @include media('500', max) {

@@ -1,5 +1,9 @@
-.h1, .h2, .h3,
-h1, h2, h3,
+.h1,
+.h2,
+.h3,
+h1,
+h2,
+h3,
 .suptitle {
     font-family: var(--second-font);
     font-weight: 700;
@@ -15,7 +19,7 @@ h2 {
         font-size: rem(28);
         letter-spacing: 1.12px;
     }
-    
+
     @include media('500', max) {
         font-size: rem(22);
         letter-spacing: 0.88px;
@@ -71,7 +75,9 @@ h4 {
     }
 }
 
-h, .h {
+/* stylelint-disable-next-line selector-type-no-unknown */
+h,
+.h {
     &1,
     &2,
     &3,
@@ -108,7 +114,7 @@ h, .h {
         font-weight: 600;
         line-height: 1.6;
         letter-spacing: 0.4px;
-        
+
         @include media('1100', max) {
             font-size: rem(16);
             letter-spacing: 0.32px;
@@ -121,6 +127,7 @@ h, .h {
     }
 }
 
+/* stylelint-disable-next-line selector-type-no-unknown */
 h {
     &1 {
         font-size: rem(56);

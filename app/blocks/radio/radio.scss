@@ -2,6 +2,7 @@
     $this: &;
 
     cursor: pointer;
+
     @include padding-y(var(--offset-xxs));
     @include flex-center-y;
 
@@ -14,7 +15,7 @@
 
         &:checked ~ #{$this} {
             &__style {
-                &:before {
+                &::before {
                     opacity: 1;
                 }
             }
@@ -25,11 +26,13 @@
         position: relative;
         margin-right: var(--offset-s);
         flex-shrink: 0;
+
         @include round(var(--icon-size));
         border: var(--border);
 
-        &:before {
+        &::before {
             content: '';
+
             @include position-center-xy;
             @include round(rem(8));
             background-color: var(--white);

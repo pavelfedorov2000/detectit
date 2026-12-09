@@ -1,5 +1,6 @@
 .title-container {
     padding-bottom: var(--offset-l);
+
     @include flex-center-between;
     flex-wrap: wrap;
 

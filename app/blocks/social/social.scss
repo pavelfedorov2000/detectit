@@ -1,7 +1,7 @@
 .social {
-	$this: &;
+    $this: &;
 
-	display: flex;
+    display: flex;
     gap: var(--offset-m);
 
     &__link {

@@ -1,21 +1,21 @@
 .select {
-	$this: &;
+    $this: &;
 
-	position: relative;
+    position: relative;
 
-	&__toggle {
-		@include flex-center-between;
-		cursor: pointer;
+    &__toggle {
+        @include flex-center-between;
+        cursor: pointer;
         text-align: left;
         color: var(--gray-c2);
         transition: var(--transition) border-color, var(--transition) color;
 
-		&-arrow {
+        &-arrow {
             fill: var(--white);
-			transition: var(--transition) transform;
-		}
+            transition: var(--transition) transform;
+        }
 
-		&[aria-expanded="true"] {
+        &[aria-expanded="true"] {
             color: var(--white);
             border-color: var(--white);
 
@@ -25,12 +25,12 @@
                 }
             }
 
-			&~#{$this} {
-				&__dropdown {
-					@include show();
-				}
-			}
-		}
+            &~#{$this} {
+                &__dropdown {
+                    @include show();
+                }
+            }
+        }
 
         @media (any-hover: hover) {
             &:hover {
@@ -38,16 +38,17 @@
                 border-color: var(--white);
             }
         }
-	}
+    }
 
-	&__dropdown {
-		position: absolute;
-		left: 0;
-		right: 0;
-		transition: var(--transition) all;
-		z-index: 25;
-		@include hide();
-	}
+    &__dropdown {
+        position: absolute;
+        left: 0;
+        right: 0;
+        transition: var(--transition) all;
+        z-index: 25;
+
+        @include hide();
+    }
 
     &__content {
         padding: var(--offset-xxs) var(--offset-s);
@@ -57,22 +58,22 @@
         border-left: var(--border);
     }
 
-	&__input {
-		display: none;
+    &__input {
+        display: none;
 
-		&:checked+label {
+        &:checked + label {
             color: var(--c2);
         }
-	}
+    }
 
-	&__label {
+    &__label {
         @include padding-y(var(--offset-xs));
-		@include flex-center-y;
-		width: 100%;
-		cursor: pointer;
+        @include flex-center-y;
+        width: 100%;
+        cursor: pointer;
         color: var(--gray-ed);
         font-size: rem(16);
-		overflow: hidden;
+        overflow: hidden;
         transition: var(--transition) color;
 
         @include media('1100', max) {
@@ -87,5 +88,5 @@
         &:not(:last-child) {
             border-bottom: var(--border-gray);
         }
-	}
+    }
 }

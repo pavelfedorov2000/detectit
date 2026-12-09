@@ -1,7 +1,6 @@
 import gulp from 'gulp';
 import babel from 'gulp-babel';
 import plumber from 'gulp-plumber';
-//import 
 import notify from 'gulp-notify';
 import gulpif from 'gulp-if';
 import sourcemaps from 'gulp-sourcemaps';
@@ -23,7 +22,6 @@ const uglifyParams = {
 const jsFiles = [
   'app/scripts/app.js',
   'app/blocks/**/*.js',
-  'app/scripts/common/**/*.js',
   'app/scripts/init.js',
 ];
 

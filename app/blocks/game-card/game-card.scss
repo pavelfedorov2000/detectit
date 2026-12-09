@@ -42,7 +42,8 @@
 
     &__overlay {
         @include flex-center;
-        background-color: rgba(7, 10, 18, 0.90);
+        background-color: rgba(7, 10, 18, 0.9);
+
         @include hide();
         transition: var(--transition) all;
     }
@@ -65,7 +66,7 @@
             &__overlay {
                 @include show();
             }
-            
+
             &__picture,
             &__content {
                 opacity: 0;

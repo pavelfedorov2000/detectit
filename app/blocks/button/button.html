@@ -7,11 +7,6 @@
                         @@if(context.iconClass){"class": "@@iconClass"}
                     })
                 }
-                @@if(context.sprite){
-                    <svg class="icon btn__icon">
-                        <use xlink:href="assets/images/sprite.svg#@@sprite"></use>
-                    </svg>
-                }
                 @@if(context.img){
                     @@include('blocks/img/img.html', {
                         "class": "icon btn__icon",
@@ -27,11 +22,6 @@
                     @@include('blocks/icons/@@icon.html', {
                         @@if(context.iconClass){"class": "@@iconClass"}
                     })
-                }
-                @@if(context.sprite){
-                    <svg class="icon">
-                        <use xlink:href="assets/images/sprite.svg#@@sprite"></use>
-                    </svg>
                 }
                 @@if(context.img){
                     @@include('blocks/img/img.html', {
@@ -52,11 +42,6 @@
                     @@if(context.iconClass){"class": "@@iconClass"}
                 })
             }
-            @@if(context.sprite){
-                <svg class="icon">
-                    <use xlink:href="assets/images/sprite.svg#@@sprite"></use>
-                </svg>
-            }
         }
         @@if(context.text){
             <span class="btn__text">@@text</span>
@@ -65,11 +50,6 @@
             @@include('blocks/icons/@@icon.html', {
                 @@if(context.iconClass){"class": "@@iconClass"}
             })
-            @@if(context.sprite){
-                <svg class="icon">
-                    <use xlink:href="assets/images/sprite.svg#@@sprite"></use>
-                </svg>
-            }
         }
     </@@if(!context.href){button}@@if(context.href){a}>
 }

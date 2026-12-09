@@ -3,20 +3,17 @@
         @include padding-y(var(--offset-s));
         @include row-grid(var(--offset-s));
         border-bottom: var(--border-style) var(--border-width) #424242;
-        
+
         @include media('768', min) {
             align-items: baseline;
             grid-template-columns: repeat(12, 1fr);
             grid-template-areas:
-            'info info info info time time time time time btns btns btns'
-            'info info info info price price price price price btns btns btns'
-            ;
+                'info info info info time time time time time btns btns btns'
+                'info info info info price price price price price btns btns btns';
         }
 
         @include media('1101', min) {
-            grid-template-areas:
-            'info info info info time time price price price btns btns btns'
-            ;
+            grid-template-areas: 'info info info info time time price price price btns btns btns';
         }
 
         &:first-child {

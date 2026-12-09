@@ -6,7 +6,7 @@
     @include media('500', max) {
         row-gap: var(--offset-s);
     }
-    
+
     @include media('1101', min) {
         align-items: center;
         grid-template-columns: repeat(12, 1fr);

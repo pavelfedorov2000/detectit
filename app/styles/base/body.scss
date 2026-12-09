@@ -108,6 +108,7 @@ a {
                 position: absolute;
                 top: var(--offset-xxs);
                 left: 0;
+
                 @include round(rem(7));
                 background-color: var(--white);
             }
@@ -120,13 +121,20 @@ a {
 
     &--offset-items {
         &_s {
-            h1, h2, h3, h4, h5, h6 {
+            h1,
+            h2,
+            h3,
+            h4,
+            h5,
+            h6 {
                 &:not(.accordion-item__heading) {
                     margin-bottom: var(--offset-s);
                 }
             }
 
-            p, ul, ol {
+            p,
+            ul,
+            ol {
                 &:not(:last-child) {
                     margin-bottom: var(--space-paragraph_s);
                 }
@@ -148,6 +156,7 @@ a {
 
 .audio-frame {
     display: block;
+
     @include margin-y(var(--offset-l));
 
     @include media('500', max) {

@@ -1,9 +1,0 @@
-@use "sass:math";
-
-@mixin font-size($fz, $lh: null) {
-	font-size: rem($fz);
-
-	@if $lh != null {
-		line-height: math.div($lh, $fz);
-	}
-}

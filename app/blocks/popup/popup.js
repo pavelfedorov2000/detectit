@@ -21,5 +21,5 @@ app.popup = {
                 showOnStart: false,
             },
         });
-    }
-}
+    },
+};

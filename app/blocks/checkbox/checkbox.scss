@@ -4,6 +4,7 @@
     cursor: pointer;
     position: relative;
     padding-bottom: var(--offset-l);
+
     @include flex-center-y;
 
     @include media('500', max) {
@@ -19,7 +20,7 @@
 
         &:checked ~ #{$this} {
             &__style {
-                &:before {
+                &::before {
                     opacity: 1;
                 }
             }
@@ -34,12 +35,14 @@
         height: var(--icon-size);
         border: var(--border);
 
-        &:before {
+        &::before {
             content: '';
+
             @include position-center-xy;
             width: rem(11);
             height: rem(10);
             background-image: url(../images/icons/check.svg);
+
             @include bg(contain);
             opacity: 0;
             transition: var(--transition) opacity;

@@ -3,6 +3,7 @@
 
     width: var(--width);
     max-width: 100%;
+
     @include padding-x(var(--container-padding));
     margin: 0 auto;
 
@@ -18,6 +19,7 @@
 
 .wrapper {
     position: relative;
+
     @include flex-column;
     min-height: 100vh;
 
@@ -54,6 +56,7 @@
 .section {
     position: relative;
     z-index: 1;
+
     @include padding-y(var(--section-padding));
     @include bg(cover);
 
@@ -66,13 +69,13 @@
                 right: 0;
                 bottom: 0;
                 left: 0;
-                background: linear-gradient(180deg, #070A12 0%, rgba(7, 10, 18, 0.75) 50.96%, #070A12 100%), 50% / cover no-repeat;
+                background: linear-gradient(180deg, #070a12 0%, rgba(7, 10, 18, 0.75) 50.96%, #070a12 100%), 50% / cover no-repeat;
             }
         }
     }
 
     .breadcrumbs {
-        --header-height: 0rem;
+        --header-height: 0;
     }
 
     >* {
@@ -134,7 +137,7 @@
             right: 0;
             bottom: 0;
             left: 0;
-            background: linear-gradient(0deg, #070A12 0%, rgba(7, 10, 18, 0.40) 10.00%, rgba(7, 10, 18, 0.15) 22.46%, rgba(7, 10, 18, 0.00) 44.71%, rgba(7, 10, 18, 0.15) 80.72%, rgba(7, 10, 18, 0.40) 89.78%, #070A12 100%), linear-gradient(90deg, #070A12 0%, rgba(7, 10, 18, 0.40) 9.78%, rgba(7, 10, 18, 0.15) 19.56%, rgba(7, 10, 18, 0.00) 44.71%, rgba(7, 10, 18, 0.15) 82.30%, rgba(7, 10, 18, 0.40) 91.10%, #070A12 100%);
+            background: linear-gradient(0deg, #070a12 0%, rgba(7, 10, 18, 0.4) 10%, rgba(7, 10, 18, 0.15) 22.46%, rgba(7, 10, 18, 0) 44.71%, rgba(7, 10, 18, 0.15) 80.72%, rgba(7, 10, 18, 0.4) 89.78%, #070a12 100%), linear-gradient(90deg, #070a12 0%, rgba(7, 10, 18, 0.4) 9.78%, rgba(7, 10, 18, 0.15) 19.56%, rgba(7, 10, 18, 0) 44.71%, rgba(7, 10, 18, 0.15) 82.3%, rgba(7, 10, 18, 0.4) 91.1%, #070a12 100%);
         }
     }
 }

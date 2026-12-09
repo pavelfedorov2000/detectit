@@ -1,7 +1,6 @@
 import gulp from 'gulp';
 import { styles, stylesLinter } from './tasks/styles';
 import { scripts, scriptsLinter } from './tasks/scripts';
-import { sprites } from './tasks/sprites';
 import { templates } from './tasks/templates';
 import { images } from './tasks/images';
 import { libsJs, libsCss, libsConcatJs, libsConcatCss } from './tasks/libs';
@@ -25,7 +24,6 @@ export const dev = gulp.series(
     libsCss,
     libsConcatCss,
     styles,
-    sprites,
     images,
     scripts,
     templates,
@@ -42,7 +40,6 @@ export const build = gulp.parallel(
   libsCss,
   libsConcatCss,
   styles,
-  sprites,
   images,
   scripts,
   templates,
