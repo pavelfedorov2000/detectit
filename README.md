@@ -1,6 +1,8 @@
 # Detectit
 **Офлайн и онлайн детективные игры**
 
+Демо: https://pavelfedorov2000.github.io/detectit/
+
 ## Скриншоты
 
 ![Главная](screenshots/home.jpg)
@@ -507,3 +509,10 @@ Yarn будет искать самые новые версий указанны
 ├── package.json                      # Список модулей и прочей информации
 └── README.md                         # Документация шаблона
 ```
+
+## Деплой на GitHub Pages
+Сайт собирается и публикуется автоматически через GitHub Actions (`.github/workflows/deploy.yml`) при каждом пуше в ветку `master`. Workflow выполняет `npm run deploy` на Node 16 и публикует папку `dist`.
+
+Запустить деплой вручную: вкладка **Actions** → **Deploy to GitHub Pages** → **Run workflow**.
+
+Один раз нужно включить Pages в репозитории: **Settings** → **Pages** → **Source**: `GitHub Actions`.
